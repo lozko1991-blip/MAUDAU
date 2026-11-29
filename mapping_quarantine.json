@@ -1,0 +1,415 @@
+{
+ "1000_121": {
+  "class": "A",
+  "locked_portal": "158",
+  "reason": "41 відмов модератора: товар не відповідає категорії",
+  "rejections": 41,
+  "supplier": "opt-drop"
+ },
+ "1000_122": {
+  "class": "B",
+  "locked_portal": "166",
+  "reason": "1 відмов модератора: товар не відповідає категорії",
+  "rejections": 1,
+  "supplier": "opt-drop"
+ },
+ "1000_13": {
+  "class": "B",
+  "locked_portal": "2133",
+  "reason": "6 відмов модератора: товар не відповідає категорії",
+  "rejections": 6,
+  "supplier": "opt-drop"
+ },
+ "1000_199": {
+  "class": "A",
+  "locked_portal": "2134",
+  "reason": "1 відмов модератора: товар не відповідає категорії",
+  "rejections": 1,
+  "supplier": "opt-drop"
+ },
+ "1000_208": {
+  "class": "A",
+  "locked_portal": "1120",
+  "reason": "4 відмов модератора: товар не відповідає категорії",
+  "rejections": 4,
+  "supplier": "opt-drop"
+ },
+ "1000_213": {
+  "class": "A",
+  "locked_portal": "1120",
+  "reason": "30 відмов модератора: товар не відповідає категорії",
+  "rejections": 30,
+  "supplier": "opt-drop"
+ },
+ "1000_68": {
+  "class": "A",
+  "locked_portal": "2273",
+  "reason": "4 відмов модератора: товар не відповідає категорії",
+  "rejections": 4,
+  "supplier": "opt-drop"
+ },
+ "1000_71": {
+  "class": "A",
+  "locked_portal": "1026",
+  "reason": "21 відмов модератора: товар не відповідає категорії",
+  "rejections": 21,
+  "supplier": "opt-drop"
+ },
+ "1000_78": {
+  "class": "A",
+  "locked_portal": "1024",
+  "reason": "7 відмов модератора: товар не відповідає категорії",
+  "rejections": 7,
+  "supplier": "opt-drop"
+ },
+ "1000_87": {
+  "class": "A",
+  "locked_portal": "1024",
+  "reason": "1 відмов модератора: товар не відповідає категорії",
+  "rejections": 1,
+  "supplier": "opt-drop"
+ },
+ "1000_89": {
+  "class": "A",
+  "locked_portal": "1026",
+  "reason": "1 відмов модератора: товар не відповідає категорії",
+  "rejections": 1,
+  "supplier": "opt-drop"
+ },
+ "2010_123": {
+  "class": "A",
+  "locked_portal": "1042",
+  "reason": "22 відмов модератора: товар не відповідає категорії",
+  "rejections": 22,
+  "supplier": "dropt"
+ },
+ "2010_152": {
+  "class": "A",
+  "locked_portal": "1120",
+  "reason": "26 відмов модератора: товар не відповідає категорії",
+  "rejections": 26,
+  "supplier": "dropt"
+ },
+ "2010_171": {
+  "class": "A",
+  "locked_portal": "1257",
+  "reason": "12 відмов модератора: товар не відповідає категорії",
+  "rejections": 12,
+  "supplier": "dropt"
+ },
+ "2010_195": {
+  "class": "B",
+  "locked_portal": "1024",
+  "reason": "7 відмов модератора: товар не відповідає категорії",
+  "rejections": 7,
+  "supplier": "dropt"
+ },
+ "2010_207": {
+  "class": "A",
+  "locked_portal": "1862",
+  "reason": "2 відмов модератора: товар не відповідає категорії",
+  "rejections": 2,
+  "supplier": "dropt"
+ },
+ "2010_276": {
+  "class": "B",
+  "locked_portal": "1675",
+  "reason": "1 відмов модератора: товар не відповідає категорії",
+  "rejections": 1,
+  "supplier": "dropt"
+ },
+ "2010_318": {
+  "class": "A",
+  "locked_portal": "2192",
+  "reason": "6 відмов модератора: товар не відповідає категорії",
+  "rejections": 6,
+  "supplier": "dropt"
+ },
+ "2010_451": {
+  "class": "B",
+  "locked_portal": "2181",
+  "reason": "4 відмов модератора: товар не відповідає категорії",
+  "rejections": 4,
+  "supplier": "dropt"
+ },
+ "2010_473": {
+  "class": "B",
+  "locked_portal": "1802",
+  "reason": "5 відмов модератора: товар не відповідає категорії",
+  "rejections": 5,
+  "supplier": "dropt"
+ },
+ "3001_152769668": {
+  "class": "A",
+  "locked_portal": "1680",
+  "reason": "3 відмов модератора: товар не відповідає категорії",
+  "rejections": 3,
+  "supplier": "aveon"
+ },
+ "3001_64032704": {
+  "class": "A",
+  "locked_portal": "2273",
+  "reason": "13 відмов модератора: товар не відповідає категорії",
+  "rejections": 13,
+  "supplier": "aveon"
+ },
+ "3001_70181491": {
+  "class": "A",
+  "locked_portal": "1120",
+  "reason": "33 відмов модератора: товар не відповідає категорії",
+  "rejections": 33,
+  "supplier": "aveon"
+ },
+ "321_10902": {
+  "class": "A",
+  "locked_portal": "266",
+  "reason": "21 відмов модератора: товар не відповідає категорії",
+  "rejections": 21,
+  "supplier": "yavshoke"
+ },
+ "321_11028": {
+  "class": "A",
+  "locked_portal": "227",
+  "reason": "100 відмов модератора: товар не відповідає категорії",
+  "rejections": 100,
+  "supplier": "yavshoke"
+ },
+ "321_11939": {
+  "class": "A",
+  "locked_portal": "1549",
+  "reason": "6 відмов модератора: товар не відповідає категорії",
+  "rejections": 6,
+  "supplier": "yavshoke"
+ },
+ "321_13075": {
+  "class": "A",
+  "locked_portal": "277",
+  "reason": "137 відмов модератора: товар не відповідає категорії",
+  "rejections": 137,
+  "supplier": "yavshoke"
+ },
+ "321_13120": {
+  "class": "A",
+  "locked_portal": "1825",
+  "reason": "2 відмов модератора: товар не відповідає категорії",
+  "rejections": 2,
+  "supplier": "yavshoke"
+ },
+ "321_13606": {
+  "class": "A",
+  "locked_portal": "1653",
+  "reason": "6 відмов модератора: товар не відповідає категорії",
+  "rejections": 6,
+  "supplier": "yavshoke"
+ },
+ "321_14353": {
+  "class": "A",
+  "locked_portal": "1042",
+  "reason": "3 відмов модератора: товар не відповідає категорії",
+  "rejections": 3,
+  "supplier": "yavshoke"
+ },
+ "321_14365": {
+  "class": "A",
+  "locked_portal": "276",
+  "reason": "10 відмов модератора: товар не відповідає категорії",
+  "rejections": 10,
+  "supplier": "yavshoke"
+ },
+ "321_14502": {
+  "class": "A",
+  "locked_portal": "1024",
+  "reason": "6 відмов модератора: товар не відповідає категорії",
+  "rejections": 6,
+  "supplier": "yavshoke"
+ },
+ "321_14504": {
+  "class": "A",
+  "locked_portal": "277",
+  "reason": "7 відмов модератора: товар не відповідає категорії",
+  "rejections": 7,
+  "supplier": "yavshoke"
+ },
+ "321_14559": {
+  "class": "A",
+  "locked_portal": "1257",
+  "reason": "4 відмов модератора: товар не відповідає категорії",
+  "rejections": 4,
+  "supplier": "yavshoke"
+ },
+ "321_14974": {
+  "class": "B",
+  "locked_portal": "273",
+  "reason": "47 відмов модератора: товар не відповідає категорії",
+  "rejections": 47,
+  "supplier": "yavshoke"
+ },
+ "321_15048": {
+  "class": "A",
+  "locked_portal": "546",
+  "reason": "139 відмов модератора: товар не відповідає категорії",
+  "rejections": 139,
+  "supplier": "yavshoke"
+ },
+ "321_15052": {
+  "class": "A",
+  "locked_portal": "277",
+  "reason": "6 відмов модератора: товар не відповідає категорії",
+  "rejections": 6,
+  "supplier": "yavshoke"
+ },
+ "321_15057": {
+  "class": "A",
+  "locked_portal": "277",
+  "reason": "11 відмов модератора: товар не відповідає категорії",
+  "rejections": 11,
+  "supplier": "yavshoke"
+ },
+ "321_15058": {
+  "class": "A",
+  "locked_portal": "277",
+  "reason": "8 відмов модератора: товар не відповідає категорії",
+  "rejections": 8,
+  "supplier": "yavshoke"
+ },
+ "321_15059": {
+  "class": "A",
+  "locked_portal": "277",
+  "reason": "4 відмов модератора: товар не відповідає категорії",
+  "rejections": 4,
+  "supplier": "yavshoke"
+ },
+ "321_15060": {
+  "class": "A",
+  "locked_portal": "277",
+  "reason": "4 відмов модератора: товар не відповідає категорії",
+  "rejections": 4,
+  "supplier": "yavshoke"
+ },
+ "321_15065": {
+  "class": "A",
+  "locked_portal": "277",
+  "reason": "18 відмов модератора: товар не відповідає категорії",
+  "rejections": 18,
+  "supplier": "yavshoke"
+ },
+ "321_16819": {
+  "class": "A",
+  "locked_portal": "2099",
+  "reason": "25 відмов модератора: товар не відповідає категорії",
+  "rejections": 25,
+  "supplier": "yavshoke"
+ },
+ "321_16844": {
+  "class": "A",
+  "locked_portal": "226",
+  "reason": "21 відмов модератора: товар не відповідає категорії",
+  "rejections": 21,
+  "supplier": "yavshoke"
+ },
+ "321_16847": {
+  "class": "A",
+  "locked_portal": "226",
+  "reason": "7 відмов модератора: товар не відповідає категорії",
+  "rejections": 7,
+  "supplier": "yavshoke"
+ },
+ "321_16851": {
+  "class": "A",
+  "locked_portal": "226",
+  "reason": "9 відмов модератора: товар не відповідає категорії",
+  "rejections": 9,
+  "supplier": "yavshoke"
+ },
+ "321_17552": {
+  "class": "A",
+  "locked_portal": "1120",
+  "reason": "5 відмов модератора: товар не відповідає категорії",
+  "rejections": 5,
+  "supplier": "yavshoke"
+ },
+ "321_23544": {
+  "class": "A",
+  "locked_portal": "273",
+  "reason": "21 відмов модератора: товар не відповідає категорії",
+  "rejections": 21,
+  "supplier": "yavshoke"
+ },
+ "321_28292": {
+  "class": "A",
+  "locked_portal": "158",
+  "reason": "42 відмов модератора: товар не відповідає категорії",
+  "rejections": 42,
+  "supplier": "yavshoke"
+ },
+ "321_41486": {
+  "class": "A",
+  "locked_portal": "2099",
+  "reason": "9 відмов модератора: товар не відповідає категорії",
+  "rejections": 9,
+  "supplier": "yavshoke"
+ },
+ "321_41581": {
+  "class": "A",
+  "locked_portal": "1545",
+  "reason": "4 відмов модератора: товар не відповідає категорії",
+  "rejections": 4,
+  "supplier": "yavshoke"
+ },
+ "321_41605": {
+  "class": "A",
+  "locked_portal": "158",
+  "reason": "9 відмов модератора: товар не відповідає категорії",
+  "rejections": 9,
+  "supplier": "yavshoke"
+ },
+ "321_42234": {
+  "class": "A",
+  "locked_portal": "227",
+  "reason": "8 відмов модератора: товар не відповідає категорії",
+  "rejections": 8,
+  "supplier": "yavshoke"
+ },
+ "321_42325": {
+  "class": "A",
+  "locked_portal": "2099",
+  "reason": "519 відмов модератора: товар не відповідає категорії",
+  "rejections": 519,
+  "supplier": "yavshoke"
+ },
+ "321_42326": {
+  "class": "A",
+  "locked_portal": "2099",
+  "reason": "126 відмов модератора: товар не відповідає категорії",
+  "rejections": 126,
+  "supplier": "yavshoke"
+ },
+ "321_42334": {
+  "class": "A",
+  "locked_portal": "273",
+  "reason": "23 відмов модератора: товар не відповідає категорії",
+  "rejections": 23,
+  "supplier": "yavshoke"
+ },
+ "321_42378": {
+  "class": "A",
+  "locked_portal": "1120",
+  "reason": "21 відмов модератора: товар не відповідає категорії",
+  "rejections": 21,
+  "supplier": "yavshoke"
+ },
+ "321_42379": {
+  "class": "A",
+  "locked_portal": "1120",
+  "reason": "23 відмов модератора: товар не відповідає категорії",
+  "rejections": 23,
+  "supplier": "yavshoke"
+ },
+ "321_42380": {
+  "class": "A",
+  "locked_portal": "1120",
+  "reason": "7 відмов модератора: товар не відповідає категорії",
+  "rejections": 7,
+  "supplier": "yavshoke"
+ }
+}

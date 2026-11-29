@@ -17,6 +17,7 @@ class TestMappingIntegrity(unittest.TestCase):
     def setUpClass(cls):
         cls.mapping = load_json("category_mapping.json")
         cls.catalog = load_json("maudau_portal_ids.json")
+        cls.decisions = load_json("mapping_decisions.json")
 
     def test_schema_every_entry(self):
         for key, val in self.mapping.items():
@@ -24,8 +25,16 @@ class TestMappingIntegrity(unittest.TestCase):
                 self.assertIsInstance(val, dict)
                 self.assertTrue(str(val.get("name_ua") or "").strip(),
                                 f"{key}: name_ua порожній")
-                self.assertTrue(str(val.get("portal_id") or "").strip().isdigit(),
-                                f"{key}: portal_id має бути цифровим рядком")
+                # portal_id: цифровий рядок, або відсутній — але тоді ОБОВ'ЯЗКОВО
+                # зафіксоване рішення SKIP у mapping_decisions.json.
+                pid_raw = val.get("portal_id")
+                if pid_raw is None:
+                    d = self.decisions.get(key)
+                    self.assertTrue(d is not None and d.get("portal_id") is None,
+                                    f"{key}: portal_id відсутній без рішення SKIP")
+                else:
+                    self.assertTrue(str(pid_raw).strip().isdigit(),
+                                    f"{key}: portal_id={pid_raw!r} має бути цифровим")
                 parent = val.get("parentId")
                 if parent is not None:
                     parent = str(parent).strip()
@@ -38,7 +47,9 @@ class TestMappingIntegrity(unittest.TestCase):
         # офіційного xlsx через build_portal_catalog.py.
         unknown = {}
         for key, val in self.mapping.items():
-            pid = str(val.get("portal_id") or "")
+            pid = str(val.get("portal_id") or "").strip()
+            if not pid:
+                continue  # відсутній portal_id = рішення SKIP (перевіряється в decisions)
             if pid not in self.catalog:
                 unknown.setdefault(pid, []).append(key)
         if unknown:
