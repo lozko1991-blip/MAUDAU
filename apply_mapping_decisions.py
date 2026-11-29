@@ -75,6 +75,7 @@ def main():
             errors.append(f"рядок {row} ({cat}): немає в category_mapping.json")
             continue
 
+        old_portal = str(entry.get("portal_id") or "") or None
         kind = chosen[0]
         if kind == "NEW":
             if not new_id.isdigit():
@@ -102,6 +103,27 @@ def main():
             "decided_at": datetime.now().isoformat(timespec="seconds"),
             "note": note,
         }
+        # Raw dual key: sync it whenever it no longer matches ANY of its
+        # prefixed twins (it is a legacy mirror; prefixed is authoritative).
+        # Covers both fresh decisions and re-runs after a past apply.
+        suffix = cat.split("_", 1)[1] if "_" in cat else ""
+        raw_entry = mapping.get(suffix) if suffix and suffix != cat else None
+        if raw_entry is not None:
+            raw_now = str(raw_entry.get("portal_id") or "") or None
+            twin_portals = {
+                (str(mapping[p + suffix].get("portal_id") or "") or None)
+                for p in ("321_", "1000_", "2010_", "3001_", "9999_",
+                          "5555_", "3333_", "1100_", "7777_")
+                if (p + suffix) in mapping
+            }
+            if raw_now != agreed and raw_now not in twin_portals:
+                raw_entry["portal_id"] = agreed
+                decisions[suffix] = {
+                    "portal_id": agreed,
+                    "decision": kind,
+                    "decided_at": datetime.now().isoformat(timespec="seconds"),
+                    "note": (note + " | raw twin sync" if note else "raw twin sync"),
+                }
         quarantine.pop(cat, None)
         applied[kind].append(cat)
 

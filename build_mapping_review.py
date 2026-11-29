@@ -146,9 +146,16 @@ def main():
 
     mapping = load_json("category_mapping.json")
     catalog = load_json("maudau_portal_ids.json")
+    try:
+        decided = set(load_json("mapping_decisions.json"))
+    except (FileNotFoundError, json.JSONDecodeError):
+        decided = set()
     rejected = load_rejections()
     groups, cat_names = scan_caches(rejected)
-    print(f"rejected skus: {len(rejected)}, groups: {len(groups)}")
+    # Already-decided categories are out of the queue (progress = queue shrinking)
+    groups = {k: v for k, v in groups.items()
+              if f"{PREFIX_BY_SID[k[0]]}{k[1]}" not in decided}
+    print(f"rejected skus: {len(rejected)}, groups: {len(groups)} (undecided)")
 
     rows = []
     for (sid, raw_cid), skus in sorted(groups.items(), key=lambda kv: -len(kv[1])):
