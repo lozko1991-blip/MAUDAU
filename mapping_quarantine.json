@@ -55,13 +55,6 @@
   "rejections": 1,
   "supplier": "opt-drop"
  },
- "2010_171": {
-  "class": "A",
-  "locked_portal": "1257",
-  "reason": "12 відмов модератора: товар не відповідає категорії",
-  "rejections": 12,
-  "supplier": "dropt"
- },
  "2010_195": {
   "class": "B",
   "locked_portal": "1024",
@@ -111,13 +104,6 @@
   "rejections": 3,
   "supplier": "aveon"
  },
- "3001_64032704": {
-  "class": "A",
-  "locked_portal": "2273",
-  "reason": "13 відмов модератора: товар не відповідає категорії",
-  "rejections": 13,
-  "supplier": "aveon"
- },
  "321_11939": {
   "class": "A",
   "locked_portal": "1549",
@@ -144,13 +130,6 @@
   "locked_portal": "1042",
   "reason": "3 відмов модератора: товар не відповідає категорії",
   "rejections": 3,
-  "supplier": "yavshoke"
- },
- "321_14365": {
-  "class": "A",
-  "locked_portal": "276",
-  "reason": "10 відмов модератора: товар не відповідає категорії",
-  "rejections": 10,
   "supplier": "yavshoke"
  },
  "321_14502": {
@@ -181,13 +160,6 @@
   "rejections": 6,
   "supplier": "yavshoke"
  },
- "321_15057": {
-  "class": "A",
-  "locked_portal": "277",
-  "reason": "11 відмов модератора: товар не відповідає категорії",
-  "rejections": 11,
-  "supplier": "yavshoke"
- },
  "321_15058": {
   "class": "A",
   "locked_portal": "277",
@@ -207,13 +179,6 @@
   "locked_portal": "277",
   "reason": "4 відмов модератора: товар не відповідає категорії",
   "rejections": 4,
-  "supplier": "yavshoke"
- },
- "321_15065": {
-  "class": "A",
-  "locked_portal": "277",
-  "reason": "18 відмов модератора: товар не відповідає категорії",
-  "rejections": 18,
   "supplier": "yavshoke"
  },
  "321_16847": {
