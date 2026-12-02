@@ -1,4 +1,11 @@
 {
+  "007329": {
+    "decided_at": "2026-12-02T12:55:04",
+    "decision": "SKIP",
+    "note": "Піжами кігурумі -> SKIP (немає відповідної полиці на MAUDAU)",
+    "portal_id": null,
+    "previous_portal": "1275"
+  },
   "1000_121": {
     "decided_at": "2026-11-29T17:11:05",
     "decision": "NEW",
@@ -73,12 +80,19 @@
     "portal_id": "1026",
     "previous_portal": "1026"
   },
+  "1100_007329": {
+    "decided_at": "2026-12-02T12:55:04",
+    "decision": "SKIP",
+    "note": "Піжами кігурумі -> SKIP (немає відповідної полиці на MAUDAU)",
+    "portal_id": null,
+    "previous_portal": "1275"
+  },
   "11028": {
-    "decided_at": "2026-12-02T12:17:48",
+    "decided_at": "2026-12-02T12:28:27",
     "decision": "NEW",
     "note": "Чоловічі сорочки -> 2621 Чоловічі сорочки (додано в новому Категорії MAUDAU.xlsx)",
     "portal_id": "2621",
-    "previous_portal": null
+    "previous_portal": "2621"
   },
   "13075": {
     "decided_at": "2026-11-29T17:11:05",
@@ -105,11 +119,11 @@
     "portal_id": null
   },
   "16844": {
-    "decided_at": "2026-12-02T12:17:48",
+    "decided_at": "2026-12-02T12:28:27",
     "decision": "NEW",
     "note": "Жіночі сорочки -> 2622 Жіночі сорочки (додано в новому Категорії MAUDAU.xlsx)",
     "portal_id": "2622",
-    "previous_portal": null
+    "previous_portal": "2622"
   },
   "2010_123": {
     "decided_at": "2026-11-29T17:11:05",
@@ -209,7 +223,7 @@
     "portal_id": "266"
   },
   "321_11028": {
-    "decided_at": "2026-12-02T12:17:48",
+    "decided_at": "2026-12-02T12:28:27",
     "decision": "NEW",
     "note": "Чоловічі сорочки -> 2621 Чоловічі сорочки (додано в новому Категорії MAUDAU.xlsx)",
     "portal_id": "2621",
@@ -335,7 +349,7 @@
     "portal_id": null
   },
   "321_16844": {
-    "decided_at": "2026-12-02T12:17:48",
+    "decided_at": "2026-12-02T12:28:27",
     "decision": "NEW",
     "note": "Жіночі сорочки -> 2622 Жіночі сорочки (додано в новому Категорії MAUDAU.xlsx)",
     "portal_id": "2622",
