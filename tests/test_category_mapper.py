@@ -112,5 +112,46 @@ class TestCategoryMapper(unittest.TestCase):
         _, pid_kettles = get_category_info("1100_007387")
         self.assertEqual(pid_kettles, "1675")
 
+    def test_lugi_mapped_categories(self):
+        # Garlands
+        _, pid_garlands = get_category_info("3333_2")
+        self.assertEqual(pid_garlands, "1265")
+
+        # Vacuum sealers & virtual bags subcategory
+        _, pid_vac = get_category_info("3333_96")
+        self.assertEqual(pid_vac, "1688")
+        _, pid_vac_bags = get_category_info("3333_96_v1")
+        self.assertEqual(pid_vac_bags, "1996")
+
+        # Jewelry boxes in Органайзери
+        _, pid_boxes = get_category_info("3333_128")
+        self.assertEqual(pid_boxes, "598")
+
+        # Outdoor solar lights
+        _, pid_outdoor = get_category_info("3333_320")
+        self.assertEqual(pid_outdoor, "882")
+
+        # Virtual subcategory for hair clippers inside Lugi trimmers
+        _, pid_clippers = get_category_info("3333_13_v1")
+        self.assertEqual(pid_clippers, "1042")
+
+        # Virtual subcategory for TV brackets inside Opt-Drop TVs
+        _, pid_tv_mount = get_category_info("1000_13_v1")
+        self.assertEqual(pid_tv_mount, "2094")
+
+    def test_royaltoys_mapped_categories(self):
+        # RC cars
+        _, pid_rc = get_category_info("120066")
+        self.assertEqual(pid_rc, "3326")
+        # Lego-like constructors
+        _, pid_lego = get_category_info("1200109")
+        self.assertEqual(pid_lego, "123")
+        # Dual-key twin parity
+        _, pid_rc_pref = get_category_info("5555_120066")
+        self.assertEqual(pid_rc_pref, "3326")
+        # Virtual subcategory for stroller accessories
+        _, pid_stroller_acc = get_category_info("1200959_v1")
+        self.assertEqual(pid_stroller_acc, "182")
+
 if __name__ == "__main__":
     unittest.main()

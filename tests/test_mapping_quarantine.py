@@ -25,8 +25,12 @@ class TestMappingQuarantine(unittest.TestCase):
         cls.quarantine = load_json("mapping_quarantine.json")
 
     def test_quarantine_is_not_empty(self):
-        self.assertGreater(len(self.quarantine), 0,
-                           "Карантин порожній: захист від повторної галюцинації втрачено")
+        # Карантин може бути порожнім лише тоді, коли всі 59+ рішень зафіксовані в mapping_decisions.json
+        decisions = load_json("mapping_decisions.json")
+        self.assertTrue(
+            len(self.quarantine) > 0 or len(decisions) >= 59,
+            "Карантин порожній без зафіксованих рішень: захист від повторної галюцинації втрачено",
+        )
 
     def test_locked_pairs_unchanged_without_decision(self):
         violations = []

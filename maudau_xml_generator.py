@@ -19,6 +19,7 @@ import lxml.etree as ET
 from markup_config import calculate_prices, is_category_excluded, check_price_anomaly, is_forced_out_of_stock
 from category_mapper import get_category_info, format_category_xml
 from param_normalizer import normalize_parameters, strip_html
+from virtual_category_router import resolve_virtual_category
 
 # Директорія та TTL кешу постачальників (3 години = 10 800 секунд)
 CACHE_DIR = os.path.join(os.path.dirname(__file__), ".feed_cache")
@@ -369,6 +370,15 @@ def generate_maudau_feed(sources: List[dict] = SOURCES, output_file: str = "maud
 
                         # Перевірка на заборонені категорії (ролети, тарілки у Yavshoke)
                         if is_category_excluded(raw_cat_id, cat_name=cat_name_raw, product_title=title_ua):
+                            stats["excluded_category_offers"] += 1
+                            elem.clear()
+                            while elem.getprevious() is not None:
+                                del elem.getparent()[0]
+                            continue
+
+                        # Маршрутизація збірних категорій у віртуальні підкатегорії або точкове виключення
+                        prefixed_cat_id = resolve_virtual_category(prefixed_cat_id, title_ua, all_categories)
+                        if prefixed_cat_id == "__EXCLUDE__":
                             stats["excluded_category_offers"] += 1
                             elem.clear()
                             while elem.getprevious() is not None:
