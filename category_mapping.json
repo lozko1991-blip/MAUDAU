@@ -16398,7 +16398,7 @@
     "is_leaf": false
   },
   "9999_12293047": {
-    "portal_id": "2210",
+    "portal_id": "3564",
     "name_ua": "Перекачка топлива",
     "name_ru": "Перекачка топлива",
     "supplier": "websklad",
@@ -16406,7 +16406,7 @@
     "is_leaf": false
   },
   "12293047": {
-    "portal_id": "2210",
+    "portal_id": "3564",
     "name_ua": "Перекачка топлива",
     "name_ru": "Перекачка топлива",
     "supplier": "websklad",
@@ -16814,7 +16814,7 @@
     "is_leaf": true
   },
   "9999_389440355": {
-    "portal_id": "130",
+    "portal_id": "1061",
     "name_ua": "Для малювання",
     "name_ru": "Для малювання",
     "supplier": "websklad",
@@ -16822,7 +16822,7 @@
     "is_leaf": true
   },
   "389440355": {
-    "portal_id": "130",
+    "portal_id": "1061",
     "name_ua": "Для малювання",
     "name_ru": "Для малювання",
     "supplier": "websklad",
@@ -16926,7 +16926,7 @@
     "is_leaf": true
   },
   "9999_441464379": {
-    "portal_id": "2350",
+    "portal_id": "2702",
     "name_ua": "Велокомп'ютери",
     "name_ru": "Велокомп'ютери",
     "supplier": "websklad",
@@ -16934,7 +16934,7 @@
     "is_leaf": false
   },
   "441464379": {
-    "portal_id": "2350",
+    "portal_id": "2702",
     "name_ua": "Велокомп'ютери",
     "name_ru": "Велокомп'ютери",
     "supplier": "websklad",
@@ -17614,7 +17614,7 @@
     "is_leaf": false
   },
   "9999_1080071985": {
-    "portal_id": "2210",
+    "portal_id": "2248",
     "name_ua": "Душ",
     "name_ru": "Душ",
     "supplier": "websklad",
@@ -17622,7 +17622,7 @@
     "is_leaf": false
   },
   "1080071985": {
-    "portal_id": "2210",
+    "portal_id": "2248",
     "name_ua": "Душ",
     "name_ru": "Душ",
     "supplier": "websklad",
@@ -17646,7 +17646,7 @@
     "is_leaf": true
   },
   "9999_1119891333": {
-    "portal_id": "1642",
+    "portal_id": "2512",
     "name_ua": "Краскопульты",
     "name_ru": "Краскопульты",
     "supplier": "websklad",
@@ -17654,7 +17654,7 @@
     "is_leaf": true
   },
   "1119891333": {
-    "portal_id": "1642",
+    "portal_id": "2512",
     "name_ua": "Краскопульты",
     "name_ru": "Краскопульты",
     "supplier": "websklad",
@@ -17822,7 +17822,7 @@
     "is_leaf": true
   },
   "9999_1304201483": {
-    "portal_id": "267",
+    "portal_id": "2606",
     "name_ua": "Жіноче зимове взуття",
     "name_ru": "Жіноче зимове взуття",
     "supplier": "websklad",
@@ -17830,7 +17830,7 @@
     "is_leaf": true
   },
   "1304201483": {
-    "portal_id": "267",
+    "portal_id": "2606",
     "name_ua": "Жіноче зимове взуття",
     "name_ru": "Жіноче зимове взуття",
     "supplier": "websklad",
@@ -18062,7 +18062,7 @@
     "is_leaf": true
   },
   "9999_1496736048": {
-    "portal_id": "1120",
+    "portal_id": "693",
     "name_ua": "Кільцеві лампи",
     "name_ru": "Кільцеві лампи",
     "supplier": "websklad",
@@ -18070,7 +18070,7 @@
     "is_leaf": true
   },
   "1496736048": {
-    "portal_id": "1120",
+    "portal_id": "693",
     "name_ua": "Кільцеві лампи",
     "name_ru": "Кільцеві лампи",
     "supplier": "websklad",
@@ -18446,7 +18446,7 @@
     "is_leaf": true
   },
   "9999_1857421696": {
-    "portal_id": "1642",
+    "portal_id": "2569",
     "name_ua": "Мультиметри",
     "name_ru": "Мультиметри",
     "supplier": "websklad",
@@ -18454,7 +18454,7 @@
     "is_leaf": true
   },
   "1857421696": {
-    "portal_id": "1642",
+    "portal_id": "2569",
     "name_ua": "Мультиметри",
     "name_ru": "Мультиметри",
     "supplier": "websklad",
@@ -18462,7 +18462,7 @@
     "is_leaf": true
   },
   "9999_1883355892": {
-    "portal_id": "1120",
+    "portal_id": "2861",
     "name_ua": "Лазер",
     "name_ru": "Лазер",
     "supplier": "websklad",
@@ -18470,7 +18470,7 @@
     "is_leaf": true
   },
   "1883355892": {
-    "portal_id": "1120",
+    "portal_id": "2861",
     "name_ua": "Лазер",
     "name_ru": "Лазер",
     "supplier": "websklad",
@@ -18622,7 +18622,7 @@
     "is_leaf": true
   },
   "9999_1968925532": {
-    "portal_id": "1709",
+    "portal_id": "2598",
     "name_ua": "Швейні машини",
     "name_ru": "Швейні машини",
     "supplier": "websklad",
@@ -18630,7 +18630,7 @@
     "is_leaf": false
   },
   "1968925532": {
-    "portal_id": "1709",
+    "portal_id": "2598",
     "name_ua": "Швейні машини",
     "name_ru": "Швейні машини",
     "supplier": "websklad",
@@ -18654,7 +18654,7 @@
     "is_leaf": true
   },
   "9999_1976387086": {
-    "portal_id": "231",
+    "portal_id": "3266",
     "name_ua": "Рахункові машинки",
     "name_ru": "Рахункові машинки",
     "supplier": "websklad",
@@ -18662,7 +18662,7 @@
     "is_leaf": false
   },
   "1976387086": {
-    "portal_id": "231",
+    "portal_id": "3266",
     "name_ua": "Рахункові машинки",
     "name_ru": "Рахункові машинки",
     "supplier": "websklad",
@@ -18846,7 +18846,7 @@
     "is_leaf": true
   },
   "9999_2085148990": {
-    "portal_id": "2245",
+    "portal_id": "2602",
     "name_ua": "Женская летняя обувь",
     "name_ru": "Женская летняя обувь",
     "supplier": "websklad",
@@ -18854,7 +18854,7 @@
     "is_leaf": false
   },
   "2085148990": {
-    "portal_id": "2245",
+    "portal_id": "2602",
     "name_ua": "Женская летняя обувь",
     "name_ru": "Женская летняя обувь",
     "supplier": "websklad",
@@ -19070,7 +19070,7 @@
     "is_leaf": true
   },
   "9999_2321134810": {
-    "portal_id": "118",
+    "portal_id": "3312",
     "name_ua": "Фотоаппараты",
     "name_ru": "Фотоаппараты",
     "supplier": "websklad",
@@ -19078,7 +19078,7 @@
     "is_leaf": true
   },
   "2321134810": {
-    "portal_id": "118",
+    "portal_id": "3312",
     "name_ua": "Фотоаппараты",
     "name_ru": "Фотоаппараты",
     "supplier": "websklad",
@@ -19166,7 +19166,7 @@
     "is_leaf": true
   },
   "9999_2417337777": {
-    "portal_id": "1120",
+    "portal_id": "852",
     "name_ua": "Проектори / нічники",
     "name_ru": "Проектори / нічники",
     "supplier": "websklad",
@@ -19174,7 +19174,7 @@
     "is_leaf": true
   },
   "2417337777": {
-    "portal_id": "1120",
+    "portal_id": "852",
     "name_ua": "Проектори / нічники",
     "name_ru": "Проектори / нічники",
     "supplier": "websklad",
@@ -19486,7 +19486,7 @@
     "is_leaf": true
   },
   "9999_2791721759": {
-    "portal_id": "1120",
+    "portal_id": "1965",
     "name_ua": "Запальнички",
     "name_ru": "Запальнички",
     "supplier": "websklad",
@@ -19494,7 +19494,7 @@
     "is_leaf": true
   },
   "2791721759": {
-    "portal_id": "1120",
+    "portal_id": "1965",
     "name_ua": "Запальнички",
     "name_ru": "Запальнички",
     "supplier": "websklad",
@@ -19566,7 +19566,7 @@
     "is_leaf": true
   },
   "9999_2866009776": {
-    "portal_id": "267",
+    "portal_id": "2605",
     "name_ua": "Чоловіче зимове взуття",
     "name_ru": "Чоловіче зимове взуття",
     "supplier": "websklad",
@@ -19574,7 +19574,7 @@
     "is_leaf": true
   },
   "2866009776": {
-    "portal_id": "267",
+    "portal_id": "2605",
     "name_ua": "Чоловіче зимове взуття",
     "name_ru": "Чоловіче зимове взуття",
     "supplier": "websklad",
@@ -19726,7 +19726,7 @@
     "is_leaf": true
   },
   "9999_3036005004": {
-    "portal_id": "2400",
+    "portal_id": "3039",
     "name_ua": "Бокс",
     "name_ru": "Бокс",
     "supplier": "websklad",
@@ -19734,7 +19734,7 @@
     "is_leaf": false
   },
   "3036005004": {
-    "portal_id": "2400",
+    "portal_id": "3039",
     "name_ua": "Бокс",
     "name_ru": "Бокс",
     "supplier": "websklad",
@@ -19870,7 +19870,7 @@
     "is_leaf": true
   },
   "9999_3144623691": {
-    "portal_id": "759",
+    "portal_id": "1145",
     "name_ua": "Відлякувачі",
     "name_ru": "Відлякувачі",
     "supplier": "websklad",
@@ -19878,7 +19878,7 @@
     "is_leaf": true
   },
   "3144623691": {
-    "portal_id": "759",
+    "portal_id": "1145",
     "name_ua": "Відлякувачі",
     "name_ru": "Відлякувачі",
     "supplier": "websklad",
@@ -20078,7 +20078,7 @@
     "is_leaf": false
   },
   "9999_3327605906": {
-    "portal_id": "2210",
+    "portal_id": "257",
     "name_ua": "Подушки в авто",
     "name_ru": "Подушки в авто",
     "supplier": "websklad",
@@ -20086,7 +20086,7 @@
     "is_leaf": false
   },
   "3327605906": {
-    "portal_id": "2210",
+    "portal_id": "257",
     "name_ua": "Подушки в авто",
     "name_ru": "Подушки в авто",
     "supplier": "websklad",
@@ -20126,7 +20126,7 @@
     "is_leaf": true
   },
   "9999_3340435987": {
-    "portal_id": "231",
+    "portal_id": "3266",
     "name_ua": "Детектори валют",
     "name_ru": "Детектори валют",
     "supplier": "websklad",
@@ -20134,7 +20134,7 @@
     "is_leaf": false
   },
   "3340435987": {
-    "portal_id": "231",
+    "portal_id": "3266",
     "name_ua": "Детектори валют",
     "name_ru": "Детектори валют",
     "supplier": "websklad",
@@ -20334,7 +20334,7 @@
     "is_leaf": true
   },
   "9999_3498717434": {
-    "portal_id": "580",
+    "portal_id": "1458",
     "name_ua": "Мармиты",
     "name_ru": "Мармиты",
     "supplier": "websklad",
@@ -20342,7 +20342,7 @@
     "is_leaf": true
   },
   "3498717434": {
-    "portal_id": "580",
+    "portal_id": "1458",
     "name_ua": "Мармиты",
     "name_ru": "Мармиты",
     "supplier": "websklad",
@@ -20654,7 +20654,7 @@
     "is_leaf": true
   },
   "9999_3703539446": {
-    "portal_id": "1276",
+    "portal_id": "1562",
     "name_ua": "Скарбнички",
     "name_ru": "Скарбнички",
     "supplier": "websklad",
@@ -20662,7 +20662,7 @@
     "is_leaf": true
   },
   "3703539446": {
-    "portal_id": "1276",
+    "portal_id": "1562",
     "name_ua": "Скарбнички",
     "name_ru": "Скарбнички",
     "supplier": "websklad",
@@ -21022,7 +21022,7 @@
     "is_leaf": true
   },
   "9999_3948579596": {
-    "portal_id": "277",
+    "portal_id": "1512",
     "name_ua": "Набори приладів",
     "name_ru": "Набори приладів",
     "supplier": "websklad",
@@ -21030,7 +21030,7 @@
     "is_leaf": true
   },
   "3948579596": {
-    "portal_id": "277",
+    "portal_id": "1512",
     "name_ua": "Набори приладів",
     "name_ru": "Набори приладів",
     "supplier": "websklad",
@@ -21166,7 +21166,7 @@
     "is_leaf": true
   },
   "9999_4107734731": {
-    "portal_id": "2210",
+    "portal_id": "3056",
     "name_ua": "Пылесосы авто",
     "name_ru": "Пылесосы авто",
     "supplier": "websklad",
@@ -21174,7 +21174,7 @@
     "is_leaf": false
   },
   "4107734731": {
-    "portal_id": "2210",
+    "portal_id": "3056",
     "name_ua": "Пылесосы авто",
     "name_ru": "Пылесосы авто",
     "supplier": "websklad",
@@ -21278,7 +21278,7 @@
     "is_leaf": true
   },
   "9999_4194419627": {
-    "portal_id": "2245",
+    "portal_id": "2601",
     "name_ua": "Чоловіче літнє взуття",
     "name_ru": "Чоловіче літнє взуття",
     "supplier": "websklad",
@@ -21286,7 +21286,7 @@
     "is_leaf": false
   },
   "4194419627": {
-    "portal_id": "2245",
+    "portal_id": "2601",
     "name_ua": "Чоловіче літнє взуття",
     "name_ru": "Чоловіче літнє взуття",
     "supplier": "websklad",
@@ -22414,7 +22414,7 @@
     "is_leaf": true
   },
   "7777_269": {
-    "portal_id": "801",
+    "portal_id": "797",
     "name_ua": "Набори для пікніку",
     "name_ru": "Набори для пікніку",
     "supplier": "posudograd",
@@ -22422,7 +22422,7 @@
     "is_leaf": true
   },
   "269": {
-    "portal_id": "801",
+    "portal_id": "797",
     "name_ua": "Набори для пікніку",
     "name_ru": "Набори для пікніку",
     "supplier": "posudograd",
@@ -32001,5 +32001,135 @@
     "name_ua": "Волейбольні м'ячі",
     "portal_id": "3076",
     "parentId": "321_41448"
+  },
+  "7777_88_v1": {
+    "name_ua": "Молочники",
+    "portal_id": "1467",
+    "parentId": "7777_88"
+  },
+  "7777_92_v1": {
+    "name_ua": "Горщики та кашпо",
+    "portal_id": "739",
+    "parentId": "7777_92"
+  },
+  "7777_127_v1": {
+    "name_ua": "Консервні ножі та ключі",
+    "portal_id": "1520",
+    "parentId": "7777_127"
+  },
+  "7777_127_v2": {
+    "name_ua": "Кухонні преси",
+    "portal_id": "1404",
+    "parentId": "7777_127"
+  },
+  "7777_129_v1": {
+    "name_ua": "Ложки та виделки кухонні",
+    "portal_id": "1513",
+    "parentId": "7777_129"
+  },
+  "7777_129_v2": {
+    "name_ua": "Шумівки",
+    "portal_id": "1483",
+    "parentId": "7777_129"
+  },
+  "7777_129_v3": {
+    "name_ua": "Кухонні лопатки",
+    "portal_id": "1501",
+    "parentId": "7777_129"
+  },
+  "7777_129_v4": {
+    "name_ua": "Ополоники",
+    "portal_id": "1484",
+    "parentId": "7777_129"
+  },
+  "7777_180_v1": {
+    "name_ua": "Молочники",
+    "portal_id": "1467",
+    "parentId": "7777_180"
+  },
+  "7777_195_v1": {
+    "name_ua": "Відра для льоду",
+    "portal_id": "1813",
+    "parentId": "7777_195"
+  },
+  "7777_195_v2": {
+    "name_ua": "Набори для бару",
+    "portal_id": "1815",
+    "parentId": "7777_195"
+  },
+  "7777_199_v1": {
+    "name_ua": "Овочерізки",
+    "portal_id": "1455",
+    "parentId": "7777_199"
+  },
+  "7777_221_v1": {
+    "name_ua": "Горщики та кашпо",
+    "portal_id": "739",
+    "parentId": "7777_221"
+  },
+  "7777_256_v1": {
+    "name_ua": "Пляшки для води",
+    "portal_id": "583",
+    "parentId": "7777_256"
+  },
+  "7777_262_v1": {
+    "name_ua": "Ступки для спецій",
+    "portal_id": "1400",
+    "parentId": "7777_262"
+  },
+  "7777_269_v1": {
+    "name_ua": "Шампури",
+    "portal_id": "799",
+    "parentId": "7777_269"
+  },
+  "7777_269_v2": {
+    "name_ua": "Сковороди",
+    "portal_id": "271",
+    "parentId": "7777_269"
+  },
+  "7777_276_v1": {
+    "name_ua": "Форми для випічки та запікання",
+    "portal_id": "273",
+    "parentId": "7777_276"
+  },
+  "7777_282_v1": {
+    "name_ua": "Дозатори для ванної кімнати",
+    "portal_id": "1429",
+    "parentId": "7777_282"
+  },
+  "7777_292_v1": {
+    "name_ua": "Посуд для подачі страв",
+    "portal_id": "1469",
+    "parentId": "7777_292"
+  },
+  "7777_292_v2": {
+    "name_ua": "Салатники",
+    "portal_id": "578",
+    "parentId": "7777_292"
+  },
+  "7777_295_v1": {
+    "name_ua": "Простирадла",
+    "portal_id": "566",
+    "parentId": "7777_295"
+  },
+  "7777_295_v2": {
+    "name_ua": "Комплекти постільної білизни дитячі",
+    "portal_id": "1005",
+    "parentId": "7777_295"
+  },
+  "7777_296_v1": {
+    "name_ua": "Покривала",
+    "portal_id": "1532",
+    "parentId": "7777_296"
+  },
+  "7777_296_v2": {
+    "name_ua": "Простирадла",
+    "portal_id": "566",
+    "parentId": "7777_296"
+  },
+  "9999_2866009776_v1": {
+    "name_ua": "Чоловічі гумові чоботи",
+    "portal_id": "2902",
+    "parentId": "9999_2866009776"
   }
 }
