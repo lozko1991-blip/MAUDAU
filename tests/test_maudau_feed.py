@@ -136,5 +136,18 @@ class TestMaudauFeed(unittest.TestCase):
 
         self.assertGreater(offer_count, 0, "Feed must contain offers")
 
+    def test_is_offer_available_formats(self):
+        from maudau_xml_generator import is_offer_available
+
+        self.assertTrue(is_offer_available(ET.fromstring('<offer id="1" available="true"/>')))
+        self.assertFalse(is_offer_available(ET.fromstring('<offer id="2" available="false"/>')))
+        # websklad empty attribute -> out of stock
+        self.assertFalse(is_offer_available(ET.fromstring('<offer id="3" available=""><quantity_in_stock>0</quantity_in_stock></offer>')))
+        # forus child <available> tag
+        self.assertFalse(is_offer_available(ET.fromstring('<item id="4"><available>false</available></item>')))
+        self.assertTrue(is_offer_available(ET.fromstring('<item id="5"><available>true</available></item>')))
+        # lugi available="true" but stock_quantity=0 -> out of stock
+        self.assertFalse(is_offer_available(ET.fromstring('<offer id="6" available="true"><stock_quantity>0</stock_quantity></offer>')))
+
 if __name__ == "__main__":
     unittest.main()

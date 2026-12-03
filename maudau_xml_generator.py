@@ -247,6 +247,34 @@ def get_source_file_stream(source: dict, force_refresh: bool = False):
 
     return open(cache_path, "rb")
 
+def is_offer_available(elem) -> bool:
+    """
+    Визначає реальну наявність товару з урахуванням форматів різних постачальників:
+    - атрибут available="..." (порожній рядок у websklad означає немає в наявності);
+    - дочірній тег <available>...</available> (використовується у forus);
+    - теги залишків stock_quantity / quantity_in_stock / quantity <= 0.
+    """
+    avail_attr = elem.get("available")
+    if avail_attr is not None:
+        avail_str = avail_attr.strip().lower()
+    else:
+        avail_tag = elem.findtext("available")
+        avail_str = avail_tag.strip().lower() if avail_tag is not None else "true"
+
+    if avail_str != "true":
+        return False
+
+    for tag_name in ("stock_quantity", "quantity_in_stock", "quantity"):
+        qty_text = elem.findtext(tag_name)
+        if qty_text is not None and qty_text.strip():
+            try:
+                if float(qty_text.strip().replace(",", ".")) <= 0:
+                    return False
+            except ValueError:
+                pass
+    return True
+
+
 def generate_maudau_feed(sources: List[dict] = SOURCES, output_file: str = "maudau_feed.xml", force_refresh: bool = False):
     start_time = time.time()
     print("=" * 75)
@@ -333,11 +361,11 @@ def generate_maudau_feed(sources: List[dict] = SOURCES, output_file: str = "maud
                         stats["total_source_offers"] += 1
                         supplier_offers_count += 1
                         raw_id = (elem.get("id") or "").strip()
-                        avail_val = (elem.get("available") or "true").strip().lower()
+                        is_avail = is_offer_available(elem)
                         is_forced_oos = is_forced_out_of_stock(f"{prefix}{raw_id}", raw_id)
 
                         # 1. Тільки товари в наявності (крім примусово помічених як не в наявності для MAUDAU)
-                        if avail_val != "true" and not is_forced_oos:
+                        if not is_avail and not is_forced_oos:
                             stats["out_of_stock_offers"] += 1
                             elem.clear()
                             while elem.getprevious() is not None:
@@ -385,10 +413,10 @@ def generate_maudau_feed(sources: List[dict] = SOURCES, output_file: str = "maud
                                 del elem.getparent()[0]
                             continue
 
-                        # 4. Розрахунок цін та фільтр від 300/350 грн
+                        # 4. Розрахунок цін та фільтр мінімальної ціни (вхідної та фінальної)
                         price_el = elem.find("price")
                         try:
-                            raw_price = float(price_el.text.strip()) if price_el is not None and price_el.text else 0.0
+                            raw_price = float(price_el.text.strip().replace(",", ".")) if price_el is not None and price_el.text else 0.0
                         except (ValueError, TypeError):
                             raw_price = 0.0
 

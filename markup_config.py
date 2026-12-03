@@ -5,6 +5,7 @@ SUPPLIER_CONFIGS = {
         "name": "yavshoke",
         "markup_percent": 1.30,       # +30%
         "markup_fixed": 50,           # +50 грн
+        "min_price_raw": 0.0,         # Мін. ціна постачальника ДО націнки (0 = без обмеження)
         "min_price_final": 300.0,     # Тільки товари, де фінальна ціна на MAUDAU >= 300 грн
         "old_price_multiplier": 1.25, # price_old = price * 1.25 (знижка 20%)
         "id_prefix": "321_",          # Префікс для унікальності offer id та категорій
@@ -13,6 +14,7 @@ SUPPLIER_CONFIGS = {
         "name": "opt-drop",
         "markup_percent": 1.35,       # +35%
         "markup_fixed": 50,           # +50 грн
+        "min_price_raw": 0.0,
         "min_price_final": 350.0,     # Тільки товари, де фінальна ціна на MAUDAU >= 350 грн
         "old_price_multiplier": 1.25,
         "id_prefix": "1000_",         # Префікс 1000 для offer id та категорій
@@ -21,6 +23,7 @@ SUPPLIER_CONFIGS = {
         "name": "dropt",
         "markup_percent": 1.20,       # +20%
         "markup_fixed": 50,           # +50 грн
+        "min_price_raw": 0.0,
         "min_price_final": 350.0,     # Тільки товари, де фінальна ціна на MAUDAU >= 350 грн
         "old_price_multiplier": 1.25,
         "id_prefix": "2010_",         # Префікс 2010 для offer id та категорій
@@ -29,6 +32,7 @@ SUPPLIER_CONFIGS = {
         "name": "aveon",
         "markup_percent": 1.15,       # +15%
         "markup_fixed": 50,           # +50 грн
+        "min_price_raw": 0.0,
         "min_price_final": 350.0,     # Тільки товари, де фінальна ціна на MAUDAU >= 350 грн
         "old_price_multiplier": 1.25,
         "id_prefix": "3001_",         # Префікс 3001 для offer id та категорій
@@ -37,6 +41,7 @@ SUPPLIER_CONFIGS = {
         "name": "websklad",
         "markup_percent": 1.35,       # +35%
         "markup_fixed": 50,           # +50 грн
+        "min_price_raw": 0.0,
         "min_price_final": 350.0,     # Тільки товари, де фінальна ціна на MAUDAU >= 350 грн
         "old_price_multiplier": 1.25,
         "id_prefix": "9999_",
@@ -45,6 +50,7 @@ SUPPLIER_CONFIGS = {
         "name": "websklad",
         "markup_percent": 1.35,       # +35%
         "markup_fixed": 50,           # +50 грн
+        "min_price_raw": 0.0,
         "min_price_final": 350.0,
         "old_price_multiplier": 1.25,
         "id_prefix": "9999_",
@@ -53,6 +59,7 @@ SUPPLIER_CONFIGS = {
         "name": "royal-toys",
         "markup_percent": 1.35,       # +35%
         "markup_fixed": 50,           # +50 грн
+        "min_price_raw": 0.0,
         "min_price_final": 300.0,     # Тільки товари, де фінальна ціна на MAUDAU >= 300 грн
         "old_price_multiplier": 1.25,
         "id_prefix": "5555_",
@@ -61,6 +68,7 @@ SUPPLIER_CONFIGS = {
         "name": "lugi",
         "markup_percent": 1.10,       # +10%
         "markup_fixed": 50,           # +50 грн
+        "min_price_raw": 600.0,       # Тільки товари lugi від 600 грн (до націнки)
         "min_price_final": 350.0,     # Тільки товари, де фінальна ціна на MAUDAU >= 350 грн
         "old_price_multiplier": 1.25,
         "id_prefix": "3333_",
@@ -69,6 +77,7 @@ SUPPLIER_CONFIGS = {
         "name": "forus",
         "markup_percent": 1.10,       # +10%
         "markup_fixed": 50,           # +50 грн
+        "min_price_raw": 0.0,
         "min_price_final": 350.0,     # Тільки товари, де фінальна ціна на MAUDAU >= 350 грн
         "old_price_multiplier": 1.25,
         "id_prefix": "1100_",
@@ -77,6 +86,7 @@ SUPPLIER_CONFIGS = {
         "name": "posudograd",
         "markup_percent": 1.17,       # +17%
         "markup_fixed": 50,           # +50 грн
+        "min_price_raw": 0.0,
         "min_price_final": 350.0,     # Тільки товари, де фінальна ціна на MAUDAU >= 350 грн
         "old_price_multiplier": 1.25,
         "id_prefix": "7777_",
@@ -119,6 +129,11 @@ def calculate_prices(domain: str, raw_price: float):
         return 0, 0, False
         
     final_price = round(raw_price * config["markup_percent"] + config["markup_fixed"])
+
+    # Фільтр мінімальної вхідної ціни постачальника (до націнки)
+    min_price_raw = config.get("min_price_raw", 0.0)
+    if min_price_raw > 0 and raw_price < min_price_raw:
+        return final_price, 0, False
     
     # Фільтр мінімальної фінальної ціни
     if final_price < config["min_price_final"]:

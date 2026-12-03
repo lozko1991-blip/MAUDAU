@@ -61,10 +61,14 @@ class TestMarkupConfig(unittest.TestCase):
         self.assertEqual(SUPPLIER_CONFIGS["posudograd.ua"]["id_prefix"], "7777_")
 
     def test_new_suppliers_price_calculation(self):
-        # Lugi: +10% + 50 грн, 300 грн -> 300 * 1.10 + 50 = 380 грн
-        final_p, old_p, allowed = calculate_prices("feed.lugi.com.ua", 300.0)
+        # Lugi: min_price_raw=600.0 (до націнки), +10% + 50 грн
+        _, _, allowed_low = calculate_prices("feed.lugi.com.ua", 300.0)
+        self.assertFalse(allowed_low)
+        _, _, allowed_border = calculate_prices("feed.lugi.com.ua", 599.0)
+        self.assertFalse(allowed_border)
+        final_p, old_p, allowed = calculate_prices("feed.lugi.com.ua", 600.0)
         self.assertTrue(allowed)
-        self.assertEqual(final_p, 380)
+        self.assertEqual(final_p, 710)
 
         # RoyalToys: +35% + 50 грн, 200 грн -> 200 * 1.35 + 50 = 320 грн
         final_p, old_p, allowed = calculate_prices("dwn.royaltoys.com.ua", 200.0)
@@ -75,6 +79,17 @@ class TestMarkupConfig(unittest.TestCase):
         final_p, old_p, allowed = calculate_prices("posudograd.ua", 300.0)
         self.assertTrue(allowed)
         self.assertEqual(final_p, 401)
+
+    def test_min_price_raw_threshold(self):
+        from unittest.mock import patch
+        from markup_config import SUPPLIER_CONFIGS
+        # Перевірка, що min_price_raw працює для будь-якого постачальника (до націнки)
+        patched = {**SUPPLIER_CONFIGS, "opt-drop.com": {**SUPPLIER_CONFIGS["opt-drop.com"], "min_price_raw": 500.0}}
+        with patch("markup_config.SUPPLIER_CONFIGS", patched):
+            _, _, ok_below = calculate_prices("opt-drop.com", 499.0)
+            _, _, ok_exact = calculate_prices("opt-drop.com", 500.0)
+            self.assertFalse(ok_below)
+            self.assertTrue(ok_exact)
 
 if __name__ == "__main__":
     unittest.main()
