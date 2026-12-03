@@ -31,6 +31,10 @@ class TestSourcesConfigSync(unittest.TestCase):
                                 f"{domain}: markup_percent={cfg['markup_percent']} поза [1.0, 2.0]")
                 self.assertIn(cfg["min_price_final"], (300.0, 350.0),
                               f"{domain}: min_price_final={cfg['min_price_final']}")
+                self.assertIn("min_price_raw", cfg, f"{domain}: відсутній min_price_raw")
+                self.assertGreaterEqual(cfg["min_price_raw"], 0.0,
+                                        f"{domain}: min_price_raw={cfg['min_price_raw']} < 0")
+        self.assertEqual(SUPPLIER_CONFIGS["feed.lugi.com.ua"]["min_price_raw"], 600.0)
 
     def test_id_prefixes_unique_per_supplier(self):
         seen = {}

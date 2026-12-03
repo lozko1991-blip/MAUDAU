@@ -140,14 +140,71 @@ class TestMaudauFeed(unittest.TestCase):
         from maudau_xml_generator import is_offer_available
 
         self.assertTrue(is_offer_available(ET.fromstring('<offer id="1" available="true"/>')))
+        self.assertTrue(is_offer_available(ET.fromstring('<offer id="1b" available=" True "/>')))
         self.assertFalse(is_offer_available(ET.fromstring('<offer id="2" available="false"/>')))
+        self.assertFalse(is_offer_available(ET.fromstring('<offer id="2b" available="0"/>')))
         # websklad empty attribute -> out of stock
         self.assertFalse(is_offer_available(ET.fromstring('<offer id="3" available=""><quantity_in_stock>0</quantity_in_stock></offer>')))
+        self.assertFalse(is_offer_available(ET.fromstring('<offer id="3b" available=""/>')))
         # forus child <available> tag
         self.assertFalse(is_offer_available(ET.fromstring('<item id="4"><available>false</available></item>')))
-        self.assertTrue(is_offer_available(ET.fromstring('<item id="5"><available>true</available></item>')))
-        # lugi available="true" but stock_quantity=0 -> out of stock
+        self.assertFalse(is_offer_available(ET.fromstring('<item id="4b"><available></available></item>')))
+        self.assertTrue(is_offer_available(ET.fromstring('<item id="5"><available> TRUE </available></item>')))
+        # missing both attr and tag -> default available
+        self.assertTrue(is_offer_available(ET.fromstring('<offer id="5b"/>')))
+        # lugi available="true" but stock_quantity <= 0 -> out of stock
         self.assertFalse(is_offer_available(ET.fromstring('<offer id="6" available="true"><stock_quantity>0</stock_quantity></offer>')))
+        self.assertFalse(is_offer_available(ET.fromstring('<offer id="6b" available="true"><quantity>0,0</quantity></offer>')))
+        self.assertFalse(is_offer_available(ET.fromstring('<offer id="6c" available="true"><quantity_in_stock>-1</quantity_in_stock></offer>')))
+        self.assertTrue(is_offer_available(ET.fromstring('<offer id="6d" available="true"><stock_quantity>5</stock_quantity></offer>')))
+        # non-numeric stock text does not crash
+        self.assertTrue(is_offer_available(ET.fromstring('<offer id="6e" available="true"><stock_quantity>в наявності</stock_quantity></offer>')))
+
+    def test_generate_feed_filters_oos_and_lugi_min_price_raw(self):
+        import io
+        import tempfile
+        from unittest.mock import patch
+        from maudau_xml_generator import generate_maudau_feed
+
+        lugi_xml = b"""<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog><shop><categories>
+  <category id="301">Test</category>
+</categories><offers>
+  <offer id="101" available="true">
+    <price>599</price><categoryId>301</categoryId>
+    <name_ua>Item Below Min Raw</name_ua><picture>https://example.com/1.jpg</picture>
+    <param name="A">1</param><param name="B">2</param><param name="C">3</param>
+  </offer>
+  <offer id="102" available="true">
+    <price>600</price><categoryId>301</categoryId>
+    <name_ua>Item Valid 600</name_ua><picture>https://example.com/2.jpg</picture>
+    <param name="A">1</param><param name="B">2</param><param name="C">3</param>
+  </offer>
+  <offer id="103" available="true">
+    <price>750,50</price><categoryId>301</categoryId>
+    <name_ua>Item Comma Price</name_ua><picture>https://example.com/3.jpg</picture>
+    <param name="A">1</param><param name="B">2</param><param name="C">3</param>
+  </offer>
+  <offer id="104" available="true">
+    <price>800</price><categoryId>301</categoryId><stock_quantity>0</stock_quantity>
+    <name_ua>Item Zero Stock</name_ua><picture>https://example.com/4.jpg</picture>
+    <param name="A">1</param><param name="B">2</param><param name="C">3</param>
+  </offer>
+  <offer id="105" available="true">
+    <price>900</price><categoryId>301</categoryId>
+    <name_ua>Item Valid 900</name_ua><picture>https://example.com/5.jpg</picture>
+    <param name="A">1</param><param name="B">2</param><param name="C">3</param>
+  </offer>
+</offers></shop></yml_catalog>"""
+
+        sources = [{"id": "lugi", "domain": "feed.lugi.com.ua", "prefix": "3333_", "url": "https://example.com/lugi.xml"}]
+        with tempfile.TemporaryDirectory() as tmpdir:
+            out_xml = os.path.join(tmpdir, "out.xml")
+            with patch("maudau_xml_generator.get_source_file_stream", side_effect=lambda *a, **kw: io.BytesIO(lugi_xml)):
+                generate_maudau_feed(sources=sources, output_file=out_xml, force_refresh=False)
+            tree = ET.parse(out_xml)
+            offer_ids = [el.get("id") for el in tree.findall(".//offer")]
+            self.assertEqual(offer_ids, ["3333_102", "3333_103", "3333_105"])
 
 if __name__ == "__main__":
     unittest.main()

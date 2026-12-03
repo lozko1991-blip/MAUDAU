@@ -86,10 +86,23 @@ class TestMarkupConfig(unittest.TestCase):
         # Перевірка, що min_price_raw працює для будь-якого постачальника (до націнки)
         patched = {**SUPPLIER_CONFIGS, "opt-drop.com": {**SUPPLIER_CONFIGS["opt-drop.com"], "min_price_raw": 500.0}}
         with patch("markup_config.SUPPLIER_CONFIGS", patched):
-            _, _, ok_below = calculate_prices("opt-drop.com", 499.0)
+            # 450 * 1.35 + 50 = 658 >= 350 (фінальний поріг пройдено), але 450 < 500 -> має бути заблоковано
+            final_p, old_p, ok_below = calculate_prices("opt-drop.com", 450.0)
+            _, _, ok_border = calculate_prices("opt-drop.com", 499.99)
             _, _, ok_exact = calculate_prices("opt-drop.com", 500.0)
+            self.assertEqual(final_p, 658)
+            self.assertEqual(old_p, 0)
             self.assertFalse(ok_below)
+            self.assertFalse(ok_border)
             self.assertTrue(ok_exact)
+
+        # Межові значення для lugi (min_price_raw=600.0)
+        _, _, lugi_599 = calculate_prices("feed.lugi.com.ua", 599.99)
+        lugi_final, lugi_old, lugi_600 = calculate_prices("feed.lugi.com.ua", 600.0)
+        self.assertFalse(lugi_599)
+        self.assertTrue(lugi_600)
+        self.assertEqual(lugi_final, 710)
+        self.assertEqual(lugi_old, 888)
 
 if __name__ == "__main__":
     unittest.main()
