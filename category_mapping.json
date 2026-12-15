@@ -6695,21 +6695,21 @@
   "1000_1": {
     "name_ua": "Новинки",
     "name_ru": "Новинки",
-    "portal_id": "1029",
+    "portal_id": "873",
     "supplier": "opt-drop",
     "maudau_official_name": "Дитячі столики"
   },
   "1000_2": {
     "name_ua": "Для будинку",
     "name_ru": "Для будинку",
-    "portal_id": "251",
+    "portal_id": "1549",
     "supplier": "opt-drop",
     "maudau_official_name": "Товари для дому"
   },
   "1000_3": {
     "name_ua": "Для будинку та саду",
     "name_ru": "Для будинку та саду",
-    "portal_id": "251",
+    "portal_id": "882",
     "supplier": "opt-drop",
     "maudau_official_name": "Товари для дому"
   },
@@ -6768,7 +6768,7 @@
   "1000_12": {
     "name_ua": "Стерилізатори",
     "name_ru": "Стерилізатори",
-    "portal_id": "1709",
+    "portal_id": "46",
     "supplier": "opt-drop",
     "maudau_official_name": "Техніка для дому"
   },
@@ -6781,13 +6781,13 @@
   "1000_14": {
     "name_ua": "Праски та відпарювачі",
     "name_ru": "Праски та відпарювачі",
-    "portal_id": "1694",
+    "portal_id": "1696",
     "supplier": "opt-drop"
   },
   "1000_15": {
     "name_ua": "Швейні машинки",
     "name_ru": "Швейні машинки",
-    "portal_id": "1709",
+    "portal_id": "2598",
     "supplier": "opt-drop",
     "maudau_official_name": "Техніка для дому"
   },
@@ -6800,13 +6800,13 @@
   "1000_17": {
     "name_ua": "Побутова техніка для кухні",
     "name_ru": "Побутова техніка для кухні",
-    "portal_id": "1668",
+    "portal_id": "1686",
     "supplier": "opt-drop"
   },
   "1000_18": {
     "name_ua": "Апарат для цукрової вати",
     "name_ru": "Апарат для цукрової вати",
-    "portal_id": "1708",
+    "portal_id": "3736",
     "supplier": "opt-drop",
     "maudau_official_name": "Техніка для кухні"
   },
@@ -6831,27 +6831,27 @@
   "1000_22": {
     "name_ua": "Ветчинниці",
     "name_ru": "Ветчинниці",
-    "portal_id": "1436",
+    "portal_id": "269",
     "supplier": "opt-drop",
     "maudau_official_name": "Кухонні ножі та аксесуари для ножів"
   },
   "1000_23": {
     "name_ua": "Грилі та електрошашличниці",
     "name_ru": "Грилі та електрошашличниці",
-    "portal_id": "1685",
+    "portal_id": "1691",
     "supplier": "opt-drop"
   },
   "1000_24": {
     "name_ua": "Котлетниці",
     "name_ru": "Котлетниці",
-    "portal_id": "1436",
+    "portal_id": "1482",
     "supplier": "opt-drop",
     "maudau_official_name": "Кухонні ножі та аксесуари для ножів"
   },
   "1000_25": {
     "name_ua": "Кавоварки та кавомашини",
     "name_ru": "Кавоварки та кавомашини",
-    "portal_id": "1695",
+    "portal_id": "3136",
     "supplier": "opt-drop"
   },
   "1000_26": {
@@ -6875,13 +6875,13 @@
   "1000_29": {
     "name_ua": "Міксери та Блендери",
     "name_ru": "Міксери та Блендери",
-    "portal_id": "1681",
+    "portal_id": "1686",
     "supplier": "opt-drop"
   },
   "1000_30": {
     "name_ua": "Морожениці",
     "name_ru": "Морожениці",
-    "portal_id": "1708",
+    "portal_id": "1689",
     "supplier": "opt-drop",
     "maudau_official_name": "Техніка для кухні"
   },
@@ -6932,28 +6932,28 @@
   "1000_38": {
     "name_ua": "Сушарки для овочів",
     "name_ru": "Сушарки для овочів",
-    "portal_id": "1708",
+    "portal_id": "1690",
     "supplier": "opt-drop",
     "maudau_official_name": "Техніка для кухні"
   },
   "1000_39": {
     "name_ua": "Посуд та приладдя для кухні",
     "name_ru": "Посуд та приладдя для кухні",
-    "portal_id": "1436",
+    "portal_id": "269",
     "supplier": "opt-drop",
     "maudau_official_name": "Кухонні ножі та аксесуари для ножів"
   },
   "1000_40": {
     "name_ua": "Баночки для зберігання",
     "name_ru": "Баночки для зберігання",
-    "portal_id": "1524",
+    "portal_id": "576",
     "supplier": "opt-drop",
     "maudau_official_name": "Зберігання та організація простору"
   },
   "1000_41": {
     "name_ua": "Бутилки для води",
     "name_ru": "Бутилки для води",
-    "portal_id": "275",
+    "portal_id": "583",
     "supplier": "opt-drop",
     "maudau_official_name": "Кришки для посуду"
   },
@@ -6979,7 +6979,7 @@
   "1000_45": {
     "name_ua": "Ножеточки",
     "name_ru": "Ножеточки",
-    "portal_id": "1436",
+    "portal_id": "1447",
     "supplier": "opt-drop",
     "maudau_official_name": "Кухонні ножі та аксесуари для ножів"
   },
@@ -7004,7 +7004,7 @@
   "1000_49": {
     "name_ua": "Кохонне приладдя",
     "name_ru": "Кохонне приладдя",
-    "portal_id": "1398",
+    "portal_id": "269",
     "supplier": "opt-drop"
   },
   "1000_50": {
@@ -7016,27 +7016,27 @@
   "1000_51": {
     "name_ua": "Чайники",
     "name_ru": "Чайники",
-    "portal_id": "586",
+    "portal_id": "1675",
     "supplier": "opt-drop"
   },
   "1000_52": {
     "name_ua": "Органайзери, кофри та аксесуари для зберігання речей",
     "name_ru": "Органайзери, кофри та аксесуари для зберігання речей",
-    "portal_id": "1524",
+    "portal_id": "1549",
     "supplier": "opt-drop",
     "maudau_official_name": "Зберігання та організація простору"
   },
   "1000_53": {
     "name_ua": "Для саду",
     "name_ru": "Для саду",
-    "portal_id": "1029",
+    "portal_id": "755",
     "supplier": "opt-drop",
     "maudau_official_name": "Дитячі столики"
   },
   "1000_54": {
     "name_ua": "Годинники, метеостанції та будильники",
     "name_ru": "Годинники, метеостанції та будильники",
-    "portal_id": "601",
+    "portal_id": "283",
     "supplier": "opt-drop",
     "maudau_official_name": "Меблі"
   },
@@ -7050,48 +7050,48 @@
   "1000_56": {
     "name_ua": "Товари для прибирання",
     "name_ru": "Товари для прибирання",
-    "portal_id": "1408",
+    "portal_id": "1445",
     "supplier": "opt-drop",
     "maudau_official_name": "Господарський інвентар"
   },
   "1000_57": {
     "name_ua": "Господарчі товари",
     "name_ru": "Господарчі товари",
-    "portal_id": "2377",
+    "portal_id": "1347",
     "supplier": "opt-drop"
   },
   "1000_58": {
     "name_ua": "Вимірювальні прилади та тестери",
     "name_ru": "Вимірювальні прилади та тестери",
-    "portal_id": "1616",
+    "portal_id": "2569",
     "supplier": "opt-drop",
     "maudau_official_name": "Прилади для здоров'я"
   },
   "1000_59": {
     "name_ua": "Інструменти",
     "name_ru": "Інструменти",
-    "portal_id": "2427",
+    "portal_id": "1642",
     "supplier": "opt-drop",
     "maudau_official_name": "Інструменти і обладнання"
   },
   "1000_60": {
     "name_ua": "Додаткові",
     "name_ru": "Додаткові",
-    "portal_id": "251",
+    "portal_id": "1642",
     "supplier": "opt-drop",
     "maudau_official_name": "Товари для дому"
   },
   "1000_61": {
     "name_ua": "Текстиль",
     "name_ru": "Текстиль",
-    "portal_id": "2287",
+    "portal_id": "1532",
     "supplier": "opt-drop",
     "maudau_official_name": "Текстиль для дому"
   },
   "1000_62": {
     "name_ua": "Накидки, чохли для меблів",
     "name_ru": "Накидки, чохли для меблів",
-    "portal_id": "1397",
+    "portal_id": "1488",
     "supplier": "opt-drop"
   },
   "1000_63": {
@@ -7110,13 +7110,13 @@
   "1000_65": {
     "name_ua": "Помпи для води",
     "name_ru": "Помпи для води",
-    "portal_id": "2374",
+    "portal_id": "3609",
     "supplier": "opt-drop"
   },
   "1000_66": {
     "name_ua": "Акумулятори",
     "name_ru": "Акумулятори",
-    "portal_id": "2105",
+    "portal_id": "2148",
     "supplier": "opt-drop",
     "maudau_official_name": "Альтернативні джерела енергії"
   },
@@ -7137,14 +7137,14 @@
   "1000_69": {
     "name_ua": "Проти комах",
     "name_ru": "Проти комах",
-    "portal_id": "4",
+    "portal_id": "1145",
     "supplier": "opt-drop",
     "maudau_official_name": "Засоби захисту від комах"
   },
   "1000_70": {
     "name_ua": "Відлякувачі тварин",
     "name_ru": "Відлякувачі тварин",
-    "portal_id": "4",
+    "portal_id": "1145",
     "supplier": "opt-drop",
     "maudau_official_name": "Засоби захисту від комах"
   },
@@ -7177,7 +7177,7 @@
   "1000_75": {
     "name_ua": "Годинники",
     "name_ru": "Годинники",
-    "portal_id": "2234",
+    "portal_id": "2389",
     "supplier": "opt-drop",
     "maudau_official_name": "Смарт-гаджети"
   },
@@ -7190,7 +7190,7 @@
   "1000_77": {
     "name_ua": "Краса та здоровʼя",
     "name_ru": "Краса та здоровʼя",
-    "portal_id": "83",
+    "portal_id": "1024",
     "supplier": "opt-drop",
     "maudau_official_name": "Краса і догляд"
   },
@@ -7204,27 +7204,27 @@
   "1000_79": {
     "name_ua": "Прилади для стрижки та гоління",
     "name_ru": "Прилади для стрижки та гоління",
-    "portal_id": "1029",
+    "portal_id": "1042",
     "supplier": "opt-drop",
     "maudau_official_name": "Дитячі столики"
   },
   "1000_80": {
     "name_ua": "Догляд за обличчям",
     "name_ru": "Догляд за обличчям",
-    "portal_id": "88",
+    "portal_id": "1947",
     "supplier": "opt-drop"
   },
   "1000_81": {
     "name_ua": "Косметика, дзеркала та бьюті-аксесуари",
     "name_ru": "Косметика, дзеркала та бьюті-аксесуари",
-    "portal_id": "83",
+    "portal_id": "1150",
     "supplier": "opt-drop",
     "maudau_official_name": "Краса і догляд"
   },
   "1000_82": {
     "name_ua": "Пензлики для макіяжу та аксесуари",
     "name_ru": "Пензлики для макіяжу та аксесуари",
-    "portal_id": "1168",
+    "portal_id": "1169",
     "supplier": "opt-drop"
   },
   "1000_83": {
@@ -7236,7 +7236,7 @@
   "1000_84": {
     "name_ua": "Все для маникюру та педикюру",
     "name_ru": "Все для маникюру та педикюру",
-    "portal_id": "1753",
+    "portal_id": "1284",
     "supplier": "opt-drop",
     "maudau_official_name": "Лампи для манікюру"
   },
@@ -7250,7 +7250,7 @@
   "1000_86": {
     "name_ua": "Плойки, випрямлячі, фени та стайлери",
     "name_ru": "Плойки, випрямлячі, фени та стайлери",
-    "portal_id": "1025",
+    "portal_id": "1037",
     "supplier": "opt-drop",
     "maudau_official_name": "Сонцезахисні окуляри"
   },
@@ -7277,27 +7277,27 @@
   "1000_90": {
     "name_ua": "Товари для здоровʼя",
     "name_ru": "Товари для здоровʼя",
-    "portal_id": "1577",
+    "portal_id": "1032",
     "supplier": "opt-drop"
   },
   "1000_91": {
     "name_ua": "Масажери та тренажери",
     "name_ru": "Масажери та тренажери",
-    "portal_id": "1577",
+    "portal_id": "1032",
     "supplier": "opt-drop",
     "maudau_official_name": "Товари для здоров'я"
   },
   "1000_92": {
     "name_ua": "Одяг та засоби для схуднення",
     "name_ru": "Одяг та засоби для схуднення",
-    "portal_id": "1577",
+    "portal_id": "2566",
     "supplier": "opt-drop",
     "maudau_official_name": "Товари для здоров'я"
   },
   "1000_93": {
     "name_ua": "Корегуюча білизна",
     "name_ru": "Корегуюча білизна",
-    "portal_id": "1577",
+    "portal_id": "2835",
     "supplier": "opt-drop",
     "maudau_official_name": "Товари для здоров'я"
   },
@@ -7310,13 +7310,13 @@
   "1000_95": {
     "name_ua": "Прилади для здоров'я",
     "name_ru": "Прилади для здоров'я",
-    "portal_id": "1616",
+    "portal_id": "1617",
     "supplier": "opt-drop"
   },
   "1000_96": {
     "name_ua": "Догляд за ротовою порожниною",
     "name_ru": "Догляд за ротовою порожниною",
-    "portal_id": "1027",
+    "portal_id": "499",
     "supplier": "opt-drop",
     "maudau_official_name": "Фотоепілятори"
   },
@@ -7337,7 +7337,7 @@
   "1000_99": {
     "name_ua": "Еспандери, турніки та фітнес-інвентар",
     "name_ru": "Еспандери, турніки та фітнес-інвентар",
-    "portal_id": "2245",
+    "portal_id": "2007",
     "supplier": "opt-drop",
     "maudau_official_name": "Товари для спорту"
   },
@@ -7351,7 +7351,7 @@
   "1000_101": {
     "name_ua": "Масажери для обличчя",
     "name_ru": "Масажери для обличчя",
-    "portal_id": "323",
+    "portal_id": "1947",
     "supplier": "opt-drop"
   },
   "1000_102": {
@@ -7369,34 +7369,34 @@
   "1000_104": {
     "name_ua": "Браслет-санітайзер",
     "name_ru": "Браслет-санітайзер",
-    "portal_id": "1067",
+    "portal_id": "837",
     "supplier": "opt-drop"
   },
   "1000_105": {
     "name_ua": "Товари для дітей",
     "name_ru": "Товари для дітей",
-    "portal_id": "2",
+    "portal_id": "137",
     "supplier": "opt-drop",
     "maudau_official_name": "Дитячі товари"
   },
   "1000_106": {
     "name_ua": "Іграшки",
     "name_ru": "Іграшки",
-    "portal_id": "2",
+    "portal_id": "114",
     "supplier": "opt-drop",
     "maudau_official_name": "Дитячі товари"
   },
   "1000_107": {
     "name_ua": "Неокуб",
     "name_ru": "Неокуб",
-    "portal_id": "110",
+    "portal_id": "649",
     "supplier": "opt-drop",
     "maudau_official_name": "Іграшки та творчість"
   },
   "1000_108": {
     "name_ua": "Розвиваючі",
     "name_ru": "Розвиваючі",
-    "portal_id": "110",
+    "portal_id": "3045",
     "supplier": "opt-drop",
     "maudau_official_name": "Іграшки та творчість"
   },
@@ -7409,14 +7409,14 @@
   "1000_110": {
     "name_ua": "Розумні іграшки",
     "name_ru": "Розумні іграшки",
-    "portal_id": "110",
+    "portal_id": "120",
     "supplier": "opt-drop",
     "maudau_official_name": "Іграшки та творчість"
   },
   "1000_111": {
     "name_ua": "Рольові ігри",
     "name_ru": "Рольові ігри",
-    "portal_id": "110",
+    "portal_id": "117",
     "supplier": "opt-drop",
     "maudau_official_name": "Іграшки та творчість"
   },
@@ -7430,49 +7430,49 @@
   "1000_113": {
     "name_ua": "Інтерактивні та літаючі іграшки",
     "name_ru": "Інтерактивні та літаючі іграшки",
-    "portal_id": "2",
+    "portal_id": "120",
     "supplier": "opt-drop",
     "maudau_official_name": "Дитячі товари"
   },
   "1000_114": {
     "name_ua": "Гоночні траси",
     "name_ru": "Гоночні траси",
-    "portal_id": "251",
+    "portal_id": "789",
     "supplier": "opt-drop",
     "maudau_official_name": "Товари для дому"
   },
   "1000_115": {
     "name_ua": "Дитячі фотоапарати та міні-принтери",
     "name_ru": "Дитячі фотоапарати та міні-принтери",
-    "portal_id": "2",
+    "portal_id": "3312",
     "supplier": "opt-drop",
     "maudau_official_name": "Дитячі товари"
   },
   "1000_116": {
     "name_ua": "Лялькі",
     "name_ru": "Лялькі",
-    "portal_id": "703",
+    "portal_id": "697",
     "supplier": "opt-drop",
     "maudau_official_name": "Одяг та аксесуари для ляльок та пупсів"
   },
   "1000_117": {
     "name_ua": "Спортивні товари та ігри",
     "name_ru": "Спортивні товари та ігри",
-    "portal_id": "2245",
+    "portal_id": "3074",
     "supplier": "opt-drop",
     "maudau_official_name": "Товари для спорту"
   },
   "1000_118": {
     "name_ua": "Розвиваючі килимкі",
     "name_ru": "Розвиваючі килимкі",
-    "portal_id": "251",
+    "portal_id": "133",
     "supplier": "opt-drop",
     "maudau_official_name": "Товари для дому"
   },
   "1000_119": {
     "name_ua": "Товари для творчості",
     "name_ru": "Товари для творчості",
-    "portal_id": "2108",
+    "portal_id": "1061",
     "supplier": "opt-drop"
   },
   "1000_120": {
@@ -7509,7 +7509,7 @@
   "1000_125": {
     "name_ua": "Нічникі та світильникі",
     "name_ru": "Нічникі та світильникі",
-    "portal_id": "687",
+    "portal_id": "852",
     "supplier": "opt-drop",
     "maudau_official_name": "Освітлення"
   },
@@ -7522,21 +7522,21 @@
   "1000_127": {
     "name_ua": "Ліжечка, колискові центри та стільці для годування",
     "name_ru": "Ліжечка, колискові центри та стільці для годування",
-    "portal_id": "601",
+    "portal_id": "44",
     "supplier": "opt-drop",
     "maudau_official_name": "Меблі"
   },
   "1000_128": {
     "name_ua": "Автокрісла, слінги та переноски",
     "name_ru": "Автокрісла, слінги та переноски",
-    "portal_id": "158",
+    "portal_id": "157",
     "supplier": "opt-drop",
     "maudau_official_name": "Дитячі коляски"
   },
   "1000_129": {
     "name_ua": "Одяг",
     "name_ru": "Одяг",
-    "portal_id": "252",
+    "portal_id": "2620",
     "supplier": "opt-drop",
     "maudau_official_name": "Текстиль для дому"
   },
@@ -7549,21 +7549,21 @@
   "1000_131": {
     "name_ua": "Купання та гігієна",
     "name_ru": "Купання та гігієна",
-    "portal_id": "2",
+    "portal_id": "58",
     "supplier": "opt-drop",
     "maudau_official_name": "Дитячі товари"
   },
   "1000_132": {
     "name_ua": "Ігрові намети,манежі та розвивальні килимки",
     "name_ru": "Ігрові намети,манежі та розвивальні килимки",
-    "portal_id": "97",
+    "portal_id": "104",
     "supplier": "opt-drop",
     "maudau_official_name": "Дитяча кімната"
   },
   "1000_133": {
     "name_ua": "Радіо та відео няні",
     "name_ru": "Радіо та відео няні",
-    "portal_id": "251",
+    "portal_id": "878",
     "supplier": "opt-drop",
     "maudau_official_name": "Товари для дому"
   },
@@ -7590,48 +7590,48 @@
   "1000_137": {
     "name_ua": "Відпочинок та туризм",
     "name_ru": "Відпочинок та туризм",
-    "portal_id": "2909",
+    "portal_id": "1745",
     "supplier": "opt-drop",
     "maudau_official_name": "Товари для туризму та кемпінгу"
   },
   "1000_138": {
     "name_ua": "Все для пляжу",
     "name_ru": "Все для пляжу",
-    "portal_id": "831",
+    "portal_id": "719",
     "supplier": "opt-drop",
     "maudau_official_name": "Іграшки для пісочниці та пляжу"
   },
   "1000_139": {
     "name_ua": "Надувні вироби",
     "name_ru": "Надувні вироби",
-    "portal_id": "2247",
+    "portal_id": "1745",
     "supplier": "opt-drop",
     "maudau_official_name": "Товари для туризму та кемпінгу"
   },
   "1000_140": {
     "name_ua": "Пляжні килимки",
     "name_ru": "Пляжні килимки",
-    "portal_id": "261",
+    "portal_id": "791",
     "supplier": "opt-drop"
   },
   "1000_141": {
     "name_ua": "Маски для плавання",
     "name_ru": "Маски для плавання",
-    "portal_id": "2245",
+    "portal_id": "2743",
     "supplier": "opt-drop",
     "maudau_official_name": "Товари для спорту"
   },
   "1000_142": {
     "name_ua": "Пляжні парасольки",
     "name_ru": "Пляжні парасольки",
-    "portal_id": "2251",
+    "portal_id": "719",
     "supplier": "opt-drop",
     "maudau_official_name": "Електролобзики"
   },
   "1000_143": {
     "name_ua": "Для пікніку",
     "name_ru": "Для пікніку",
-    "portal_id": "2247",
+    "portal_id": "709",
     "supplier": "opt-drop",
     "maudau_official_name": "Товари для туризму та кемпінгу"
   },
@@ -7650,20 +7650,20 @@
   "1000_146": {
     "name_ua": "Садові меблі",
     "name_ru": "Садові меблі",
-    "portal_id": "705",
+    "portal_id": "711",
     "supplier": "opt-drop"
   },
   "1000_147": {
     "name_ua": "Для риболовлі",
     "name_ru": "Для риболовлі",
-    "portal_id": "2635",
+    "portal_id": "2966",
     "supplier": "opt-drop",
     "maudau_official_name": "Товари для туризму та кемпінгу"
   },
   "1000_148": {
     "name_ua": "Сітки та сушарки для риби, грибів, овочів",
     "name_ru": "Сітки та сушарки для риби, грибів, овочів",
-    "portal_id": "1708",
+    "portal_id": "2966",
     "supplier": "opt-drop",
     "maudau_official_name": "Техніка для кухні"
   },
@@ -7676,48 +7676,48 @@
   "1000_150": {
     "name_ua": "Товари для спорту",
     "name_ru": "Товари для спорту",
-    "portal_id": "2245",
+    "portal_id": "165",
     "supplier": "opt-drop"
   },
   "1000_151": {
     "name_ua": "Спортивні сумки",
     "name_ru": "Спортивні сумки",
-    "portal_id": "2245",
+    "portal_id": "2252",
     "supplier": "opt-drop",
     "maudau_official_name": "Товари для спорту"
   },
   "1000_152": {
     "name_ua": "Спортивні ігрові мʼячі",
     "name_ru": "Спортивні ігрові мʼячі",
-    "portal_id": "2245",
+    "portal_id": "3074",
     "supplier": "opt-drop",
     "maudau_official_name": "Товари для спорту"
   },
   "1000_153": {
     "name_ua": "Тренажери та фітнес-обладнання",
     "name_ru": "Тренажери та фітнес-обладнання",
-    "portal_id": "2427",
+    "portal_id": "2014",
     "supplier": "opt-drop",
     "maudau_official_name": "Інструменти і обладнання"
   },
   "1000_154": {
     "name_ua": "Еспандери",
     "name_ru": "Еспандери",
-    "portal_id": "2245",
+    "portal_id": "2007",
     "supplier": "opt-drop",
     "maudau_official_name": "Товари для спорту"
   },
   "1000_155": {
     "name_ua": "Маски для тренувань",
     "name_ru": "Маски для тренувань",
-    "portal_id": "2245",
+    "portal_id": "2741",
     "supplier": "opt-drop",
     "maudau_official_name": "Товари для спорту"
   },
   "1000_156": {
     "name_ua": "Одяг, взуття, аксесуари",
     "name_ru": "Одяг, взуття, аксесуари",
-    "portal_id": "2098",
+    "portal_id": "2272",
     "supplier": "opt-drop"
   },
   "1000_157": {
@@ -7729,14 +7729,14 @@
   "1000_158": {
     "name_ua": "Портмоне",
     "name_ru": "Портмоне",
-    "portal_id": "2275",
+    "portal_id": "3057",
     "supplier": "opt-drop",
     "maudau_official_name": "Поясні сумки"
   },
   "1000_159": {
     "name_ua": "Сумки",
     "name_ru": "Сумки",
-    "portal_id": "2279",
+    "portal_id": "2289",
     "supplier": "opt-drop",
     "maudau_official_name": "Рюкзаки"
   },
@@ -7750,74 +7750,74 @@
   "1000_161": {
     "name_ua": "Аксесуари",
     "name_ru": "Аксесуари",
-    "portal_id": "2377",
+    "portal_id": "1025",
     "supplier": "opt-drop"
   },
   "1000_162": {
     "name_ua": "Чоловічі годинники",
     "name_ru": "Чоловічі годинники",
-    "portal_id": "2234",
+    "portal_id": "2389",
     "supplier": "opt-drop",
     "maudau_official_name": "Смарт-гаджети"
   },
   "1000_163": {
     "name_ua": "Толстовки",
     "name_ru": "Толстовки",
-    "portal_id": "2245",
+    "portal_id": "2619",
     "supplier": "opt-drop",
     "maudau_official_name": "Товари для спорту"
   },
   "1000_164": {
     "name_ua": "Дощовики",
     "name_ru": "Дощовики",
-    "portal_id": "1064",
+    "portal_id": "2657",
     "supplier": "opt-drop"
   },
   "1000_165": {
     "name_ua": "Рукавички",
     "name_ru": "Рукавички",
-    "portal_id": "252",
+    "portal_id": "2562",
     "supplier": "opt-drop",
     "maudau_official_name": "Текстиль для дому"
   },
   "1000_166": {
     "name_ua": "Автотовари",
     "name_ru": "Автотовари",
-    "portal_id": "1864",
+    "portal_id": "1873",
     "supplier": "opt-drop"
   },
   "1000_167": {
     "name_ua": "Автоелектроніка, мультимедіа та безпека",
     "name_ru": "Автоелектроніка, мультимедіа та безпека",
-    "portal_id": "641",
+    "portal_id": "2081",
     "supplier": "opt-drop",
     "maudau_official_name": "Електроніка"
   },
   "1000_168": {
     "name_ua": "Відеореестратори автомобільні",
     "name_ru": "Відеореестратори автомобільні",
-    "portal_id": "1868",
+    "portal_id": "2082",
     "supplier": "opt-drop",
     "maudau_official_name": "Автоелектроніка"
   },
   "1000_169": {
     "name_ua": "Камери, Скло та Дзеркала",
     "name_ru": "Камери, Скло та Дзеркала",
-    "portal_id": "254",
+    "portal_id": "2082",
     "supplier": "opt-drop",
     "maudau_official_name": "Інтер'єр і декор"
   },
   "1000_170": {
     "name_ua": "Магнітоли TV, DVD",
     "name_ru": "Магнітоли TV, DVD",
-    "portal_id": "1868",
+    "portal_id": "2080",
     "supplier": "opt-drop",
     "maudau_official_name": "Автоелектроніка"
   },
   "1000_171": {
     "name_ua": "GPS трекер",
     "name_ru": "GPS трекер",
-    "portal_id": "1868",
+    "portal_id": "2665",
     "supplier": "opt-drop",
     "maudau_official_name": "Автоелектроніка"
   },
@@ -7830,47 +7830,47 @@
   "1000_173": {
     "name_ua": "Рідке скло",
     "name_ru": "Рідке скло",
-    "portal_id": "251",
+    "portal_id": "607",
     "supplier": "opt-drop",
     "maudau_official_name": "Товари для дому"
   },
   "1000_174": {
     "name_ua": "Перетворювачі, інвертори та автоустаткування",
     "name_ru": "Перетворювачі, інвертори та автоустаткування",
-    "portal_id": "1869",
+    "portal_id": "2154",
     "supplier": "opt-drop",
     "maudau_official_name": "Автомобільні інвертори"
   },
   "1000_175": {
     "name_ua": "Пылесоси",
     "name_ru": "Пылесоси",
-    "portal_id": "1691",
+    "portal_id": "1698",
     "supplier": "opt-drop",
     "maudau_official_name": "Електрогрилі"
   },
   "1000_176": {
     "name_ua": "Імобілайзери",
     "name_ru": "Імобілайзери",
-    "portal_id": "2210",
+    "portal_id": "3711",
     "supplier": "opt-drop",
     "maudau_official_name": "Автоаксесуари"
   },
   "1000_177": {
     "name_ua": "Масажні подушки",
     "name_ru": "Масажні подушки",
-    "portal_id": "257",
+    "portal_id": "1032",
     "supplier": "opt-drop"
   },
   "1000_178": {
     "name_ua": "Аксесуари, комфорт та догляд за авто",
     "name_ru": "Аксесуари, комфорт та догляд за авто",
-    "portal_id": "2092",
+    "portal_id": "1873",
     "supplier": "opt-drop"
   },
   "1000_179": {
     "name_ua": "Органайзери для авто",
     "name_ru": "Органайзери для авто",
-    "portal_id": "2092",
+    "portal_id": "2211",
     "supplier": "opt-drop"
   },
   "1000_180": {
@@ -7882,87 +7882,87 @@
   "1000_181": {
     "name_ua": "Зоотовари",
     "name_ru": "Зоотовари",
-    "portal_id": "289",
+    "portal_id": "350",
     "supplier": "opt-drop"
   },
   "1000_182": {
     "name_ua": "Грумінг та гігієна тварин",
     "name_ru": "Грумінг та гігієна тварин",
-    "portal_id": "1029",
+    "portal_id": "1298",
     "supplier": "opt-drop",
     "maudau_official_name": "Дитячі столики"
   },
   "1000_183": {
     "name_ua": "Гребінці для тварин",
     "name_ru": "Гребінці для тварин",
-    "portal_id": "289",
+    "portal_id": "341",
     "supplier": "opt-drop",
     "maudau_official_name": "Зоотовари"
   },
   "1000_184": {
     "name_ua": "Для прибирання шерсті",
     "name_ru": "Для прибирання шерсті",
-    "portal_id": "289",
+    "portal_id": "342",
     "supplier": "opt-drop",
     "maudau_official_name": "Зоотовари"
   },
   "1000_185": {
     "name_ua": "Гігієна",
     "name_ru": "Гігієна",
-    "portal_id": "251",
+    "portal_id": "1296",
     "supplier": "opt-drop",
     "maudau_official_name": "Товари для дому"
   },
   "1000_186": {
     "name_ua": "Іграшки для тварин",
     "name_ru": "Іграшки для тварин",
-    "portal_id": "289",
+    "portal_id": "338",
     "supplier": "opt-drop",
     "maudau_official_name": "Зоотовари"
   },
   "1000_187": {
     "name_ua": "Лежанки, іграшки та аксесуари",
     "name_ru": "Лежанки, іграшки та аксесуари",
-    "portal_id": "289",
+    "portal_id": "297",
     "supplier": "opt-drop",
     "maudau_official_name": "Зоотовари"
   },
   "1000_188": {
     "name_ua": "Техніка та електроніка",
     "name_ru": "Техніка та електроніка",
-    "portal_id": "641",
+    "portal_id": "663",
     "supplier": "opt-drop"
   },
   "1000_189": {
     "name_ua": "Аксесуари для телефонів",
     "name_ru": "Аксесуари для телефонів",
-    "portal_id": "2106",
+    "portal_id": "659",
     "supplier": "opt-drop"
   },
   "1000_190": {
     "name_ua": "Тримачі та збільшувальне скло",
     "name_ru": "Тримачі та збільшувальне скло",
-    "portal_id": "610",
+    "portal_id": "1540",
     "supplier": "opt-drop",
     "maudau_official_name": "Рідини для склоомивача"
   },
   "1000_191": {
     "name_ua": "Зарядні пристрої, Power Bank",
     "name_ru": "Зарядні пристрої, Power Bank",
-    "portal_id": "2250",
+    "portal_id": "661",
     "supplier": "opt-drop",
     "maudau_official_name": "Компресори"
   },
   "1000_192": {
     "name_ua": "Навушники та гарнітури",
     "name_ru": "Навушники та гарнітури",
-    "portal_id": "1668",
+    "portal_id": "651",
     "supplier": "opt-drop"
   },
   "1000_193": {
     "name_ua": "Ігрові приставки, VR окуляри та комплектуючі",
     "name_ru": "Ігрові приставки, VR окуляри та комплектуючі",
-    "portal_id": "2235",
+    "portal_id": "2097",
     "supplier": "opt-drop",
     "maudau_official_name": "Товари для геймерів"
   },
@@ -7988,14 +7988,14 @@
   "1000_197": {
     "name_ua": "Комплектуючі та аксесуари для комп'ютерів та ноутбуків",
     "name_ru": "Комплектуючі та аксесуари для комп'ютерів та ноутбуків",
-    "portal_id": "2237",
+    "portal_id": "1838",
     "supplier": "opt-drop",
     "maudau_official_name": "Ноутбуки, ПК та аксесуари"
   },
   "1000_198": {
     "name_ua": "Комплектуючі для комп'ютерів та ноутбуків",
     "name_ru": "Комплектуючі для комп'ютерів та ноутбуків",
-    "portal_id": "2237",
+    "portal_id": "1839",
     "supplier": "opt-drop",
     "maudau_official_name": "Ноутбуки, ПК та аксесуари"
   },
@@ -8008,20 +8008,20 @@
   "1000_200": {
     "name_ua": "Аксесуари для комп'ютерів",
     "name_ru": "Аксесуари для комп'ютерів",
-    "portal_id": "2237",
+    "portal_id": "1839",
     "supplier": "opt-drop"
   },
   "1000_201": {
     "name_ua": "Зарядні станції, акумулятори та батареї",
     "name_ru": "Зарядні станції, акумулятори та батареї",
-    "portal_id": "2105",
+    "portal_id": "2083",
     "supplier": "opt-drop",
     "maudau_official_name": "Альтернативні джерела енергії"
   },
   "1000_202": {
     "name_ua": "Акумуляторні батарейки,батареї, зп",
     "name_ru": "Акумуляторні батарейки,батареї, зп",
-    "portal_id": "2148",
+    "portal_id": "95",
     "supplier": "opt-drop",
     "maudau_official_name": "Акумуляторні батареї для сонячних електростанцій"
   },
@@ -8034,7 +8034,7 @@
   "1000_204": {
     "name_ua": "Проектори та TV товари",
     "name_ru": "Проектори та TV товари",
-    "portal_id": "601",
+    "portal_id": "2094",
     "supplier": "opt-drop",
     "maudau_official_name": "Меблі"
   },
@@ -8053,7 +8053,7 @@
   "1000_207": {
     "name_ua": "Освітлення",
     "name_ru": "Освітлення",
-    "portal_id": "687",
+    "portal_id": "1120",
     "supplier": "opt-drop"
   },
   "1000_208": {
@@ -8078,14 +8078,14 @@
   "1000_211": {
     "name_ua": "Світлодіодні лампи LED",
     "name_ru": "Світлодіодні лампи LED",
-    "portal_id": "687",
+    "portal_id": "2083",
     "supplier": "opt-drop",
     "maudau_official_name": "Освітлення"
   },
   "1000_212": {
     "name_ua": "Диско лампи, шари, лазери",
     "name_ru": "Диско лампи, шари, лазери",
-    "portal_id": "687",
+    "portal_id": "2861",
     "supplier": "opt-drop",
     "maudau_official_name": "Освітлення"
   },
@@ -8098,13 +8098,13 @@
   "1000_214": {
     "name_ua": "Стельові світильники, лампи з датчиком руху",
     "name_ru": "Стельові світильники, лампи з датчиком руху",
-    "portal_id": "854",
+    "portal_id": "882",
     "supplier": "opt-drop"
   },
   "1000_215": {
     "name_ua": "Світильники",
     "name_ru": "Світильники",
-    "portal_id": "854",
+    "portal_id": "852",
     "supplier": "opt-drop"
   },
   "1000_216": {
@@ -8116,42 +8116,42 @@
   "1000_217": {
     "name_ua": "Охоронні системи і сигналізація",
     "name_ru": "Охоронні системи і сигналізація",
-    "portal_id": "1261",
+    "portal_id": "2524",
     "supplier": "opt-drop",
     "maudau_official_name": "Новорічні прикраси та декорації"
   },
   "1000_218": {
     "name_ua": "AJAX",
     "name_ru": "AJAX",
-    "portal_id": "2240",
+    "portal_id": "2661",
     "supplier": "opt-drop",
     "maudau_official_name": "Системи безпеки та відеонагляду"
   },
   "1000_219": {
     "name_ua": "Системи відеоспостереження",
     "name_ru": "Системи відеоспостереження",
-    "portal_id": "2240",
+    "portal_id": "2096",
     "supplier": "opt-drop",
     "maudau_official_name": "Системи безпеки та відеонагляду"
   },
   "1000_220": {
     "name_ua": "Гучномовці",
     "name_ru": "Гучномовці",
-    "portal_id": "251",
+    "portal_id": "3130",
     "supplier": "opt-drop",
     "maudau_official_name": "Товари для дому"
   },
   "1000_221": {
     "name_ua": "Детектори банкнот, лічильні машинки та калькулятори",
     "name_ru": "Детектори банкнот, лічильні машинки та калькулятори",
-    "portal_id": "115",
+    "portal_id": "3266",
     "supplier": "opt-drop",
     "maudau_official_name": "Іграшкові машинки та техніка"
   },
   "1000_222": {
     "name_ua": "Подарунки",
     "name_ru": "Подарунки",
-    "portal_id": "254",
+    "portal_id": "1542",
     "supplier": "opt-drop",
     "maudau_official_name": "Інтер'єр і декор"
   },
@@ -8177,7 +8177,7 @@
   "1000_226": {
     "name_ua": "Декор",
     "name_ru": "Декор",
-    "portal_id": "254",
+    "portal_id": "693",
     "supplier": "opt-drop",
     "maudau_official_name": "Інтер'єр і декор"
   },
@@ -8191,7 +8191,7 @@
   "1000_228": {
     "name_ua": "Фрейзери, електропилки для маникюру",
     "name_ru": "Фрейзери, електропилки для маникюру",
-    "portal_id": "1753",
+    "portal_id": "1757",
     "supplier": "opt-drop",
     "maudau_official_name": "Лампи для манікюру"
   },
@@ -8210,14 +8210,14 @@
   "1000_231": {
     "name_ua": "Ванночкі для ніг",
     "name_ru": "Ванночкі для ніг",
-    "portal_id": "1577",
+    "portal_id": "1032",
     "supplier": "opt-drop",
     "maudau_official_name": "Товари для здоров'я"
   },
   "1000_232": {
     "name_ua": "Надувні басейни",
     "name_ru": "Надувні басейни",
-    "portal_id": "2245",
+    "portal_id": "175",
     "supplier": "opt-drop",
     "maudau_official_name": "Товари для спорту"
   },
@@ -8230,7 +8230,7 @@
   "1000_234": {
     "name_ua": "Надувні крісла",
     "name_ru": "Надувні крісла",
-    "portal_id": "2247",
+    "portal_id": "1840",
     "supplier": "opt-drop",
     "maudau_official_name": "Товари для туризму та кемпінгу"
   },
@@ -8243,27 +8243,27 @@
   "1000_236": {
     "name_ua": "Медіаплеєри",
     "name_ru": "Медіаплеєри",
-    "portal_id": "641",
+    "portal_id": "1837",
     "supplier": "opt-drop",
     "maudau_official_name": "Електроніка"
   },
   "1000_754": {
     "name_ua": "Товари для Блекауту",
     "name_ru": "Товари для Блекауту",
-    "portal_id": "2105",
+    "portal_id": "2148",
     "supplier": "opt-drop",
     "maudau_official_name": "Альтернативні джерела енергії"
   },
   "1000_770": {
     "name_ua": "Меблі",
     "name_ru": "Меблі",
-    "portal_id": "601",
+    "portal_id": "1967",
     "supplier": "opt-drop"
   },
   "1000_771": {
     "name_ua": "Для саду та огороду",
     "name_ru": "Для саду та огороду",
-    "portal_id": "251",
+    "portal_id": "882",
     "supplier": "opt-drop",
     "maudau_official_name": "Товари для дому"
   },
@@ -8276,20 +8276,20 @@
   "1000_774": {
     "name_ua": "Надувні басейни та батути",
     "name_ru": "Надувні басейни та батути",
-    "portal_id": "2245",
+    "portal_id": "2854",
     "supplier": "opt-drop",
     "maudau_official_name": "Товари для спорту"
   },
   "1000_775": {
     "name_ua": "Акустичні системи, мікрофони та портативні колонки",
     "name_ru": "Акустичні системи, мікрофони та портативні колонки",
-    "portal_id": "1668",
+    "portal_id": "568",
     "supplier": "opt-drop"
   },
   "1000_776": {
     "name_ua": "Корсети, бандажі та коригуюча білизна",
     "name_ru": "Корсети, бандажі та коригуюча білизна",
-    "portal_id": "1577",
+    "portal_id": "3486",
     "supplier": "opt-drop",
     "maudau_official_name": "Товари для здоров'я"
   },
@@ -23158,7 +23158,7 @@
     "is_leaf": false
   },
   "2": {
-    "portal_id": "251",
+    "portal_id": "1549",
     "name_ua": "Все для Дома",
     "name_ru": "Все для Дома",
     "supplier": "forus",
@@ -26182,7 +26182,7 @@
   },
   "61": {
     "name_ua": "Сковорідки",
-    "portal_id": "2287",
+    "portal_id": "1532",
     "parentId": "58"
   },
   "3333_62": {
@@ -26753,7 +26753,7 @@
   },
   "147": {
     "name_ua": "Набори для пікніка",
-    "portal_id": "2635",
+    "portal_id": "2966",
     "parentId": "120"
   },
   "3333_148": {
@@ -39472,5 +39472,2435 @@
     "name_ua": "Скарбнички",
     "portal_id": "1562",
     "parentId": "7777_311"
+  },
+  "1000_2_v3": {
+    "name_ua": "Сковороди",
+    "portal_id": "271",
+    "parentId": "1000_2"
+  },
+  "1000_2_v4": {
+    "name_ua": "Каструлі",
+    "portal_id": "580",
+    "parentId": "1000_2"
+  },
+  "1000_2_v5": {
+    "name_ua": "Набори посуду для приготування",
+    "portal_id": "1486",
+    "parentId": "1000_2"
+  },
+  "1000_2_v6": {
+    "name_ua": "Ножі кухонні",
+    "portal_id": "584",
+    "parentId": "1000_2"
+  },
+  "1000_2_v7": {
+    "name_ua": "Термоси",
+    "portal_id": "272",
+    "parentId": "1000_2"
+  },
+  "1000_2_v8": {
+    "name_ua": "Пляшки для води",
+    "portal_id": "583",
+    "parentId": "1000_2"
+  },
+  "1000_2_v9": {
+    "name_ua": "Форми для випічки та запікання",
+    "portal_id": "273",
+    "parentId": "1000_2"
+  },
+  "1000_2_v10": {
+    "name_ua": "Вішалки для одягу",
+    "portal_id": "1406",
+    "parentId": "1000_2"
+  },
+  "1000_2_v11": {
+    "name_ua": "Полиці",
+    "portal_id": "1967",
+    "parentId": "1000_2"
+  },
+  "1000_2_v12": {
+    "name_ua": "Полиці для ванної кімнати",
+    "portal_id": "1427",
+    "parentId": "1000_2"
+  },
+  "1000_2_v13": {
+    "name_ua": "Шафи",
+    "portal_id": "1802",
+    "parentId": "1000_2"
+  },
+  "1000_2_v14": {
+    "name_ua": "Дивани",
+    "portal_id": "2465",
+    "parentId": "1000_2"
+  },
+  "1000_2_v15": {
+    "name_ua": "Журнальні столи",
+    "portal_id": "1912",
+    "parentId": "1000_2"
+  },
+  "1000_2_v16": {
+    "name_ua": "Радіоприймачі",
+    "portal_id": "2489",
+    "parentId": "1000_2"
+  },
+  "1000_2_v17": {
+    "name_ua": "Пилососи",
+    "portal_id": "1698",
+    "parentId": "1000_2"
+  },
+  "1000_2_v18": {
+    "name_ua": "Бутербродниці",
+    "portal_id": "1703",
+    "parentId": "1000_2"
+  },
+  "1000_2_v19": {
+    "name_ua": "Лійки для душу",
+    "portal_id": "2214",
+    "parentId": "1000_2"
+  },
+  "1000_2_v20": {
+    "name_ua": "Намети",
+    "portal_id": "2192",
+    "parentId": "1000_2"
+  },
+  "1000_2_v21": {
+    "name_ua": "Сушарки для білизни",
+    "portal_id": "80",
+    "parentId": "1000_2"
+  },
+  "1000_2_v22": {
+    "name_ua": "Сушарки для посуду",
+    "portal_id": "1500",
+    "parentId": "1000_2"
+  },
+  "1000_2_v23": {
+    "name_ua": "Автомобільні обігрівачі",
+    "portal_id": "2519",
+    "parentId": "1000_2"
+  },
+  "1000_2_v24": {
+    "name_ua": "Млини для спецій",
+    "portal_id": "1456",
+    "parentId": "1000_2"
+  },
+  "1000_2_v25": {
+    "name_ua": "Кухонний інвентар і аксесуари",
+    "portal_id": "269",
+    "parentId": "1000_2"
+  },
+  "1000_2_v26": {
+    "name_ua": "Придверні килимки",
+    "portal_id": "1530",
+    "parentId": "1000_2"
+  },
+  "1000_2_v27": {
+    "name_ua": "Настільні лампи",
+    "portal_id": "693",
+    "parentId": "1000_2"
+  },
+  "1000_2_v28": {
+    "name_ua": "Швабри",
+    "portal_id": "1445",
+    "parentId": "1000_2"
+  },
+  "1000_2_v29": {
+    "name_ua": "Годинники настінні",
+    "portal_id": "283",
+    "parentId": "1000_2"
+  },
+  "1000_2_v30": {
+    "name_ua": "Пледи",
+    "portal_id": "258",
+    "parentId": "1000_2"
+  },
+  "1000_2_v31": {
+    "name_ua": "Гірлянди",
+    "portal_id": "1265",
+    "parentId": "1000_2"
+  },
+  "1000_2_v32": {
+    "name_ua": "Шланги для поливу",
+    "portal_id": "755",
+    "parentId": "1000_2"
+  },
+  "1000_2_v33": {
+    "name_ua": "Контейнери та коробки для зберігання",
+    "portal_id": "1527",
+    "parentId": "1000_2"
+  },
+  "1000_77_v2": {
+    "name_ua": "Електробритви",
+    "portal_id": "1257",
+    "parentId": "1000_77"
+  },
+  "1000_77_v3": {
+    "name_ua": "Тримери для стрижки",
+    "portal_id": "1052",
+    "parentId": "1000_77"
+  },
+  "1000_77_v4": {
+    "name_ua": "Машинки для стрижки",
+    "portal_id": "1042",
+    "parentId": "1000_77"
+  },
+  "1000_77_v5": {
+    "name_ua": "Плойки для волосся",
+    "portal_id": "1038",
+    "parentId": "1000_77"
+  },
+  "1000_77_v6": {
+    "name_ua": "Стайлери та випрямлячі для волосся",
+    "portal_id": "1037",
+    "parentId": "1000_77"
+  },
+  "1000_77_v7": {
+    "name_ua": "Електромасажери",
+    "portal_id": "1032",
+    "parentId": "1000_77"
+  },
+  "1000_77_v8": {
+    "name_ua": "Дзеркала косметичні",
+    "portal_id": "1175",
+    "parentId": "1000_77"
+  },
+  "1000_77_v9": {
+    "name_ua": "Органайзери для косметики",
+    "portal_id": "1178",
+    "parentId": "1000_77"
+  },
+  "1000_77_v10": {
+    "name_ua": "Електричні зубні щітки",
+    "portal_id": "500",
+    "parentId": "1000_77"
+  },
+  "1000_77_v11": {
+    "name_ua": "Іригатори",
+    "portal_id": "499",
+    "parentId": "1000_77"
+  },
+  "1000_77_v12": {
+    "name_ua": "Епілятори",
+    "portal_id": "1026",
+    "parentId": "1000_77"
+  },
+  "1000_77_v13": {
+    "name_ua": "Пемзи та терки для ніг",
+    "portal_id": "1041",
+    "parentId": "1000_77"
+  },
+  "1000_77_v14": {
+    "name_ua": "Коректори та консилери для обличчя",
+    "portal_id": "1150",
+    "parentId": "1000_77"
+  },
+  "1000_77_v15": {
+    "name_ua": "Пензлі для макіяжу",
+    "portal_id": "1169",
+    "parentId": "1000_77"
+  },
+  "1000_77_v16": {
+    "name_ua": "Косметологічні прилади",
+    "portal_id": "1947",
+    "parentId": "1000_77"
+  },
+  "1000_77_v17": {
+    "name_ua": "Воскоплави",
+    "portal_id": "3670",
+    "parentId": "1000_77"
+  },
+  "1000_156_v3": {
+    "name_ua": "Жіночі кофти",
+    "portal_id": "2620",
+    "parentId": "1000_156"
+  },
+  "1000_156_v4": {
+    "name_ua": "Чоловічі жилети",
+    "portal_id": "2629",
+    "parentId": "1000_156"
+  },
+  "1000_156_v5": {
+    "name_ua": "Гермомішки",
+    "portal_id": "2194",
+    "parentId": "1000_156"
+  },
+  "1000_156_v6": {
+    "name_ua": "Рюкзаки",
+    "portal_id": "2279",
+    "parentId": "1000_156"
+  },
+  "1000_156_v7": {
+    "name_ua": "Чоловічі сумки та барсетки",
+    "portal_id": "2291",
+    "parentId": "1000_156"
+  },
+  "1000_156_v8": {
+    "name_ua": "Ящики та сумки для інструментів",
+    "portal_id": "1539",
+    "parentId": "1000_156"
+  },
+  "1000_156_v9": {
+    "name_ua": "Парасолі",
+    "portal_id": "1021",
+    "parentId": "1000_156"
+  },
+  "1000_156_v10": {
+    "name_ua": "Гаманці",
+    "portal_id": "3047",
+    "parentId": "1000_156"
+  },
+  "1000_156_v11": {
+    "name_ua": "Чоловічі шкарпетки",
+    "portal_id": "2625",
+    "parentId": "1000_156"
+  },
+  "1000_156_v12": {
+    "name_ua": "Бюстгальтери",
+    "portal_id": "2835",
+    "parentId": "1000_156"
+  },
+  "1000_156_v13": {
+    "name_ua": "Аксесуари для взуття",
+    "portal_id": "2098",
+    "parentId": "1000_156"
+  },
+  "1000_156_v14": {
+    "name_ua": "Захист для боксу та єдиноборств",
+    "portal_id": "2722",
+    "parentId": "1000_156"
+  },
+  "1000_156_v15": {
+    "name_ua": "Зимові рукавиці",
+    "portal_id": "2562",
+    "parentId": "1000_156"
+  },
+  "1000_57_v2": {
+    "name_ua": "Драбини та стрем'янки",
+    "portal_id": "805",
+    "parentId": "1000_57"
+  },
+  "1000_57_v3": {
+    "name_ua": "Відра",
+    "portal_id": "1441",
+    "parentId": "1000_57"
+  },
+  "1000_57_v4": {
+    "name_ua": "Кошики та відра для сміття",
+    "portal_id": "1438",
+    "parentId": "1000_57"
+  },
+  "1000_57_v5": {
+    "name_ua": "Сушарки для білизни",
+    "portal_id": "80",
+    "parentId": "1000_57"
+  },
+  "1000_57_v6": {
+    "name_ua": "Фітолампи для рослин (розсади)",
+    "portal_id": "2798",
+    "parentId": "1000_57"
+  },
+  "1000_57_v7": {
+    "name_ua": "Самоклеючі плівки",
+    "portal_id": "3540",
+    "parentId": "1000_57"
+  },
+  "1000_57_v8": {
+    "name_ua": "Скотч та клейкі стрічки",
+    "portal_id": "1059",
+    "parentId": "1000_57"
+  },
+  "1000_57_v9": {
+    "name_ua": "Швабри",
+    "portal_id": "1445",
+    "parentId": "1000_57"
+  },
+  "1000_57_v10": {
+    "name_ua": "Газові балони",
+    "portal_id": "1164",
+    "parentId": "1000_57"
+  },
+  "1000_57_v11": {
+    "name_ua": "Придверні килимки",
+    "portal_id": "1530",
+    "parentId": "1000_57"
+  },
+  "1000_57_v12": {
+    "name_ua": "Скребки та швабри для вікон",
+    "portal_id": "2311",
+    "parentId": "1000_57"
+  },
+  "1000_166_v2": {
+    "name_ua": "Автомагнітоли",
+    "portal_id": "2080",
+    "parentId": "1000_166"
+  },
+  "1000_166_v3": {
+    "name_ua": "Автомобільні компресори",
+    "portal_id": "2154",
+    "parentId": "1000_166"
+  },
+  "1000_166_v4": {
+    "name_ua": "Пускозарядні пристрої",
+    "portal_id": "2044",
+    "parentId": "1000_166"
+  },
+  "1000_166_v5": {
+    "name_ua": "Автомобільні пилососи",
+    "portal_id": "3056",
+    "parentId": "1000_166"
+  },
+  "1000_166_v6": {
+    "name_ua": "Ароматизатори в машину",
+    "portal_id": "1144",
+    "parentId": "1000_166"
+  },
+  "1000_166_v7": {
+    "name_ua": "Автомобільні інвертори",
+    "portal_id": "1869",
+    "parentId": "1000_166"
+  },
+  "1000_166_v8": {
+    "name_ua": "Чохли для коліс",
+    "portal_id": "2808",
+    "parentId": "1000_166"
+  },
+  "1000_166_v9": {
+    "name_ua": "Чохли на сидіння автомобіля",
+    "portal_id": "2165",
+    "parentId": "1000_166"
+  },
+  "1000_166_v10": {
+    "name_ua": "Автомобільні відеореєстратори",
+    "portal_id": "2082",
+    "parentId": "1000_166"
+  },
+  "1000_166_v11": {
+    "name_ua": "Парктроніки",
+    "portal_id": "3005",
+    "parentId": "1000_166"
+  },
+  "1000_166_v12": {
+    "name_ua": "Автохолодильники",
+    "portal_id": "1522",
+    "parentId": "1000_166"
+  },
+  "1000_166_v13": {
+    "name_ua": "Мийки високого тиску",
+    "portal_id": "1729",
+    "parentId": "1000_166"
+  },
+  "1000_166_v14": {
+    "name_ua": "Автомобільні вогнегасники",
+    "portal_id": "2438",
+    "parentId": "1000_166"
+  },
+  "1000_166_v15": {
+    "name_ua": "Автоакустика",
+    "portal_id": "2081",
+    "parentId": "1000_166"
+  },
+  "1000_166_v16": {
+    "name_ua": "Автомобільні тримачі",
+    "portal_id": "667",
+    "parentId": "1000_166"
+  },
+  "1000_166_v17": {
+    "name_ua": "Автолампи",
+    "portal_id": "2092",
+    "parentId": "1000_166"
+  },
+  "1000_166_v18": {
+    "name_ua": "Автосканери",
+    "portal_id": "3357",
+    "parentId": "1000_166"
+  },
+  "1000_166_v19": {
+    "name_ua": "FM-трансмітери",
+    "portal_id": "2326",
+    "parentId": "1000_166"
+  },
+  "1000_166_v20": {
+    "name_ua": "Автошторки",
+    "portal_id": "2807",
+    "parentId": "1000_166"
+  },
+  "1000_5_v2": {
+    "name_ua": "Міні-кондиціонери",
+    "portal_id": "2693",
+    "parentId": "1000_5"
+  },
+  "1000_4_v7": {
+    "name_ua": "Вентилятори",
+    "portal_id": "735",
+    "parentId": "1000_4"
+  },
+  "1000_4_v8": {
+    "name_ua": "Пилососи",
+    "portal_id": "1698",
+    "parentId": "1000_4"
+  },
+  "1000_4_v9": {
+    "name_ua": "Змішувачі",
+    "portal_id": "1899",
+    "parentId": "1000_4"
+  },
+  "1000_4_v10": {
+    "name_ua": "Душові системи",
+    "portal_id": "1904",
+    "parentId": "1000_4"
+  },
+  "1000_4_v11": {
+    "name_ua": "Льодогенератори",
+    "portal_id": "2028",
+    "parentId": "1000_4"
+  },
+  "1000_4_v12": {
+    "name_ua": "Пароочисники",
+    "portal_id": "1699",
+    "parentId": "1000_4"
+  },
+  "1000_4_v13": {
+    "name_ua": "Відпарювачі",
+    "portal_id": "1696",
+    "parentId": "1000_4"
+  },
+  "1000_4_v14": {
+    "name_ua": "Праски",
+    "portal_id": "1694",
+    "parentId": "1000_4"
+  },
+  "1000_4_v15": {
+    "name_ua": "Пральні машини",
+    "portal_id": "2274",
+    "parentId": "1000_4"
+  },
+  "1000_4_v16": {
+    "name_ua": "Настільні плити",
+    "portal_id": "1971",
+    "parentId": "1000_4"
+  },
+  "1000_4_v17": {
+    "name_ua": "Кавоварки",
+    "portal_id": "3136",
+    "parentId": "1000_4"
+  },
+  "1000_4_v18": {
+    "name_ua": "Кухонні комбайни",
+    "portal_id": "1678",
+    "parentId": "1000_4"
+  },
+  "1000_1_v3": {
+    "name_ua": "Дитячі цифрові фотоапарати, відеокамери та мініпринтери",
+    "portal_id": "3312",
+    "parentId": "1000_1"
+  },
+  "1000_1_v4": {
+    "name_ua": "Ножі кухонні",
+    "portal_id": "584",
+    "parentId": "1000_1"
+  },
+  "1000_1_v5": {
+    "name_ua": "Газові балони",
+    "portal_id": "1164",
+    "parentId": "1000_1"
+  },
+  "1000_1_v6": {
+    "name_ua": "Машинки для стрижки",
+    "portal_id": "1042",
+    "parentId": "1000_1"
+  },
+  "1000_1_v7": {
+    "name_ua": "Стайлери та випрямлячі для волосся",
+    "portal_id": "1037",
+    "parentId": "1000_1"
+  },
+  "1000_1_v8": {
+    "name_ua": "Світлодіодні стрічки",
+    "portal_id": "1948",
+    "parentId": "1000_1"
+  },
+  "1000_1_v9": {
+    "name_ua": "Блендери",
+    "portal_id": "1686",
+    "parentId": "1000_1"
+  },
+  "1000_1_v10": {
+    "name_ua": "Зволожувачі повітря",
+    "portal_id": "743",
+    "parentId": "1000_1"
+  },
+  "1000_1_v11": {
+    "name_ua": "Рації",
+    "portal_id": "1818",
+    "parentId": "1000_1"
+  },
+  "1000_1_v12": {
+    "name_ua": "Спальні місця для собак",
+    "portal_id": "350",
+    "parentId": "1000_1"
+  },
+  "1000_1_v13": {
+    "name_ua": "Харчові контейнери",
+    "portal_id": "1498",
+    "parentId": "1000_1"
+  },
+  "1000_1_v14": {
+    "name_ua": "Настінні ключниці",
+    "portal_id": "1548",
+    "parentId": "1000_1"
+  },
+  "1000_1_v15": {
+    "name_ua": "Батарейки та акумулятори",
+    "portal_id": "95",
+    "parentId": "1000_1"
+  },
+  "1000_1_v16": {
+    "name_ua": "Іграшки-антистрес",
+    "portal_id": "215",
+    "parentId": "1000_1"
+  },
+  "1000_105_v1": {
+    "name_ua": "Конструктори",
+    "portal_id": "123",
+    "parentId": "1000_105"
+  },
+  "1000_105_v2": {
+    "name_ua": "Іграшкові машинки та техніка",
+    "portal_id": "115",
+    "parentId": "1000_105"
+  },
+  "1000_105_v3": {
+    "name_ua": "М'які іграшки",
+    "portal_id": "114",
+    "parentId": "1000_105"
+  },
+  "1000_105_v4": {
+    "name_ua": "Інтерактивні іграшки",
+    "portal_id": "120",
+    "parentId": "1000_105"
+  },
+  "1000_105_v5": {
+    "name_ua": "Квадрокоптери",
+    "portal_id": "2386",
+    "parentId": "1000_105"
+  },
+  "1000_105_v6": {
+    "name_ua": "Дитячі парти",
+    "portal_id": "2843",
+    "parentId": "1000_105"
+  },
+  "1000_105_v7": {
+    "name_ua": "Манежі",
+    "portal_id": "104",
+    "parentId": "1000_105"
+  },
+  "1000_105_v8": {
+    "name_ua": "Дитячі ігрові намети",
+    "portal_id": "3108",
+    "parentId": "1000_105"
+  },
+  "1000_105_v9": {
+    "name_ua": "Мольберти",
+    "portal_id": "1003",
+    "parentId": "1000_105"
+  },
+  "1000_105_v10": {
+    "name_ua": "Дитячі шезлонги",
+    "portal_id": "103",
+    "parentId": "1000_105"
+  },
+  "1000_105_v11": {
+    "name_ua": "Боксерські мішки та груші",
+    "portal_id": "3045",
+    "parentId": "1000_105"
+  },
+  "1000_105_v12": {
+    "name_ua": "Дитяча іграшкова зброя та аксесуари",
+    "portal_id": "691",
+    "parentId": "1000_105"
+  },
+  "1000_105_v13": {
+    "name_ua": "Мильні бульбашки",
+    "portal_id": "815",
+    "parentId": "1000_105"
+  },
+  "1000_105_v14": {
+    "name_ua": "Настільні ігри, пазли, головоломки",
+    "portal_id": "643",
+    "parentId": "1000_105"
+  },
+  "1000_105_v15": {
+    "name_ua": "Ляльки",
+    "portal_id": "697",
+    "parentId": "1000_105"
+  },
+  "1000_105_v16": {
+    "name_ua": "Розвиваючі та ігрові килимки",
+    "portal_id": "133",
+    "parentId": "1000_105"
+  },
+  "1000_105_v17": {
+    "name_ua": "Нічники",
+    "portal_id": "852",
+    "parentId": "1000_105"
+  },
+  "1000_105_v18": {
+    "name_ua": "Шкільні рюкзаки та ранці",
+    "portal_id": "867",
+    "parentId": "1000_105"
+  },
+  "1000_105_v19": {
+    "name_ua": "Дитячі ігрові набори",
+    "portal_id": "117",
+    "parentId": "1000_105"
+  },
+  "1000_105_v20": {
+    "name_ua": "Роботи-іграшки",
+    "portal_id": "588",
+    "parentId": "1000_105"
+  },
+  "1000_105_v21": {
+    "name_ua": "Дитячі цифрові фотоапарати, відеокамери та мініпринтери",
+    "portal_id": "3312",
+    "parentId": "1000_105"
+  },
+  "1000_188_v1": {
+    "name_ua": "Портативні колонки",
+    "portal_id": "568",
+    "parentId": "1000_188"
+  },
+  "1000_188_v2": {
+    "name_ua": "Повербанки",
+    "portal_id": "661",
+    "parentId": "1000_188"
+  },
+  "1000_188_v3": {
+    "name_ua": "Портативні зарядні станції",
+    "portal_id": "653",
+    "parentId": "1000_188"
+  },
+  "1000_188_v4": {
+    "name_ua": "Генератори",
+    "portal_id": "2132",
+    "parentId": "1000_188"
+  },
+  "1000_188_v5": {
+    "name_ua": "Мережеві фільтри, перехідники та подовжувачі",
+    "portal_id": "858",
+    "parentId": "1000_188"
+  },
+  "1000_188_v6": {
+    "name_ua": "Зарядні пристрої для телефонів",
+    "portal_id": "659",
+    "parentId": "1000_188"
+  },
+  "1000_188_v7": {
+    "name_ua": "Мікрофони",
+    "portal_id": "2088",
+    "parentId": "1000_188"
+  },
+  "1000_188_v8": {
+    "name_ua": "Навушники",
+    "portal_id": "651",
+    "parentId": "1000_188"
+  },
+  "1000_188_v9": {
+    "name_ua": "Маршрутизатори",
+    "portal_id": "2135",
+    "parentId": "1000_188"
+  },
+  "1000_188_v10": {
+    "name_ua": "Модеми 3G/4G",
+    "portal_id": "1835",
+    "parentId": "1000_188"
+  },
+  "1000_188_v11": {
+    "name_ua": "Комп'ютерні миші",
+    "portal_id": "1838",
+    "parentId": "1000_188"
+  },
+  "1000_188_v12": {
+    "name_ua": "Клавіатури",
+    "portal_id": "1839",
+    "parentId": "1000_188"
+  },
+  "1000_188_v13": {
+    "name_ua": "Підставки для ноутбуків",
+    "portal_id": "1809",
+    "parentId": "1000_188"
+  },
+  "1000_188_v14": {
+    "name_ua": "Автомобільні інвертори",
+    "portal_id": "1869",
+    "parentId": "1000_188"
+  },
+  "1000_188_v15": {
+    "name_ua": "Акумуляторні батареї для сонячних електростанцій",
+    "portal_id": "2148",
+    "parentId": "1000_188"
+  },
+  "1000_188_v16": {
+    "name_ua": "Радіоприймачі",
+    "portal_id": "2489",
+    "parentId": "1000_188"
+  },
+  "1000_188_v17": {
+    "name_ua": "Штативи",
+    "portal_id": "2095",
+    "parentId": "1000_188"
+  },
+  "1000_188_v18": {
+    "name_ua": "Проектори",
+    "portal_id": "2085",
+    "parentId": "1000_188"
+  },
+  "1000_188_v19": {
+    "name_ua": "Приставки Smart TV та медіаплеєри",
+    "portal_id": "1837",
+    "parentId": "1000_188"
+  },
+  "1000_188_v20": {
+    "name_ua": "Журнальні столи",
+    "portal_id": "1912",
+    "parentId": "1000_188"
+  },
+  "1000_39_v1": {
+    "name_ua": "Сковороди",
+    "portal_id": "271",
+    "parentId": "1000_39"
+  },
+  "1000_39_v2": {
+    "name_ua": "Набори посуду для приготування",
+    "portal_id": "1486",
+    "parentId": "1000_39"
+  },
+  "1000_39_v3": {
+    "name_ua": "Каструлі",
+    "portal_id": "580",
+    "parentId": "1000_39"
+  },
+  "1000_39_v4": {
+    "name_ua": "Термоси",
+    "portal_id": "272",
+    "parentId": "1000_39"
+  },
+  "1000_39_v5": {
+    "name_ua": "Столові прибори",
+    "portal_id": "277",
+    "parentId": "1000_39"
+  },
+  "1000_39_v6": {
+    "name_ua": "Набори кухонних ножів",
+    "portal_id": "1444",
+    "parentId": "1000_39"
+  },
+  "1000_39_v7": {
+    "name_ua": "Ножі кухонні",
+    "portal_id": "584",
+    "parentId": "1000_39"
+  },
+  "1000_39_v8": {
+    "name_ua": "Сушарки для посуду",
+    "portal_id": "1500",
+    "parentId": "1000_39"
+  },
+  "1000_39_v9": {
+    "name_ua": "Форми для випічки та запікання",
+    "portal_id": "273",
+    "parentId": "1000_39"
+  },
+  "1000_39_v10": {
+    "name_ua": "Харчові контейнери",
+    "portal_id": "1498",
+    "parentId": "1000_39"
+  },
+  "1000_39_v11": {
+    "name_ua": "Ланч-бокси",
+    "portal_id": "1492",
+    "parentId": "1000_39"
+  },
+  "1000_39_v12": {
+    "name_ua": "Чайники для плити",
+    "portal_id": "586",
+    "parentId": "1000_39"
+  },
+  "1000_39_v13": {
+    "name_ua": "Обробні дошки",
+    "portal_id": "585",
+    "parentId": "1000_39"
+  },
+  "1000_39_v14": {
+    "name_ua": "Ємності для спецій",
+    "portal_id": "576",
+    "parentId": "1000_39"
+  },
+  "1000_39_v15": {
+    "name_ua": "Пляшки для води",
+    "portal_id": "583",
+    "parentId": "1000_39"
+  },
+  "1000_39_v16": {
+    "name_ua": "Полиці",
+    "portal_id": "1967",
+    "parentId": "1000_39"
+  },
+  "1000_59_v1": {
+    "name_ua": "Набори електроінструментів",
+    "portal_id": "2409",
+    "parentId": "1000_59"
+  },
+  "1000_59_v2": {
+    "name_ua": "Шурупокрути",
+    "portal_id": "2200",
+    "parentId": "1000_59"
+  },
+  "1000_59_v3": {
+    "name_ua": "Шліфувальні та полірувальні машини",
+    "portal_id": "2191",
+    "parentId": "1000_59"
+  },
+  "1000_59_v4": {
+    "name_ua": "Бензопили",
+    "portal_id": "1720",
+    "parentId": "1000_59"
+  },
+  "1000_59_v5": {
+    "name_ua": "Електропили",
+    "portal_id": "1721",
+    "parentId": "1000_59"
+  },
+  "1000_59_v6": {
+    "name_ua": "Гайковерти",
+    "portal_id": "2290",
+    "parentId": "1000_59"
+  },
+  "1000_59_v7": {
+    "name_ua": "Секатори",
+    "portal_id": "729",
+    "parentId": "1000_59"
+  },
+  "1000_59_v8": {
+    "name_ua": "Зварювальні інвертори",
+    "portal_id": "2420",
+    "parentId": "1000_59"
+  },
+  "1000_59_v9": {
+    "name_ua": "Лазерні рівні та нівеліри",
+    "portal_id": "1659",
+    "parentId": "1000_59"
+  },
+  "1000_59_v10": {
+    "name_ua": "Перфоратори",
+    "portal_id": "2178",
+    "parentId": "1000_59"
+  },
+  "1000_59_v11": {
+    "name_ua": "Садові ножиці",
+    "portal_id": "733",
+    "parentId": "1000_59"
+  },
+  "1000_59_v12": {
+    "name_ua": "Садові пилососи та повітродуви",
+    "portal_id": "1731",
+    "parentId": "1000_59"
+  },
+  "1000_59_v13": {
+    "name_ua": "Газонокосарки",
+    "portal_id": "1726",
+    "parentId": "1000_59"
+  },
+  "1000_59_v14": {
+    "name_ua": "Садові тримери та мотокоси",
+    "portal_id": "1717",
+    "parentId": "1000_59"
+  },
+  "1000_59_v15": {
+    "name_ua": "Культиватори",
+    "portal_id": "1724",
+    "parentId": "1000_59"
+  },
+  "1000_59_v16": {
+    "name_ua": "Електровикрутки",
+    "portal_id": "1811",
+    "parentId": "1000_59"
+  },
+  "1000_59_v17": {
+    "name_ua": "Лопати",
+    "portal_id": "721",
+    "parentId": "1000_59"
+  },
+  "1000_59_v18": {
+    "name_ua": "Свердла",
+    "portal_id": "1667",
+    "parentId": "1000_59"
+  },
+  "1000_59_v19": {
+    "name_ua": "Ключі та набори ключів",
+    "portal_id": "1644",
+    "parentId": "1000_59"
+  },
+  "1000_59_v20": {
+    "name_ua": "Комплектуючі для пил ланцюгових",
+    "portal_id": "3209",
+    "parentId": "1000_59"
+  },
+  "1000_207_v1": {
+    "name_ua": "Вуличні світильники",
+    "portal_id": "882",
+    "parentId": "1000_207"
+  },
+  "1000_207_v2": {
+    "name_ua": "Прожектори",
+    "portal_id": "1194",
+    "parentId": "1000_207"
+  },
+  "1000_207_v3": {
+    "name_ua": "Настільні лампи",
+    "portal_id": "693",
+    "parentId": "1000_207"
+  },
+  "1000_207_v4": {
+    "name_ua": "Нічники",
+    "portal_id": "852",
+    "parentId": "1000_207"
+  },
+  "1000_207_v5": {
+    "name_ua": "Лампочки",
+    "portal_id": "689",
+    "parentId": "1000_207"
+  },
+  "1000_207_v6": {
+    "name_ua": "Студійне світло",
+    "portal_id": "2083",
+    "parentId": "1000_207"
+  },
+  "1000_207_v7": {
+    "name_ua": "Світлодіодні стрічки",
+    "portal_id": "1948",
+    "parentId": "1000_207"
+  },
+  "1000_207_v8": {
+    "name_ua": "Стельові світильники",
+    "portal_id": "854",
+    "parentId": "1000_207"
+  },
+  "1000_207_v9": {
+    "name_ua": "Бра та настінні світильники",
+    "portal_id": "853",
+    "parentId": "1000_207"
+  },
+  "1000_17_v1": {
+    "name_ua": "Аерогрилі",
+    "portal_id": "1687",
+    "parentId": "1000_17"
+  },
+  "1000_17_v2": {
+    "name_ua": "Фритюрниці",
+    "portal_id": "1750",
+    "parentId": "1000_17"
+  },
+  "1000_17_v3": {
+    "name_ua": "Побутові вакуумні пакувальники",
+    "portal_id": "1688",
+    "parentId": "1000_17"
+  },
+  "1000_17_v4": {
+    "name_ua": "М'ясорубки",
+    "portal_id": "1671",
+    "parentId": "1000_17"
+  },
+  "1000_17_v5": {
+    "name_ua": "Кухонні комбайни",
+    "portal_id": "1678",
+    "parentId": "1000_17"
+  },
+  "1000_17_v6": {
+    "name_ua": "Міксери",
+    "portal_id": "1681",
+    "parentId": "1000_17"
+  },
+  "1000_17_v7": {
+    "name_ua": "Кухонні подрібнювачі",
+    "portal_id": "1712",
+    "parentId": "1000_17"
+  },
+  "1000_17_v8": {
+    "name_ua": "Кавомолки",
+    "portal_id": "1465",
+    "parentId": "1000_17"
+  },
+  "1000_17_v9": {
+    "name_ua": "Соковижималки",
+    "portal_id": "1693",
+    "parentId": "1000_17"
+  },
+  "1000_17_v10": {
+    "name_ua": "Бутербродниці",
+    "portal_id": "1703",
+    "parentId": "1000_17"
+  },
+  "1000_17_v11": {
+    "name_ua": "Вафельниці",
+    "portal_id": "1704",
+    "parentId": "1000_17"
+  },
+  "1000_17_v12": {
+    "name_ua": "Електрогрилі",
+    "portal_id": "1691",
+    "parentId": "1000_17"
+  },
+  "1000_17_v13": {
+    "name_ua": "Мультиварки",
+    "portal_id": "1680",
+    "parentId": "1000_17"
+  },
+  "1000_17_v14": {
+    "name_ua": "Електрочайники",
+    "portal_id": "1675",
+    "parentId": "1000_17"
+  },
+  "1000_17_v15": {
+    "name_ua": "Кухонний інвентар і аксесуари",
+    "portal_id": "269",
+    "parentId": "1000_17"
+  },
+  "1000_137_v1": {
+    "name_ua": "Басейни",
+    "portal_id": "2854",
+    "parentId": "1000_137"
+  },
+  "1000_137_v2": {
+    "name_ua": "Дитячі басейни",
+    "portal_id": "175",
+    "parentId": "1000_137"
+  },
+  "1000_137_v3": {
+    "name_ua": "Шезлонги та лежаки",
+    "portal_id": "713",
+    "parentId": "1000_137"
+  },
+  "1000_137_v4": {
+    "name_ua": "Розкладачки",
+    "portal_id": "1764",
+    "parentId": "1000_137"
+  },
+  "1000_137_v5": {
+    "name_ua": "Садові та пляжні парасолі",
+    "portal_id": "719",
+    "parentId": "1000_137"
+  },
+  "1000_137_v6": {
+    "name_ua": "Біноклі",
+    "portal_id": "2126",
+    "parentId": "1000_137"
+  },
+  "1000_137_v7": {
+    "name_ua": "Термосумки",
+    "portal_id": "1519",
+    "parentId": "1000_137"
+  },
+  "1000_137_v8": {
+    "name_ua": "Аксесуари для риболовлі",
+    "portal_id": "2966",
+    "parentId": "1000_137"
+  },
+  "1000_137_v9": {
+    "name_ua": "Автомобільні обігрівачі",
+    "portal_id": "2519",
+    "parentId": "1000_137"
+  },
+  "1000_137_v10": {
+    "name_ua": "Газові обігрівачі",
+    "portal_id": "2909",
+    "parentId": "1000_137"
+  },
+  "1000_137_v11": {
+    "name_ua": "Газові балони",
+    "portal_id": "1164",
+    "parentId": "1000_137"
+  },
+  "1000_137_v12": {
+    "name_ua": "Садові столи",
+    "portal_id": "709",
+    "parentId": "1000_137"
+  },
+  "1000_137_v13": {
+    "name_ua": "Садові стільці",
+    "portal_id": "711",
+    "parentId": "1000_137"
+  },
+  "1000_137_v14": {
+    "name_ua": "Намети",
+    "portal_id": "2192",
+    "parentId": "1000_137"
+  },
+  "1000_137_v15": {
+    "name_ua": "Туристичні дощовики та пончо",
+    "portal_id": "2657",
+    "parentId": "1000_137"
+  },
+  "1000_137_v16": {
+    "name_ua": "Туристичні рюкзаки",
+    "portal_id": "2195",
+    "parentId": "1000_137"
+  },
+  "1000_137_v17": {
+    "name_ua": "Спальні мішки",
+    "portal_id": "2167",
+    "parentId": "1000_137"
+  },
+  "1000_137_v18": {
+    "name_ua": "Гамаки",
+    "portal_id": "715",
+    "parentId": "1000_137"
+  },
+  "1000_3_v1": {
+    "name_ua": "Гамаки",
+    "portal_id": "715",
+    "parentId": "1000_3"
+  },
+  "1000_3_v2": {
+    "name_ua": "Журнальні столи",
+    "portal_id": "1912",
+    "parentId": "1000_3"
+  },
+  "1000_3_v3": {
+    "name_ua": "Комп'ютерні столи",
+    "portal_id": "1799",
+    "parentId": "1000_3"
+  },
+  "1000_3_v4": {
+    "name_ua": "Шланги для поливу",
+    "portal_id": "755",
+    "parentId": "1000_3"
+  },
+  "1000_3_v5": {
+    "name_ua": "Намети",
+    "portal_id": "2192",
+    "parentId": "1000_3"
+  },
+  "1000_3_v6": {
+    "name_ua": "Самоклеючі плівки",
+    "portal_id": "3540",
+    "parentId": "1000_3"
+  },
+  "1000_3_v7": {
+    "name_ua": "Сонячні панелі",
+    "portal_id": "2257",
+    "parentId": "1000_3"
+  },
+  "1000_3_v8": {
+    "name_ua": "Мийки високого тиску",
+    "portal_id": "1729",
+    "parentId": "1000_3"
+  },
+  "1000_3_v9": {
+    "name_ua": "Садові пилососи та повітродуви",
+    "portal_id": "1731",
+    "parentId": "1000_3"
+  },
+  "1000_3_v10": {
+    "name_ua": "Фітолампи для рослин (розсади)",
+    "portal_id": "2798",
+    "parentId": "1000_3"
+  },
+  "1000_3_v11": {
+    "name_ua": "Занурювальні насоси",
+    "portal_id": "1734",
+    "parentId": "1000_3"
+  },
+  "1000_3_v12": {
+    "name_ua": "Годинники настільні",
+    "portal_id": "1541",
+    "parentId": "1000_3"
+  },
+  "1000_3_v13": {
+    "name_ua": "Швабри",
+    "portal_id": "1445",
+    "parentId": "1000_3"
+  },
+  "1000_181_v1": {
+    "name_ua": "Іграшки для собак",
+    "portal_id": "338",
+    "parentId": "1000_181"
+  },
+  "1000_181_v2": {
+    "name_ua": "Кігтеточки та ігрові комплекси",
+    "portal_id": "375",
+    "parentId": "1000_181"
+  },
+  "1000_181_v3": {
+    "name_ua": "Клітки та вольєри для птахів",
+    "portal_id": "419",
+    "parentId": "1000_181"
+  },
+  "1000_181_v4": {
+    "name_ua": "Переноски для собак",
+    "portal_id": "320",
+    "parentId": "1000_181"
+  },
+  "1000_181_v5": {
+    "name_ua": "Машинки для стрижки собак",
+    "portal_id": "1298",
+    "parentId": "1000_181"
+  },
+  "1000_181_v6": {
+    "name_ua": "Пуходерки та щітки для собак",
+    "portal_id": "342",
+    "parentId": "1000_181"
+  },
+  "1000_181_v7": {
+    "name_ua": "Миски та контейнери для собак",
+    "portal_id": "297",
+    "parentId": "1000_181"
+  },
+  "1000_181_v8": {
+    "name_ua": "Повідці для собак",
+    "portal_id": "637",
+    "parentId": "1000_181"
+  },
+  "1000_181_v9": {
+    "name_ua": "Туалети для цуценят",
+    "portal_id": "346",
+    "parentId": "1000_181"
+  },
+  "1000_181_v10": {
+    "name_ua": "Одяг для собак",
+    "portal_id": "883",
+    "parentId": "1000_181"
+  },
+  "1000_181_v11": {
+    "name_ua": "Аксесуари для грумінгу собак",
+    "portal_id": "1296",
+    "parentId": "1000_181"
+  },
+  "1000_150_v1": {
+    "name_ua": "Велотренажери",
+    "portal_id": "2000",
+    "parentId": "1000_150"
+  },
+  "1000_150_v2": {
+    "name_ua": "Бігові доріжки",
+    "portal_id": "2001",
+    "parentId": "1000_150"
+  },
+  "1000_150_v3": {
+    "name_ua": "Тренажери для пресу",
+    "portal_id": "2014",
+    "parentId": "1000_150"
+  },
+  "1000_150_v4": {
+    "name_ua": "Кістьові тренажери та еспандери",
+    "portal_id": "2007",
+    "parentId": "1000_150"
+  },
+  "1000_150_v5": {
+    "name_ua": "Скакалки",
+    "portal_id": "2006",
+    "parentId": "1000_150"
+  },
+  "1000_150_v6": {
+    "name_ua": "Килимки для фітнесу, пілатесу та йоги",
+    "portal_id": "2010",
+    "parentId": "1000_150"
+  },
+  "1000_150_v7": {
+    "name_ua": "Ручні масажери",
+    "portal_id": "2442",
+    "parentId": "1000_150"
+  },
+  "1000_150_v8": {
+    "name_ua": "Спортивні сумки та чохли",
+    "portal_id": "2252",
+    "parentId": "1000_150"
+  },
+  "1000_52_v1": {
+    "name_ua": "Вішалки для одягу",
+    "portal_id": "1406",
+    "parentId": "1000_52"
+  },
+  "1000_52_v2": {
+    "name_ua": "Полиці",
+    "portal_id": "1967",
+    "parentId": "1000_52"
+  },
+  "1000_52_v3": {
+    "name_ua": "Підставки для квітів",
+    "portal_id": "741",
+    "parentId": "1000_52"
+  },
+  "1000_52_v4": {
+    "name_ua": "Шафи",
+    "portal_id": "1802",
+    "parentId": "1000_52"
+  },
+  "1000_52_v5": {
+    "name_ua": "Тримачі для рушників",
+    "portal_id": "1424",
+    "parentId": "1000_52"
+  },
+  "1000_52_v6": {
+    "name_ua": "Контейнери та коробки для зберігання",
+    "portal_id": "1527",
+    "parentId": "1000_52"
+  },
+  "1000_52_v7": {
+    "name_ua": "Чохли для одягу",
+    "portal_id": "1397",
+    "parentId": "1000_52"
+  },
+  "1000_61_v1": {
+    "name_ua": "Електропростирадла",
+    "portal_id": "2287",
+    "parentId": "1000_61"
+  },
+  "1000_61_v2": {
+    "name_ua": "Наматрацники",
+    "portal_id": "259",
+    "parentId": "1000_61"
+  },
+  "1000_61_v3": {
+    "name_ua": "Простирадла",
+    "portal_id": "566",
+    "parentId": "1000_61"
+  },
+  "1000_61_v4": {
+    "name_ua": "Ковдри",
+    "portal_id": "256",
+    "parentId": "1000_61"
+  },
+  "1000_61_v5": {
+    "name_ua": "Комплекти постільної білизни",
+    "portal_id": "255",
+    "parentId": "1000_61"
+  },
+  "1000_61_v6": {
+    "name_ua": "Подушки",
+    "portal_id": "257",
+    "parentId": "1000_61"
+  },
+  "1000_219_v1": {
+    "name_ua": "Реєстратори для відеоспостереження",
+    "portal_id": "2196",
+    "parentId": "1000_219"
+  },
+  "1000_91_v1": {
+    "name_ua": "Балансувальні платформи",
+    "portal_id": "2571",
+    "parentId": "1000_91"
+  },
+  "1000_91_v2": {
+    "name_ua": "Ортопедичні корсети",
+    "portal_id": "3486",
+    "parentId": "1000_91"
+  },
+  "1000_91_v3": {
+    "name_ua": "Тренажери для пресу",
+    "portal_id": "2014",
+    "parentId": "1000_91"
+  },
+  "1000_91_v4": {
+    "name_ua": "Ручні масажери",
+    "portal_id": "2442",
+    "parentId": "1000_91"
+  },
+  "1000_56_v1": {
+    "name_ua": "Скребки та швабри для вікон",
+    "portal_id": "2311",
+    "parentId": "1000_56"
+  },
+  "1000_56_v2": {
+    "name_ua": "Пароочисники",
+    "portal_id": "1699",
+    "parentId": "1000_56"
+  },
+  "1000_56_v3": {
+    "name_ua": "Віники, мітли та щітки для прибирання",
+    "portal_id": "1347",
+    "parentId": "1000_56"
+  },
+  "1000_56_v4": {
+    "name_ua": "Аксесуари для прання",
+    "portal_id": "1394",
+    "parentId": "1000_56"
+  },
+  "1000_14_v1": {
+    "name_ua": "Пароочисники",
+    "portal_id": "1699",
+    "parentId": "1000_14"
+  },
+  "1000_14_v2": {
+    "name_ua": "Праски",
+    "portal_id": "1694",
+    "parentId": "1000_14"
+  },
+  "1000_49_v1": {
+    "name_ua": "Побутові вакуумні пакувальники",
+    "portal_id": "1688",
+    "parentId": "1000_49"
+  },
+  "1000_49_v2": {
+    "name_ua": "Друшляки і сита",
+    "portal_id": "1435",
+    "parentId": "1000_49"
+  },
+  "1000_49_v3": {
+    "name_ua": "Форми для випічки та запікання",
+    "portal_id": "273",
+    "parentId": "1000_49"
+  },
+  "1000_49_v4": {
+    "name_ua": "Відра для льоду",
+    "portal_id": "1813",
+    "parentId": "1000_49"
+  },
+  "1000_49_v5": {
+    "name_ua": "Набори кухонних ножів",
+    "portal_id": "1444",
+    "parentId": "1000_49"
+  },
+  "1000_49_v6": {
+    "name_ua": "Підставки та планки для ножів",
+    "portal_id": "1450",
+    "parentId": "1000_49"
+  },
+  "1000_49_v7": {
+    "name_ua": "Сушарки для посуду",
+    "portal_id": "1500",
+    "parentId": "1000_49"
+  },
+  "1000_49_v8": {
+    "name_ua": "Харчові контейнери",
+    "portal_id": "1498",
+    "parentId": "1000_49"
+  },
+  "1000_49_v9": {
+    "name_ua": "Кухонні термометри",
+    "portal_id": "1402",
+    "parentId": "1000_49"
+  },
+  "1000_90_v1": {
+    "name_ua": "Інгалятори (небулайзери)",
+    "portal_id": "145",
+    "parentId": "1000_90"
+  },
+  "1000_90_v2": {
+    "name_ua": "Глюкометри",
+    "portal_id": "1619",
+    "parentId": "1000_90"
+  },
+  "1000_90_v3": {
+    "name_ua": "Термометри для тіла",
+    "portal_id": "1855",
+    "parentId": "1000_90"
+  },
+  "1000_90_v4": {
+    "name_ua": "Алкотестери",
+    "portal_id": "2143",
+    "parentId": "1000_90"
+  },
+  "1000_90_v5": {
+    "name_ua": "Слухові апарати",
+    "portal_id": "3795",
+    "parentId": "1000_90"
+  },
+  "1000_90_v6": {
+    "name_ua": "Бандажі",
+    "portal_id": "1615",
+    "parentId": "1000_90"
+  },
+  "1000_90_v7": {
+    "name_ua": "Компресійний трикотаж",
+    "portal_id": "3471",
+    "parentId": "1000_90"
+  },
+  "1000_90_v8": {
+    "name_ua": "Пульсоксиметри",
+    "portal_id": "2027",
+    "parentId": "1000_90"
+  },
+  "1000_90_v9": {
+    "name_ua": "Сушарки для взуття",
+    "portal_id": "2424",
+    "parentId": "1000_90"
+  },
+  "1000_55_v1": {
+    "name_ua": "Полиці для ванної кімнати",
+    "portal_id": "1427",
+    "parentId": "1000_55"
+  },
+  "1000_55_v2": {
+    "name_ua": "Дозатори (диспенсери) для ванної кімнати",
+    "portal_id": "1429",
+    "parentId": "1000_55"
+  },
+  "1000_55_v3": {
+    "name_ua": "Тримачі для туалетного паперу",
+    "portal_id": "1421",
+    "parentId": "1000_55"
+  },
+  "1000_55_v4": {
+    "name_ua": "Аератори для змішувачів",
+    "portal_id": "2972",
+    "parentId": "1000_55"
+  },
+  "1000_55_v5": {
+    "name_ua": "Шторки та карнизи для ванної",
+    "portal_id": "1428",
+    "parentId": "1000_55"
+  },
+  "1000_55_v6": {
+    "name_ua": "Сидіння та кришки для унітаза",
+    "portal_id": "2393",
+    "parentId": "1000_55"
+  },
+  "1000_55_v7": {
+    "name_ua": "Органайзери для ванної кімнати",
+    "portal_id": "1431",
+    "parentId": "1000_55"
+  },
+  "1000_86_v1": {
+    "name_ua": "Плойки для волосся",
+    "portal_id": "1038",
+    "parentId": "1000_86"
+  },
+  "1000_86_v2": {
+    "name_ua": "Фени",
+    "portal_id": "1024",
+    "parentId": "1000_86"
+  },
+  "1000_143_v1": {
+    "name_ua": "Мангали",
+    "portal_id": "783",
+    "parentId": "1000_143"
+  },
+  "1000_143_v2": {
+    "name_ua": "Решітки для грилю",
+    "portal_id": "797",
+    "parentId": "1000_143"
+  },
+  "1000_143_v3": {
+    "name_ua": "Аксесуари для гриля",
+    "portal_id": "793",
+    "parentId": "1000_143"
+  },
+  "1000_143_v4": {
+    "name_ua": "Туристичний посуд",
+    "portal_id": "801",
+    "parentId": "1000_143"
+  },
+  "1000_143_v5": {
+    "name_ua": "Розкладачки",
+    "portal_id": "1764",
+    "parentId": "1000_143"
+  },
+  "1000_143_v6": {
+    "name_ua": "Садові стільці",
+    "portal_id": "711",
+    "parentId": "1000_143"
+  },
+  "1000_143_v7": {
+    "name_ua": "Шезлонги та лежаки",
+    "portal_id": "713",
+    "parentId": "1000_143"
+  },
+  "1000_143_v8": {
+    "name_ua": "Гамаки",
+    "portal_id": "715",
+    "parentId": "1000_143"
+  },
+  "1000_195_v1": {
+    "name_ua": "Радіоприймачі",
+    "portal_id": "2489",
+    "parentId": "1000_195"
+  },
+  "1000_195_v2": {
+    "name_ua": "Караоке-системи та приставки",
+    "portal_id": "2356",
+    "parentId": "1000_195"
+  },
+  "1000_175_v1": {
+    "name_ua": "Роботи-пилососи",
+    "portal_id": "1702",
+    "parentId": "1000_175"
+  },
+  "1000_175_v2": {
+    "name_ua": "Автомобільні пилососи",
+    "portal_id": "3056",
+    "parentId": "1000_175"
+  },
+  "1000_29_v1": {
+    "name_ua": "Кухонні комбайни",
+    "portal_id": "1678",
+    "parentId": "1000_29"
+  },
+  "1000_29_v2": {
+    "name_ua": "Міксери",
+    "portal_id": "1681",
+    "parentId": "1000_29"
+  },
+  "1000_69_v1": {
+    "name_ua": "Засоби захисту від комах",
+    "portal_id": "4",
+    "parentId": "1000_69"
+  },
+  "1000_42_v1": {
+    "name_ua": "Набори посуду для приготування",
+    "portal_id": "1486",
+    "parentId": "1000_42"
+  },
+  "1000_121_v1": {
+    "name_ua": "Дитячі самокати",
+    "portal_id": "166",
+    "parentId": "1000_121"
+  },
+  "1000_121_v2": {
+    "name_ua": "Скейтборди",
+    "portal_id": "849",
+    "parentId": "1000_121"
+  },
+  "1000_121_v3": {
+    "name_ua": "Біговели",
+    "portal_id": "857",
+    "parentId": "1000_121"
+  },
+  "1000_234_v1": {
+    "name_ua": "Надувні матраци",
+    "portal_id": "1745",
+    "parentId": "1000_234"
+  },
+  "1000_71_v1": {
+    "name_ua": "Торговельні ваги",
+    "portal_id": "2801",
+    "parentId": "1000_71"
+  },
+  "1000_71_v2": {
+    "name_ua": "Ювелірні ваги",
+    "portal_id": "2800",
+    "parentId": "1000_71"
+  },
+  "1000_130_v1": {
+    "name_ua": "Пледи та покривала дитячі",
+    "portal_id": "1004",
+    "parentId": "1000_130"
+  },
+  "1000_119_v1": {
+    "name_ua": "Дитячі столи для творчості",
+    "portal_id": "1029",
+    "parentId": "1000_119"
+  },
+  "1000_119_v2": {
+    "name_ua": "Ліплення і кінетичний пісок",
+    "portal_id": "151",
+    "parentId": "1000_119"
+  },
+  "1000_119_v3": {
+    "name_ua": "Маркери",
+    "portal_id": "873",
+    "parentId": "1000_119"
+  },
+  "1000_226_v1": {
+    "name_ua": "Свічники",
+    "portal_id": "1546",
+    "parentId": "1000_226"
+  },
+  "1000_226_v2": {
+    "name_ua": "Свічки",
+    "portal_id": "1544",
+    "parentId": "1000_226"
+  },
+  "1000_226_v3": {
+    "name_ua": "Фоторамки",
+    "portal_id": "1560",
+    "parentId": "1000_226"
+  },
+  "1000_226_v4": {
+    "name_ua": "Гірлянди",
+    "portal_id": "1265",
+    "parentId": "1000_226"
+  },
+  "1000_226_v5": {
+    "name_ua": "Нічники",
+    "portal_id": "852",
+    "parentId": "1000_226"
+  },
+  "1000_51_v1": {
+    "name_ua": "Чайники для плити",
+    "portal_id": "586",
+    "parentId": "1000_51"
+  },
+  "1000_51_v2": {
+    "name_ua": "Турки",
+    "portal_id": "1454",
+    "parentId": "1000_51"
+  },
+  "1000_79_v1": {
+    "name_ua": "Тримери для стрижки",
+    "portal_id": "1052",
+    "parentId": "1000_79"
+  },
+  "1000_189_v1": {
+    "name_ua": "Автомобільні тримачі",
+    "portal_id": "667",
+    "parentId": "1000_189"
+  },
+  "1000_189_v2": {
+    "name_ua": "Штативи",
+    "portal_id": "2095",
+    "parentId": "1000_189"
+  },
+  "1000_189_v3": {
+    "name_ua": "Тримачі та підставки для гаджетів",
+    "portal_id": "1540",
+    "parentId": "1000_189"
+  },
+  "1000_189_v4": {
+    "name_ua": "Кабелі і адаптери",
+    "portal_id": "663",
+    "parentId": "1000_189"
+  },
+  "1000_228_v1": {
+    "name_ua": "Пемзи та терки для ніг",
+    "portal_id": "1041",
+    "parentId": "1000_228"
+  },
+  "1000_106_v1": {
+    "name_ua": "Нічники",
+    "portal_id": "852",
+    "parentId": "1000_106"
+  },
+  "1000_106_v2": {
+    "name_ua": "Роботи-іграшки",
+    "portal_id": "588",
+    "parentId": "1000_106"
+  },
+  "1000_106_v3": {
+    "name_ua": "Конструктори",
+    "portal_id": "123",
+    "parentId": "1000_106"
+  },
+  "1000_106_v4": {
+    "name_ua": "Іграшки-антистрес",
+    "portal_id": "215",
+    "parentId": "1000_106"
+  },
+  "1000_106_v5": {
+    "name_ua": "Іграшкові машинки та техніка",
+    "portal_id": "115",
+    "parentId": "1000_106"
+  },
+  "1000_106_v6": {
+    "name_ua": "Мильні бульбашки",
+    "portal_id": "815",
+    "parentId": "1000_106"
+  },
+  "1000_106_v7": {
+    "name_ua": "Шкільні рюкзаки та ранці",
+    "portal_id": "867",
+    "parentId": "1000_106"
+  },
+  "1000_106_v8": {
+    "name_ua": "Дитячі ігрові набори",
+    "portal_id": "117",
+    "parentId": "1000_106"
+  },
+  "1000_23_v1": {
+    "name_ua": "Мангали",
+    "portal_id": "783",
+    "parentId": "1000_23"
+  },
+  "1000_23_v2": {
+    "name_ua": "Решітки для грилю",
+    "portal_id": "797",
+    "parentId": "1000_23"
+  },
+  "1000_23_v3": {
+    "name_ua": "Електрошашличниці",
+    "portal_id": "1685",
+    "parentId": "1000_23"
+  },
+  "1000_23_v4": {
+    "name_ua": "Бутербродниці",
+    "portal_id": "1703",
+    "parentId": "1000_23"
+  },
+  "1000_23_v5": {
+    "name_ua": "Сковороди",
+    "portal_id": "271",
+    "parentId": "1000_23"
+  },
+  "1000_222_v1": {
+    "name_ua": "Кулони та підвіски біжутерія",
+    "portal_id": "3325",
+    "parentId": "1000_222"
+  },
+  "1000_222_v2": {
+    "name_ua": "Нічники",
+    "portal_id": "852",
+    "parentId": "1000_222"
+  },
+  "1000_222_v3": {
+    "name_ua": "Запальнички та аксесуари",
+    "portal_id": "1965",
+    "parentId": "1000_222"
+  },
+  "1000_222_v4": {
+    "name_ua": "Набори для бару",
+    "portal_id": "1815",
+    "parentId": "1000_222"
+  },
+  "1000_40_v1": {
+    "name_ua": "Харчові контейнери",
+    "portal_id": "1498",
+    "parentId": "1000_40"
+  },
+  "1000_193_v1": {
+    "name_ua": "Ігрові маніпулятори і геймпади",
+    "portal_id": "590",
+    "parentId": "1000_193"
+  },
+  "1000_202_v1": {
+    "name_ua": "Пускозарядні пристрої",
+    "portal_id": "2044",
+    "parentId": "1000_202"
+  },
+  "1000_202_v2": {
+    "name_ua": "Зарядні пристрої для акумуляторних батарей",
+    "portal_id": "1537",
+    "parentId": "1000_202"
+  },
+  "1000_202_v3": {
+    "name_ua": "Повербанки",
+    "portal_id": "661",
+    "parentId": "1000_202"
+  },
+  "1000_202_v4": {
+    "name_ua": "Акумулятори та зарядні пристрої для інструментів та садової техніки",
+    "portal_id": "2048",
+    "parentId": "1000_202"
+  },
+  "1000_215_v1": {
+    "name_ua": "Вуличні світильники",
+    "portal_id": "882",
+    "parentId": "1000_215"
+  },
+  "1000_215_v2": {
+    "name_ua": "Лампочки",
+    "portal_id": "689",
+    "parentId": "1000_215"
+  },
+  "1000_215_v3": {
+    "name_ua": "Стельові світильники",
+    "portal_id": "854",
+    "parentId": "1000_215"
+  },
+  "1000_215_v4": {
+    "name_ua": "Бра та настінні світильники",
+    "portal_id": "853",
+    "parentId": "1000_215"
+  },
+  "1000_215_v5": {
+    "name_ua": "Настільні лампи",
+    "portal_id": "693",
+    "parentId": "1000_215"
+  },
+  "1000_215_v6": {
+    "name_ua": "Ліхтарі",
+    "portal_id": "1120",
+    "parentId": "1000_215"
+  },
+  "1000_215_v7": {
+    "name_ua": "Годинники настінні",
+    "portal_id": "283",
+    "parentId": "1000_215"
+  },
+  "1000_50_v1": {
+    "name_ua": "Аксесуари для вакуумних пакувальників",
+    "portal_id": "1996",
+    "parentId": "1000_50"
+  },
+  "1000_50_v2": {
+    "name_ua": "Побутові вакуумні пакувальники",
+    "portal_id": "1688",
+    "parentId": "1000_50"
+  },
+  "1000_50_v3": {
+    "name_ua": "Точила для ножів",
+    "portal_id": "1447",
+    "parentId": "1000_50"
+  },
+  "1000_50_v4": {
+    "name_ua": "Яйцеварки",
+    "portal_id": "1795",
+    "parentId": "1000_50"
+  },
+  "1000_50_v5": {
+    "name_ua": "Міксери",
+    "portal_id": "1681",
+    "parentId": "1000_50"
+  },
+  "1000_25_v1": {
+    "name_ua": "Кавомашини",
+    "portal_id": "1695",
+    "parentId": "1000_25"
+  },
+  "1000_25_v2": {
+    "name_ua": "Гейзерні кавоварки",
+    "portal_id": "1460",
+    "parentId": "1000_25"
+  },
+  "1000_25_v3": {
+    "name_ua": "Турки",
+    "portal_id": "1454",
+    "parentId": "1000_25"
+  },
+  "1000_28_v1": {
+    "name_ua": "Кавомолки",
+    "portal_id": "1465",
+    "parentId": "1000_28"
+  },
+  "1000_28_v2": {
+    "name_ua": "Кухонні подрібнювачі",
+    "portal_id": "1712",
+    "parentId": "1000_28"
+  },
+  "1000_28_v3": {
+    "name_ua": "Ножі кухонні",
+    "portal_id": "584",
+    "parentId": "1000_28"
+  },
+  "1000_53_v1": {
+    "name_ua": "Секатори",
+    "portal_id": "729",
+    "parentId": "1000_53"
+  },
+  "1000_53_v2": {
+    "name_ua": "Садові тримери та мотокоси",
+    "portal_id": "1717",
+    "parentId": "1000_53"
+  },
+  "1000_53_v3": {
+    "name_ua": "Рукавички господарські",
+    "portal_id": "75",
+    "parentId": "1000_53"
+  },
+  "1000_53_v4": {
+    "name_ua": "Обприскувачі",
+    "portal_id": "759",
+    "parentId": "1000_53"
+  },
+  "1000_146_v1": {
+    "name_ua": "Садові столи",
+    "portal_id": "709",
+    "parentId": "1000_146"
+  },
+  "1000_146_v2": {
+    "name_ua": "Геймерські крісла",
+    "portal_id": "604",
+    "parentId": "1000_146"
+  },
+  "1000_146_v3": {
+    "name_ua": "Безкаркасні меблі",
+    "portal_id": "1840",
+    "parentId": "1000_146"
+  },
+  "1000_191_v1": {
+    "name_ua": "Пускозарядні пристрої",
+    "portal_id": "2044",
+    "parentId": "1000_191"
+  },
+  "1000_191_v2": {
+    "name_ua": "Автомобільні інвертори",
+    "portal_id": "1869",
+    "parentId": "1000_191"
+  },
+  "1000_191_v3": {
+    "name_ua": "Акумулятори та зарядні пристрої для інструментів та садової техніки",
+    "portal_id": "2048",
+    "parentId": "1000_191"
+  },
+  "1000_191_v4": {
+    "name_ua": "Портативні зарядні станції",
+    "portal_id": "653",
+    "parentId": "1000_191"
+  },
+  "1000_209_v1": {
+    "name_ua": "Нічники",
+    "portal_id": "852",
+    "parentId": "1000_209"
+  },
+  "1000_147_v1": {
+    "name_ua": "Вудилища",
+    "portal_id": "2637",
+    "parentId": "1000_147"
+  },
+  "1000_147_v2": {
+    "name_ua": "Ехолоти та картплотери",
+    "portal_id": "2636",
+    "parentId": "1000_147"
+  },
+  "1000_147_v3": {
+    "name_ua": "Силіконові приманки",
+    "portal_id": "2706",
+    "parentId": "1000_147"
+  },
+  "1000_147_v4": {
+    "name_ua": "Садові стільці",
+    "portal_id": "711",
+    "parentId": "1000_147"
+  },
+  "1000_147_v5": {
+    "name_ua": "Садові столи",
+    "portal_id": "709",
+    "parentId": "1000_147"
+  },
+  "1000_147_v6": {
+    "name_ua": "Панами",
+    "portal_id": "2577",
+    "parentId": "1000_147"
+  },
+  "1000_178_v1": {
+    "name_ua": "Електромасажери",
+    "portal_id": "1032",
+    "parentId": "1000_178"
+  },
+  "1000_178_v2": {
+    "name_ua": "Модеми 3G/4G",
+    "portal_id": "1835",
+    "parentId": "1000_178"
+  },
+  "1000_178_v3": {
+    "name_ua": "Маршрутизатори",
+    "portal_id": "2135",
+    "parentId": "1000_178"
+  },
+  "1000_178_v4": {
+    "name_ua": "Сонцезахисні окуляри",
+    "portal_id": "1025",
+    "parentId": "1000_178"
+  },
+  "1000_178_v5": {
+    "name_ua": "Автосканери",
+    "portal_id": "3357",
+    "parentId": "1000_178"
+  },
+  "1000_178_v6": {
+    "name_ua": "Автомагнітоли",
+    "portal_id": "2080",
+    "parentId": "1000_178"
+  },
+  "1000_201_v1": {
+    "name_ua": "Акумуляторні батареї для сонячних електростанцій",
+    "portal_id": "2148",
+    "parentId": "1000_201"
+  },
+  "1000_201_v2": {
+    "name_ua": "Автомобільні ендоскопи",
+    "portal_id": "2573",
+    "parentId": "1000_201"
+  },
+  "1000_201_v3": {
+    "name_ua": "Камери відеоспостереження",
+    "portal_id": "2096",
+    "parentId": "1000_201"
+  },
+  "1000_201_v4": {
+    "name_ua": "Штативи",
+    "portal_id": "2095",
+    "parentId": "1000_201"
+  },
+  "1000_204_v1": {
+    "name_ua": "Універсальні пульти ДК",
+    "portal_id": "2340",
+    "parentId": "1000_204"
+  },
+  "1000_204_v2": {
+    "name_ua": "Антени 3G/4G",
+    "portal_id": "1836",
+    "parentId": "1000_204"
+  },
+  "1000_139_v1": {
+    "name_ua": "Надувні човни",
+    "portal_id": "2671",
+    "parentId": "1000_139"
+  },
+  "1000_139_v2": {
+    "name_ua": "Басейни",
+    "portal_id": "2854",
+    "parentId": "1000_139"
+  },
+  "1000_139_v3": {
+    "name_ua": "Дитячі надувні ігрові центри",
+    "portal_id": "3115",
+    "parentId": "1000_139"
+  },
+  "1000_139_v4": {
+    "name_ua": "Безкаркасні меблі",
+    "portal_id": "1840",
+    "parentId": "1000_139"
+  },
+  "1000_167_v1": {
+    "name_ua": "Портативні колонки",
+    "portal_id": "568",
+    "parentId": "1000_167"
+  },
+  "1000_167_v2": {
+    "name_ua": "Навушники",
+    "portal_id": "651",
+    "parentId": "1000_167"
+  },
+  "1000_167_v3": {
+    "name_ua": "Стереопідсилювачі",
+    "portal_id": "2697",
+    "parentId": "1000_167"
+  },
+  "1000_132_v1": {
+    "name_ua": "Дитячі ігрові намети",
+    "portal_id": "3108",
+    "parentId": "1000_132"
+  },
+  "1000_214_v1": {
+    "name_ua": "Студійне світло",
+    "portal_id": "2083",
+    "parentId": "1000_214"
+  },
+  "1000_214_v2": {
+    "name_ua": "Світлодіодні стрічки",
+    "portal_id": "1948",
+    "parentId": "1000_214"
+  },
+  "1000_214_v3": {
+    "name_ua": "Гірлянди",
+    "portal_id": "1265",
+    "parentId": "1000_214"
+  },
+  "1000_214_v4": {
+    "name_ua": "Торшери",
+    "portal_id": "856",
+    "parentId": "1000_214"
+  },
+  "1000_180_v1": {
+    "name_ua": "Пускозарядні пристрої",
+    "portal_id": "2044",
+    "parentId": "1000_180"
+  },
+  "1000_180_v2": {
+    "name_ua": "Портативні зарядні станції",
+    "portal_id": "653",
+    "parentId": "1000_180"
+  },
+  "1000_68_v1": {
+    "name_ua": "Косметички та несесери",
+    "portal_id": "1177",
+    "parentId": "1000_68"
+  },
+  "1000_771_v1": {
+    "name_ua": "Шланги для поливу",
+    "portal_id": "755",
+    "parentId": "1000_771"
+  },
+  "1000_771_v2": {
+    "name_ua": "Фітолампи для рослин (розсади)",
+    "portal_id": "2798",
+    "parentId": "1000_771"
+  },
+  "1000_771_v3": {
+    "name_ua": "Гірлянди",
+    "portal_id": "1265",
+    "parentId": "1000_771"
+  },
+  "1000_190_v1": {
+    "name_ua": "Штативи",
+    "portal_id": "2095",
+    "parentId": "1000_190"
+  },
+  "1000_190_v2": {
+    "name_ua": "Автомобільні тримачі",
+    "portal_id": "667",
+    "parentId": "1000_190"
+  },
+  "1000_58_v1": {
+    "name_ua": "Штангенциркулі та мікрометри",
+    "portal_id": "1773",
+    "parentId": "1000_58"
+  },
+  "1000_58_v2": {
+    "name_ua": "Лазерні рівні та нівеліри",
+    "portal_id": "1659",
+    "parentId": "1000_58"
+  },
+  "1000_58_v3": {
+    "name_ua": "Далекоміри",
+    "portal_id": "1664",
+    "parentId": "1000_58"
+  },
+  "1000_64_v1": {
+    "name_ua": "Ковдри",
+    "portal_id": "256",
+    "parentId": "1000_64"
+  },
+  "1000_64_v2": {
+    "name_ua": "Подушки",
+    "portal_id": "257",
+    "parentId": "1000_64"
+  },
+  "1000_64_v3": {
+    "name_ua": "Тумби",
+    "portal_id": "1800",
+    "parentId": "1000_64"
+  },
+  "1000_211_v1": {
+    "name_ua": "Ліхтарі",
+    "portal_id": "1120",
+    "parentId": "1000_211"
+  },
+  "1000_211_v2": {
+    "name_ua": "Лампочки",
+    "portal_id": "689",
+    "parentId": "1000_211"
+  },
+  "1000_67_v1": {
+    "name_ua": "Сушарки для білизни",
+    "portal_id": "80",
+    "parentId": "1000_67"
+  },
+  "1000_67_v2": {
+    "name_ua": "Машинки для стрижки ковтунців",
+    "portal_id": "1692",
+    "parentId": "1000_67"
+  },
+  "1000_67_v3": {
+    "name_ua": "Чохли для одягу",
+    "portal_id": "1397",
+    "parentId": "1000_67"
+  },
+  "1000_67_v4": {
+    "name_ua": "Швейні аксесуари",
+    "portal_id": "2859",
+    "parentId": "1000_67"
+  },
+  "1000_67_v5": {
+    "name_ua": "Засоби для догляду за взуттям",
+    "portal_id": "81",
+    "parentId": "1000_67"
+  },
+  "1000_96_v1": {
+    "name_ua": "Електричні зубні щітки",
+    "portal_id": "500",
+    "parentId": "1000_96"
+  },
+  "1000_153_v1": {
+    "name_ua": "Гантелі",
+    "portal_id": "2017",
+    "parentId": "1000_153"
+  },
+  "1000_153_v2": {
+    "name_ua": "Турніки та бруси",
+    "portal_id": "2022",
+    "parentId": "1000_153"
+  },
+  "1000_200_v1": {
+    "name_ua": "Комп'ютерні миші",
+    "portal_id": "1838",
+    "parentId": "1000_200"
+  },
+  "1000_200_v2": {
+    "name_ua": "Килимки для миші",
+    "portal_id": "2145",
+    "parentId": "1000_200"
+  },
+  "1000_200_v3": {
+    "name_ua": "Кабелі і адаптери",
+    "portal_id": "663",
+    "parentId": "1000_200"
+  },
+  "1000_217_v1": {
+    "name_ua": "Відеодомофони",
+    "portal_id": "2258",
+    "parentId": "1000_217"
+  },
+  "1000_217_v2": {
+    "name_ua": "Датчики сигналізації",
+    "portal_id": "2209",
+    "parentId": "1000_217"
+  },
+  "1000_26_v1": {
+    "name_ua": "Торговельні ваги",
+    "portal_id": "2801",
+    "parentId": "1000_26"
+  },
+  "1000_84_v1": {
+    "name_ua": "Аксесуари для манікюру та педикюру",
+    "portal_id": "1781",
+    "parentId": "1000_84"
+  },
+  "1000_131_v1": {
+    "name_ua": "Дитячі горщики та аксесуари",
+    "portal_id": "180",
+    "parentId": "1000_131"
+  },
+  "1000_131_v2": {
+    "name_ua": "Дитячі мочалки та губки",
+    "portal_id": "61",
+    "parentId": "1000_131"
+  },
+  "1000_131_v3": {
+    "name_ua": "Іграшки-антистрес",
+    "portal_id": "215",
+    "parentId": "1000_131"
+  },
+  "1000_54_v1": {
+    "name_ua": "Смарт-годинники",
+    "portal_id": "683",
+    "parentId": "1000_54"
+  },
+  "1000_54_v2": {
+    "name_ua": "Годинники настільні",
+    "portal_id": "1541",
+    "parentId": "1000_54"
+  },
+  "1000_54_v3": {
+    "name_ua": "Метеостанції",
+    "portal_id": "1854",
+    "parentId": "1000_54"
+  },
+  "1000_754_v1": {
+    "name_ua": "Повербанки",
+    "portal_id": "661",
+    "parentId": "1000_754"
+  },
+  "1000_118_v1": {
+    "name_ua": "Дитячі шезлонги",
+    "portal_id": "103",
+    "parentId": "1000_118"
+  },
+  "1000_138_v1": {
+    "name_ua": "Надувні круги",
+    "portal_id": "1010",
+    "parentId": "1000_138"
+  },
+  "1000_108_v1": {
+    "name_ua": "Дитячі ігрові набори",
+    "portal_id": "117",
+    "parentId": "1000_108"
+  },
+  "1000_123_v1": {
+    "name_ua": "Електровелосипеди",
+    "portal_id": "2242",
+    "parentId": "1000_123"
+  },
+  "1000_197_v1": {
+    "name_ua": "Клавіатури",
+    "portal_id": "1839",
+    "parentId": "1000_197"
+  },
+  "1000_197_v2": {
+    "name_ua": "Килимки для миші",
+    "portal_id": "2145",
+    "parentId": "1000_197"
+  },
+  "1000_93_v1": {
+    "name_ua": "Ортопедичні корсети",
+    "portal_id": "3486",
+    "parentId": "1000_93"
   }
 }
