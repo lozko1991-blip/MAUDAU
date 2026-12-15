@@ -16,7 +16,7 @@ from typing import List, Dict, Set, Tuple, Optional
 
 import lxml.etree as ET
 
-from markup_config import calculate_prices, is_category_excluded, check_price_anomaly, is_forced_out_of_stock
+from markup_config import calculate_prices, is_category_excluded, check_price_anomaly, is_forced_out_of_stock, is_supplier_enabled
 from category_mapper import get_category_info, format_category_xml
 from param_normalizer import normalize_parameters, strip_html
 from virtual_category_router import resolve_virtual_category
@@ -281,7 +281,8 @@ def generate_maudau_feed(sources: List[dict] = SOURCES, output_file: str = "maud
     print("СТАРТ ГЕНЕРАЦІЇ МУЛЬТИ-ПОСТАЧАЛЬНИЦЬКОГО ФІДУ MAUDAU XML")
     print(f"Постачальників у списку: {len(sources)} | Кеш постачальників: 3 години")
     for s in sources:
-        print(f"  - [{s['prefix']}] {s['id']} ({s['domain']})")
+        status_flag = "" if (s.get("enabled", True) and is_supplier_enabled(s["domain"])) else " [ВИМКНЕНО]"
+        print(f"  - [{s['prefix']}] {s['id']} ({s['domain']}){status_flag}")
     print("=" * 75)
 
     stats = {
@@ -317,6 +318,10 @@ def generate_maudau_feed(sources: List[dict] = SOURCES, output_file: str = "maud
             prefix = source["prefix"]
             cat_prefix = source.get("cat_prefix", prefix)
             domain = source["domain"]
+
+            if not source.get("enabled", True) or not is_supplier_enabled(domain):
+                print(f"\n--- [{s_idx}/{len(sources)}] [ВИМКНЕНО] Пропущено: {s_name} ({domain}) ---")
+                continue
 
             print(f"\n--- [{s_idx}/{len(sources)}] Обробка: {s_name} (префікс: {prefix}, домен: {domain}) ---")
 

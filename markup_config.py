@@ -12,6 +12,7 @@ SUPPLIER_CONFIGS = {
     },
     "opt-drop.com": {
         "name": "opt-drop",
+        "enabled": False,             # Тимчасово вимкнено (змінити на True для активації)
         "markup_percent": 1.35,       # +35%
         "markup_fixed": 50,           # +50 грн
         "min_price_raw": 0.0,
@@ -117,6 +118,14 @@ EXCLUDED_KEYWORDS = [
     "ролет", "роллет", "рулонн",
     "тарілк", "тарелк"
 ]
+
+def is_supplier_enabled(domain: str) -> bool:
+    """Перевіряє, чи увімкнений постачальник у SUPPLIER_CONFIGS (за замовчуванням True)."""
+    cfg = SUPPLIER_CONFIGS.get(domain)
+    if cfg is None:
+        return True
+    return bool(cfg.get("enabled", True))
+
 
 def calculate_prices(domain: str, raw_price: float):
     """

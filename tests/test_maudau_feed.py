@@ -206,5 +206,36 @@ class TestMaudauFeed(unittest.TestCase):
             offer_ids = [el.get("id") for el in tree.findall(".//offer")]
             self.assertEqual(offer_ids, ["3333_102", "3333_103", "3333_105"])
 
+    def test_generate_feed_skips_disabled_supplier(self):
+        import io
+        import tempfile
+        from unittest.mock import patch
+        from maudau_xml_generator import generate_maudau_feed
+
+        opt_drop_xml = b"""<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog><shop><categories>
+  <category id="1">Test</category>
+</categories><offers>
+  <offer id="1" available="true">
+    <price>1000</price><categoryId>1</categoryId>
+    <name_ua>Should Be Skipped</name_ua><picture>https://example.com/1.jpg</picture>
+    <param name="A">1</param><param name="B">2</param><param name="C">3</param>
+  </offer>
+</offers></shop></yml_catalog>"""
+
+        called_ids = []
+        def fake_stream(source, force_refresh=False):
+            called_ids.append(source["id"])
+            return io.BytesIO(opt_drop_xml)
+
+        sources = [{"id": "opt-drop", "domain": "opt-drop.com", "prefix": "1000_", "url": "https://example.com/opt.xml"}]
+        with tempfile.TemporaryDirectory() as tmpdir:
+            out_xml = os.path.join(tmpdir, "out.xml")
+            with patch("maudau_xml_generator.get_source_file_stream", side_effect=fake_stream):
+                generate_maudau_feed(sources=sources, output_file=out_xml, force_refresh=False)
+            tree = ET.parse(out_xml)
+            self.assertEqual(called_ids, [])
+            self.assertEqual(tree.findall(".//offer"), [])
+
 if __name__ == "__main__":
     unittest.main()

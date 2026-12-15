@@ -104,5 +104,11 @@ class TestMarkupConfig(unittest.TestCase):
         self.assertEqual(lugi_final, 710)
         self.assertEqual(lugi_old, 888)
 
+    def test_supplier_enabled_flag(self):
+        from markup_config import is_supplier_enabled
+        self.assertFalse(is_supplier_enabled("opt-drop.com"))
+        self.assertTrue(is_supplier_enabled("crm.yavshoke.ua"))
+        self.assertTrue(is_supplier_enabled("feed.lugi.com.ua"))
+
 if __name__ == "__main__":
     unittest.main()
