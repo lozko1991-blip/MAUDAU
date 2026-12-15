@@ -20,6 +20,7 @@ from markup_config import calculate_prices, is_category_excluded, check_price_an
 from category_mapper import get_category_info, format_category_xml
 from param_normalizer import normalize_parameters, strip_html
 from virtual_category_router import resolve_virtual_category
+from maudau_taxonomy import load_maudau_portal_index, load_maudau_sku_overrides, apply_maudau_semantic_policy
 
 # Директорія та TTL кешу постачальників (3 години = 10 800 секунд)
 CACHE_DIR = os.path.join(os.path.dirname(__file__), ".feed_cache")
@@ -309,6 +310,9 @@ def generate_maudau_feed(sources: List[dict] = SOURCES, output_file: str = "maud
     cat_direct_counts: Counter = Counter()
     # all_categories: prefixed_cid -> (name_raw, prefixed_pid)
     all_categories: Dict[str, Tuple[str, Optional[str]]] = {}
+    portal_index = load_maudau_portal_index()
+    sku_overrides = load_maudau_sku_overrides()
+    dynamic_cat_overrides: Dict[str, Tuple[str, str]] = {}
 
     print("\n[КРОК 1/3] Завантаження/кешування та фільтрація товарів від усіх постачальників...")
 
@@ -523,7 +527,46 @@ def generate_maudau_feed(sources: List[dict] = SOURCES, output_file: str = "maud
                             if pname and pval:
                                 raw_params.append((pname, pval))
 
+                        offer_id = escape_attr(f"{prefix}{raw_id}")
+                        if offer_id in seen_offer_ids:
+                            stats["duplicate_offers"] += 1
+                            elem.clear()
+                            while elem.getprevious() is not None:
+                                del elem.getparent()[0]
+                            continue
+
                         _, portal_id = get_category_info(prefixed_cat_id, default_name=cat_name_raw)
+
+                        # 8.1 Layer 3: точкові SKU-перевизначення та семантична політика MAUDAU
+                        sku_pid = sku_overrides.get(offer_id)
+                        if sku_pid == "__EXCLUDE__":
+                            stats["excluded_category_offers"] += 1
+                            elem.clear()
+                            while elem.getprevious() is not None:
+                                del elem.getparent()[0]
+                            continue
+
+                        if sku_pid and sku_pid in portal_index["portal_meta"]:
+                            target_pid = sku_pid
+                        elif portal_id:
+                            target_pid = apply_maudau_semantic_policy(
+                                portal_id,
+                                title_ua,
+                                params=raw_params,
+                                desc=desc_ua,
+                                portal_index=portal_index,
+                            )
+                        else:
+                            target_pid = None
+
+                        if target_pid and target_pid != portal_id and target_pid in portal_index["portal_meta"]:
+                            virt_cid = f"{prefixed_cat_id}_p{target_pid}"
+                            target_name = portal_index["portal_meta"][target_pid]["name_uk"]
+                            if virt_cid not in all_categories:
+                                all_categories[virt_cid] = (target_name, prefixed_cat_id)
+                            dynamic_cat_overrides[virt_cid] = (target_name, target_pid)
+                            prefixed_cat_id = virt_cid
+                            portal_id = target_pid
 
                         norm_params = normalize_parameters(
                             raw_params,
@@ -533,13 +576,6 @@ def generate_maudau_feed(sources: List[dict] = SOURCES, output_file: str = "maud
                         )
 
                         # 9. Унікальність offer id
-                        offer_id = escape_attr(f"{prefix}{raw_id}")
-                        if offer_id in seen_offer_ids:
-                            stats["duplicate_offers"] += 1
-                            elem.clear()
-                            while elem.getprevious() is not None:
-                                del elem.getparent()[0]
-                            continue
                         seen_offer_ids.add(offer_id)
 
                         # 10. Запис кандидата у тимчасовий буфер
@@ -600,7 +636,10 @@ def generate_maudau_feed(sources: List[dict] = SOURCES, output_file: str = "maud
     named_categories = set()
     category_names_cache: Dict[str, Tuple[str, Optional[str]]] = {}
     for cid, (raw_cname, _) in all_categories.items():
-        name_ua, portal_id = get_category_info(cid, default_name=raw_cname)
+        if cid in dynamic_cat_overrides:
+            name_ua, portal_id = dynamic_cat_overrides[cid]
+        else:
+            name_ua, portal_id = get_category_info(cid, default_name=raw_cname)
         clean_name_ua = (name_ua or "").strip()
         if clean_name_ua:
             named_categories.add(cid)
@@ -608,7 +647,7 @@ def generate_maudau_feed(sources: List[dict] = SOURCES, output_file: str = "maud
 
     thin_cat_ids = {
         cid for cid, count in cat_direct_counts.items()
-        if (count < 3 and cid not in parent_cids) or (cid not in named_categories)
+        if (count < 3 and cid not in parent_cids and cid not in dynamic_cat_overrides) or (cid not in named_categories)
     }
 
     stats["categories_pruned_thin"] = len(thin_cat_ids)

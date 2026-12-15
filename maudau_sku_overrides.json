@@ -1,0 +1,4 @@
+{
+  "_notes": "Exact SKU-level MAUDAU portal_id overrides keyed by final XML offer id (e.g. '321_12345'). Value is a valid leaf portal_id string from maudau_portal_ids.json or '__EXCLUDE__'.",
+  "offers": {}
+}
