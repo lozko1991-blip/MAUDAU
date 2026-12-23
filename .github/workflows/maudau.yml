@@ -9,6 +9,11 @@ on:
       - 'markup_config.py'
       - 'category_mapper.py'
       - 'param_normalizer.py'
+      - 'virtual_category_router.py'
+      - 'maudau_taxonomy.py'
+      - 'maudau_sku_overrides.json'
+      - 'maudau_portal_ids.json'
+      - 'mapping_decisions.json'
       - 'category_mapping.json'
       - 'maudau_dict.json'
       - 'tests/**'
@@ -60,10 +65,18 @@ jobs:
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
+      - name: Stage GitHub Pages site (exclude .feed_cache)
+        run: |
+          mkdir -p _site
+          cp maudau_feed.xml maudau_feed.xml.gz _site/
+          for f in index.html orders.html Masterevanew.xml; do
+            if [ -f "$f" ]; then cp "$f" _site/; fi
+          done
+
       - name: Upload artifact for GitHub Pages
         uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: _site
 
   deploy:
     needs: build_maudau_feed

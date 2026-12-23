@@ -465,7 +465,9 @@ def generate_maudau_feed(sources: List[dict] = SOURCES, output_file: str = "maud
                         supplier_seen_titles.add(norm_title)
 
                         # 4.3 Внутрішня дедуплікація постачальника за артикулом/кодом
-                        vendor_code_el = elem.find("vendorCode") or elem.find("article")
+                        vendor_code_el = elem.find("vendorCode")
+                        if vendor_code_el is None:
+                            vendor_code_el = elem.find("article")
                         raw_code = (vendor_code_el.text or "").strip() if vendor_code_el is not None else ""
                         if raw_code and raw_code != raw_id:
                             if raw_code in supplier_seen_codes:
