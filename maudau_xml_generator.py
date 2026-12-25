@@ -657,20 +657,15 @@ def generate_maudau_feed(sources: List[dict] = SOURCES, output_file: str = "maud
 
     valid_cat_ids = {cid for cid, count in cat_direct_counts.items() if cid not in thin_cat_ids}
 
-    final_cat_ids: Set[str] = set()
-    for v_cid in valid_cat_ids:
-        cur = v_cid
-        while cur:
-            if cur in named_categories:
-                final_cat_ids.add(cur)
-            _, pid = all_categories.get(cur, ("", None))
-            cur = pid if pid and pid != cur and pid in all_categories and pid in named_categories else None
+    # Публікуємо лише активні категорії з прямими товарами (без порожніх предків,
+    # чиї non-leaf portal_id викликають ручне зіставлення при імпорті в MAUDAU).
+    final_cat_ids: Set[str] = {cid for cid in valid_cat_ids if cid in named_categories}
 
     stats["categories_total"] = len(all_categories)
     stats["categories_final"] = len(final_cat_ids)
 
     print(f"  Всього категорій у джерелах: {stats['categories_total']}")
-    print(f"  Фінальних категорій у фіді (активні >= 3 + предки): {stats['categories_final']}")
+    print(f"  Фінальних категорій у фіді (активні >= 3, без порожніх предків): {stats['categories_final']}")
 
     print("\n[КРОК 3/3] Запис підсумкового XML та генерація GZIP архіву...")
 

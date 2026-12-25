@@ -237,5 +237,44 @@ class TestMaudauFeed(unittest.TestCase):
             self.assertEqual(called_ids, [])
             self.assertEqual(tree.findall(".//offer"), [])
 
+    def test_generate_feed_omits_empty_parent_categories(self):
+        import io
+        import tempfile
+        from unittest.mock import patch
+        from maudau_xml_generator import generate_maudau_feed
+
+        sample_xml = b"""<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog><shop><categories>
+  <category id="10">Parent</category>
+  <category id="11" parentId="10">Child</category>
+</categories><offers>
+  <offer id="201" available="true">
+    <price>700</price><categoryId>11</categoryId>
+    <name_ua>Child Item 1</name_ua><picture>https://example.com/1.jpg</picture>
+    <param name="A">1</param><param name="B">2</param><param name="C">3</param>
+  </offer>
+  <offer id="202" available="true">
+    <price>750</price><categoryId>11</categoryId>
+    <name_ua>Child Item 2</name_ua><picture>https://example.com/2.jpg</picture>
+    <param name="A">1</param><param name="B">2</param><param name="C">3</param>
+  </offer>
+  <offer id="203" available="true">
+    <price>800</price><categoryId>11</categoryId>
+    <name_ua>Child Item 3</name_ua><picture>https://example.com/3.jpg</picture>
+    <param name="A">1</param><param name="B">2</param><param name="C">3</param>
+  </offer>
+</offers></shop></yml_catalog>"""
+
+        sources = [{"id": "lugi", "domain": "feed.lugi.com.ua", "prefix": "3333_", "url": "https://example.com/lugi.xml"}]
+        with tempfile.TemporaryDirectory() as tmpdir:
+            out_xml = os.path.join(tmpdir, "out.xml")
+            with patch("maudau_xml_generator.get_source_file_stream", side_effect=lambda *a, **kw: io.BytesIO(sample_xml)):
+                generate_maudau_feed(sources=sources, output_file=out_xml, force_refresh=False)
+            tree = ET.parse(out_xml)
+            cats = tree.findall("./shop/categories/category")
+            cat_ids = [c.get("id") for c in cats]
+            self.assertEqual(cat_ids, ["3333_11"])
+            self.assertIsNone(cats[0].get("parentId"))
+
 if __name__ == "__main__":
     unittest.main()
