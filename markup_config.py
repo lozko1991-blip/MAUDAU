@@ -1,5 +1,10 @@
 # Конфігурація націнок, фільтрів та правил виключення для MAUDAU
 
+# Глобальний перемикач наявності для всіх складів MAUDAU:
+# True  -> ВСІ товари у фіді вивантажуються з available="false" (немає в наявності)
+# False -> звичайний режим роботи (наявність береться з фідів постачальників)
+FORCE_ALL_OUT_OF_STOCK = True
+
 SUPPLIER_CONFIGS = {
     "crm.yavshoke.ua": {
         "name": "yavshoke",
@@ -105,6 +110,10 @@ MANUAL_OUT_OF_STOCK_IDS = {
 def is_forced_out_of_stock(offer_id: str, raw_id: str = "") -> bool:
     """Перевіряє, чи повинен товар мати available='false' у фіді MAUDAU."""
     return str(offer_id).strip() in MANUAL_OUT_OF_STOCK_IDS or str(raw_id).strip() in MANUAL_OUT_OF_STOCK_IDS
+
+def is_force_all_out_of_stock() -> bool:
+    """Повертає True, якщо глобально увімкнено режим 'немає в наявності' для всіх складів."""
+    return bool(FORCE_ALL_OUT_OF_STOCK)
 
 # 40863 - Ролеты, 42166 - Ролеты закрытого типа, 42165 - Ролеты открытого типа
 # 15041 - Тарелки и пиалы, 15055 - Детские тарелки и пиалы

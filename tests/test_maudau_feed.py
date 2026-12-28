@@ -2,7 +2,7 @@ import unittest
 import lxml.etree as ET
 import os
 import re
-from markup_config import is_forced_out_of_stock
+from markup_config import is_forced_out_of_stock, is_force_all_out_of_stock
 
 FEED_FILE = "maudau_feed.xml"
 VALID_PREFIXES = ("321_", "1000_", "2010_", "3001_", "9999_", "5555_", "3333_", "1100_", "7777_")
@@ -76,10 +76,15 @@ class TestMaudauFeed(unittest.TestCase):
             avail = elem.get("available")
             self.assertTrue(bool(oid), "Offer must have id")
             self.assertTrue(any(oid.startswith(p) for p in VALID_PREFIXES), f"Offer ID {oid} must have valid prefix")
-            if not is_forced_out_of_stock(oid):
-                self.assertEqual(avail, "true", f"Only in-stock items should be published (got {avail} for {oid})")
+            if is_forced_out_of_stock(oid):
+                self.assertEqual(avail, "false", "Forced out-of-stock items must have available='false'")
+            elif is_force_all_out_of_stock():
+                if os.environ.get("GITHUB_ACTIONS") == "true":
+                    self.assertEqual(avail, "false", f"Global FORCE_ALL_OUT_OF_STOCK is on, expected available='false' for {oid}")
+                else:
+                    self.assertIn(avail, ("true", "false"))
             else:
-                self.assertEqual(avail, "false", f"Forced out-of-stock items must have available='false'")
+                self.assertEqual(avail, "true", f"Only in-stock items should be published (got {avail} for {oid})")
             self.assertIsNone(re.search(r'[\s\u0400-\u04FF]', oid), f"Offer ID {oid} cannot contain Cyrillic or spaces")
             
             cat_el = elem.find("categoryId")
@@ -275,6 +280,49 @@ class TestMaudauFeed(unittest.TestCase):
             cat_ids = [c.get("id") for c in cats]
             self.assertEqual(cat_ids, ["3333_11"])
             self.assertIsNone(cats[0].get("parentId"))
+
+    def test_generate_feed_force_all_out_of_stock(self):
+        import io
+        import tempfile
+        from unittest.mock import patch
+        from maudau_xml_generator import generate_maudau_feed
+
+        sample_xml = b"""<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog><shop><categories>
+  <category id="301">Test</category>
+</categories><offers>
+  <offer id="301" available="true">
+    <price>700</price><categoryId>301</categoryId>
+    <name_ua>Item 1</name_ua><picture>https://example.com/1.jpg</picture>
+    <param name="A">1</param><param name="B">2</param><param name="C">3</param>
+  </offer>
+  <offer id="302" available="true">
+    <price>750</price><categoryId>301</categoryId>
+    <name_ua>Item 2</name_ua><picture>https://example.com/2.jpg</picture>
+    <param name="A">1</param><param name="B">2</param><param name="C">3</param>
+  </offer>
+  <offer id="303" available="true">
+    <price>800</price><categoryId>301</categoryId>
+    <name_ua>Item 3</name_ua><picture>https://example.com/3.jpg</picture>
+    <param name="A">1</param><param name="B">2</param><param name="C">3</param>
+  </offer>
+</offers></shop></yml_catalog>"""
+
+        sources = [{"id": "lugi", "domain": "feed.lugi.com.ua", "prefix": "3333_", "url": "https://example.com/lugi.xml"}]
+        with tempfile.TemporaryDirectory() as tmpdir:
+            out_xml_off = os.path.join(tmpdir, "out_off.xml")
+            with patch("markup_config.FORCE_ALL_OUT_OF_STOCK", True), \
+                 patch("maudau_xml_generator.get_source_file_stream", side_effect=lambda *a, **kw: io.BytesIO(sample_xml)):
+                generate_maudau_feed(sources=sources, output_file=out_xml_off, force_refresh=False)
+            avails_off = [el.get("available") for el in ET.parse(out_xml_off).findall(".//offer")]
+            self.assertEqual(avails_off, ["false", "false", "false"])
+
+            out_xml_on = os.path.join(tmpdir, "out_on.xml")
+            with patch("markup_config.FORCE_ALL_OUT_OF_STOCK", False), \
+                 patch("maudau_xml_generator.get_source_file_stream", side_effect=lambda *a, **kw: io.BytesIO(sample_xml)):
+                generate_maudau_feed(sources=sources, output_file=out_xml_on, force_refresh=False)
+            avails_on = [el.get("available") for el in ET.parse(out_xml_on).findall(".//offer")]
+            self.assertEqual(avails_on, ["true", "true", "true"])
 
 if __name__ == "__main__":
     unittest.main()

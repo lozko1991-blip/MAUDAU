@@ -110,5 +110,14 @@ class TestMarkupConfig(unittest.TestCase):
         self.assertTrue(is_supplier_enabled("crm.yavshoke.ua"))
         self.assertTrue(is_supplier_enabled("feed.lugi.com.ua"))
 
+    def test_force_all_out_of_stock_flag(self):
+        from unittest.mock import patch
+        from markup_config import is_force_all_out_of_stock
+        self.assertTrue(is_force_all_out_of_stock())
+        with patch("markup_config.FORCE_ALL_OUT_OF_STOCK", False):
+            self.assertFalse(is_force_all_out_of_stock())
+        with patch("markup_config.FORCE_ALL_OUT_OF_STOCK", True):
+            self.assertTrue(is_force_all_out_of_stock())
+
 if __name__ == "__main__":
     unittest.main()

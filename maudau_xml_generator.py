@@ -16,7 +16,7 @@ from typing import List, Dict, Set, Tuple, Optional
 
 import lxml.etree as ET
 
-from markup_config import calculate_prices, is_category_excluded, check_price_anomaly, is_forced_out_of_stock, is_supplier_enabled
+from markup_config import calculate_prices, is_category_excluded, check_price_anomaly, is_forced_out_of_stock, is_force_all_out_of_stock, is_supplier_enabled
 from category_mapper import get_category_info, format_category_xml
 from param_normalizer import normalize_parameters, strip_html
 from virtual_category_router import resolve_virtual_category
@@ -284,6 +284,8 @@ def generate_maudau_feed(sources: List[dict] = SOURCES, output_file: str = "maud
     for s in sources:
         status_flag = "" if (s.get("enabled", True) and is_supplier_enabled(s["domain"])) else " [ВИМКНЕНО]"
         print(f"  - [{s['prefix']}] {s['id']} ({s['domain']}){status_flag}")
+    if is_force_all_out_of_stock():
+        print("  [УВАГА] Увімкнено FORCE_ALL_OUT_OF_STOCK=True — ВСІ товари вивантажуються з available='false'!")
     print("=" * 75)
 
     stats = {
@@ -586,7 +588,7 @@ def generate_maudau_feed(sources: List[dict] = SOURCES, output_file: str = "maud
                         stats["candidate_offers"] += 1
 
                         out_temp.write(f"###OFFER:{prefixed_cat_id}\n")
-                        final_avail = "false" if is_forced_oos else "true"
+                        final_avail = "false" if (is_forced_oos or is_force_all_out_of_stock()) else "true"
                         out_temp.write(f'        <offer id="{offer_id}" available="{final_avail}">\n')
                         out_temp.write(f'            <price>{final_price}</price>\n')
                         if old_price > final_price:
